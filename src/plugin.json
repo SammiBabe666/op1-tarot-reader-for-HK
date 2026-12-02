@@ -1,0 +1,12 @@
+{
+  "name": "tarot",
+  "kind": "feature", "cold": true,
+  "order": 0,
+  "symbol": "FEATURE_tarot",
+  "loadable": true,
+  "sources": ["tarot_feature.c", "tarot_screen.c", "tarot_core.c", "inflate.c", "tarot_data.c"],
+  "include_dirs": ["."],
+  "claims": ["page:t2", "key:clock:shift+t2"],
+  "author": "Nola Drift",
+  "version": "1.0.0-test1"
+}

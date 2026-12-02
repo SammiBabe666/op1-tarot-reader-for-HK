@@ -1,0 +1,4 @@
+build/host/
+test/test_tarot
+__pycache__/
+*.o
