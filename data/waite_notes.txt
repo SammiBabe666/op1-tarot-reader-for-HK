@@ -1,0 +1,90 @@
+# Waite source notes (historical reference, NOT loaded by the plugin).
+# Source: A. E. Waite, The Pictorial Key to the Tarot (London: William Rider & Son, 1910; plates dated 1911),
+# Part III: section 2 (the Lesser Arcana, divinatory meanings after each plate), section 3 (the Greater Arcana and
+# their Divinatory Meanings). Public domain. The terms below are Waite's divinatory terms, given as he lists them
+# (abridged lists of his words, not continuous quotation). Every runtime sentence in data/cards/ is ORIGINAL writing
+# based on these terms; none is presented as a quotation of Waite.
+# Format:  card name | upright terms | reversed terms
+
+The Fool | folly, mania, extravagance, intoxication, delirium, frenzy, bewrayment | negligence, absence, distribution, carelessness, apathy, nullity, vanity
+The Magician | skill, diplomacy, address, subtlety; sickness, pain, loss, disaster, snares of enemies; self-confidence, will | physician, Magus, mental disease, disgrace, disquietude
+The High Priestess | secrets, mystery, the future as yet unrevealed; silence, tenacity; mystery, wisdom, science | passion, moral or physical ardour, conceit, surface knowledge
+The Empress | fruitfulness, action, initiative, length of days; the unknown, clandestine; difficulty, doubt, ignorance | light, truth, the unravelling of involved matters, public rejoicings; vacillation
+The Emperor | stability, power, protection, realization; a great person; aid, reason, conviction; authority and will | benevolence, compassion, credit; confusion to enemies, obstruction, immaturity
+The Hierophant | marriage alliance, captivity, servitude; mercy and goodness; inspiration | society, good understanding, concord, overkindness, weakness
+The Lovers | attraction, love, beauty, trials overcome | failure, foolish designs; frustration of marriage and contrarieties of all kinds
+The Chariot | succour, providence; war, triumph, presumption, vengeance, trouble | riot, quarrel, dispute, litigation, defeat
+Strength | power, energy, action, courage, magnanimity; complete success and honours | despotism, abuse of power, weakness, discord, sometimes disgrace
+The Hermit | prudence, circumspection; treason, dissimulation, roguery, corruption | concealment, disguise, policy, fear, unreasoned caution
+Wheel of Fortune | destiny, fortune, success, elevation, luck, felicity | increase, abundance, superfluity
+Justice | equity, rightness, probity, executive; triumph of the deserving side in law | law in all its departments, legal complications, bigotry, bias, excessive severity
+The Hanged Man | wisdom, circumspection, discernment, trials, sacrifice, intuition, divination, prophecy | selfishness, the crowd, body politic
+Death | end, mortality, destruction, corruption; loss of a benefactor; failure of marriage projects | inertia, sleep, lethargy, petrifaction, somnambulism; hope destroyed
+Temperance | economy, moderation, frugality, management, accommodation | things connected with churches, religions, sects, the priesthood; disunion, unfortunate combinations, competing interests
+The Devil | ravage, violence, vehemence, extraordinary efforts, force, fatality; that which is predestined but is not for this reason evil | evil fatality, weakness, pettiness, blindness
+The Tower | misery, distress, indigence, adversity, calamity, disgrace, deception, ruin; an unforeseen catastrophe | the same in a lesser degree; also oppression, imprisonment, tyranny
+The Star | loss, theft, privation, abandonment; another reading: hope and bright prospects | arrogance, haughtiness, impotence
+The Moon | hidden enemies, danger, calumny, darkness, terror, deception, occult forces, error | instability, inconstancy, silence, lesser degrees of deception and error
+The Sun | material happiness, fortunate marriage, contentment | the same in a lesser sense
+Judgement | change of position, renewal, outcome; another account: total loss through lawsuit | weakness, pusillanimity, simplicity; deliberation, decision, sentence
+The World | assured success, recompense, voyage, route, emigration, flight, change of place | inertia, fixity, stagnation, permanence
+
+Ace of Wands | creation, invention, enterprise; principle, beginning, source; birth, family, origin; money, fortune, inheritance | fall, decadence, ruin, perdition, to perish; a certain clouded joy
+Two of Wands | riches, fortune, magnificence on the one side; physical suffering, disease, chagrin, sadness, mortification on the other | surprise, wonder, enchantment, emotion, trouble, fear
+Three of Wands | established strength, enterprise, effort, trade, commerce, discovery; able co-operation in business | the end of troubles, suspension or cessation of adversity, toil and disappointment
+Four of Wands | country life, haven of refuge, domestic harvest-home, repose, concord, harmony, prosperity, peace | the meaning remains unaltered: prosperity, increase, felicity, beauty, embellishment
+Five of Wands | imitation, sham fight, strenuous competition and struggle in the search after riches and fortune; the battle of life | litigation, disputes, trickery, contradiction
+Six of Wands | a victor triumphing; great news; expectation crowned with its own desire; hope | apprehension, fear, as of a victorious enemy at the gate; treachery, disloyalty; indefinite delay
+Seven of Wands | valour; discussion, wordy strife; negotiations, war of trade, barter, competition; success | perplexity, embarrassments, anxiety; a caution against indecision
+Eight of Wands | activity in undertakings, swiftness, express messenger; great haste, great hope, speed towards an end; the arrows of love | arrows of jealousy, internal dispute, stingings of conscience, quarrels, domestic disputes
+Nine of Wands | strength in opposition; delay, suspension, adjournment | obstacles, adversity, calamity
+Ten of Wands | oppression simply; fortune, gain, success, but oppression of these; false-seeming, disguise, perfidy | contrarieties, difficulties, intrigues
+Page of Wands | a dark young man, faithful, a lover, an envoy, a postman; strange tidings; family intelligence | anecdotes, announcements, evil news; indecision and the instability which accompanies it
+Knight of Wands | departure, absence, flight, emigration; change of residence | rupture, division, interruption, discord
+Queen of Wands | a dark woman, countrywoman, friendly, chaste, loving, honourable; love of money, success in business | good, economical, obliging, serviceable; also opposition, jealousy, even deceit and infidelity
+King of Wands | a dark man, friendly, countryman, generally married, honest and conscientious; often an unexpected heritage | good, but severe; austere, yet tolerant
+
+Ace of Cups | house of the true heart, joy, content, abode, nourishment, abundance, fertility; holy table, felicity | house of the false heart, mutation, instability, revolution
+Two of Cups | love, passion, friendship, affinity, union, concord, sympathy, interrelation of the sexes | passion (Waite gives no separate reversed list beyond this)
+Three of Cups | the conclusion of any matter in plenty, perfection and merriment; happy issue, victory, fulfilment, solace, healing | expedition, dispatch, achievement, end; excess in physical enjoyment, the pleasures of the senses
+Four of Cups | weariness, disgust, aversion, imaginary vexations; blended pleasure | novelty, presage, new instruction, new relations
+Five of Cups | loss, but something remains over; inheritance, patrimony, transmission, not corresponding to expectations | news, alliances, affinity, consanguinity, ancestry, return, false projects
+Six of Cups | a card of the past and of memories; happiness, enjoyment, but coming rather from the past; things that have vanished | the future, renewal, that which will come to pass presently
+Seven of Cups | fairy favours, images of reflection, sentiment, imagination, things seen in the glass of contemplation; some attainment, but nothing permanent | desire, will, determination, project
+Eight of Cups | the decline of a matter; a matter thought important is really of slight consequence | great joy, happiness, feasting
+Nine of Cups | concord, contentment, physical bonhomie; success, advantage, satisfaction | truth, loyalty, liberty; readings vary: mistakes, imperfections
+Ten of Cups | contentment, repose of the entire heart; the perfection of human love and friendship; the town, village or country of the Querent | repose of the false heart, indignation, violence
+Page of Cups | a fair young man, impelled to render service; news, message; application, reflection, meditation | taste, inclination, attachment, seduction, deception, artifice
+Knight of Cups | arrival, approach; a messenger; advances, proposition, demeanour, invitation, incitement | trickery, artifice, subtlety, swindling, duplicity, fraud
+Queen of Cups | good, fair woman; honest, devoted woman; loving intelligence, the gift of vision; success, happiness, pleasure; wisdom, virtue | the accounts vary: a good woman otherwise distinguished; a perverse woman; vice, dishonour, depravity
+King of Cups | a fair man, man of business, law or divinity; responsible, disposed to oblige; equity, art and science, creative intelligence | a dishonest, double-dealing man; roguery, exaction, injustice, vice, scandal, pillage, considerable loss
+
+Ace of Swords | triumph, the excessive degree in everything, conquest, triumph of force; great love or hatred | the same, but the results are disastrous; conception, childbirth, augmentation, multiplicity
+Two of Swords | conformity and the equipoise it suggests; courage, friendship, concord in a state of arms; tenderness, affection, intimacy | imposture, falsehood, duplicity, disloyalty
+Three of Swords | removal, absence, delay, division, rupture, dispersion | mental alienation, error, loss, distraction, disorder, confusion
+Four of Swords | vigilance, retreat, solitude, a hermit's repose, exile, tomb and coffin | wise administration, circumspection, economy, avarice, precaution, testament
+Five of Swords | degradation, destruction, revocation, infamy, dishonour, loss | the same; burial and obsequies
+Six of Swords | journey by water, route, way, envoy, commissionary, expedient | declaration, confession, publicity; one account: a proposal of love
+Seven of Swords | design, attempt, wish, hope, confidence; quarrelling, a plan that may fail, annoyance | good advice, counsel, wisdom; slander, babbling
+Eight of Swords | bad news, violent chagrin, crisis, censure, power in trammels, conflict, calumny; sickness | disquiet, difficulty, opposition, accident, treachery; what is unforeseen; fatality
+Nine of Swords | death, failure, miscarriage, delay, deception, disappointment, despair | imprisonment, suspicion, doubt, reasonable fear, shame
+Ten of Swords | whatsoever is intimated by the picture; pain, affliction, tears, sadness, desolation; not especially a card of violent death | advantage, profit, success, favour, but none of these are permanent; power and authority
+Page of Swords | authority, overseeing, secret service, vigilance, spying, examination | the more evil side of these qualities; what is unforeseen, an unprepared state; sickness is intimated
+Knight of Swords | skill, bravery, capacity, defence, address, enmity, wrath, war, destruction, opposition, resistance, ruin | imprudence, incapacity, extravagance
+Queen of Swords | widowhood, female sadness and embarrassment, absence, sterility, mourning, privation, separation | malice, bigotry, artifice, prudery, bale, deceit
+King of Swords | whatsoever arises out of the idea of judgment and all its connexions: power, command, authority, militant intelligence, law, offices of the crown | cruelty, perversity, barbarity, perfidy, evil intention
+
+Ace of Pentacles | perfect contentment, felicity, ecstasy; speedy intelligence; gold | the evil side of wealth, bad intelligence; also great riches
+Two of Pentacles | gaiety, recreation and its connexions; news and messages in writing; obstacles, agitation, trouble, embroilment | enforced gaiety, simulated enjoyment, literal sense, handwriting, composition, letters of exchange
+Three of Pentacles | metier, trade, skilled labour; nobility, aristocracy, renown, glory | mediocrity in work and otherwise, puerility, pettiness, weakness
+Four of Pentacles | the surety of possessions, cleaving to that which one has; gift, legacy, inheritance | suspense, delay, opposition
+Five of Pentacles | material trouble above all, destitution or otherwise; for some, love and lovers; concordance, affinities | disorder, chaos, ruin, discord, profligacy
+Six of Pentacles | presents, gifts, gratification; attention, vigilance; now is the accepted time, present prosperity | desire, cupidity, envy, jealousy, illusion
+Seven of Pentacles | money, business, barter; altercation, quarrels; innocence, ingenuity, purgation | cause for anxiety regarding money which it may be proposed to lend; impatience, apprehension, suspicion
+Eight of Pentacles | work, employment, commission, craftsmanship; skill in craft and business, perhaps in the preparatory stage | voided ambition, vanity, cupidity, exaction, usury; skill in the sense of the ingenious mind turned to cunning
+Nine of Pentacles | prudence, safety, success, accomplishment, certitude, discernment | roguery, deception, voided project, bad faith
+Ten of Pentacles | gain, riches; family matters, archives, extraction, the abode of a family | chance, fatality, loss, robbery, games of hazard; sometimes gift, dowry, pension
+Page of Pentacles | application, study, scholarship, reflection; news, messages; rule, management | prodigality, dissipation, liberality, luxury; unfavourable news
+Knight of Pentacles | utility, serviceableness, interest, responsibility, rectitude | inertia, idleness, repose of that kind, stagnation; placidity, discouragement, carelessness
+Queen of Pentacles | opulence, generosity, magnificence, security, liberty | evil, suspicion, suspense, fear, mistrust
+King of Pentacles | valour, realizing intelligence, business and normal intellectual aptitude, sometimes mathematical gifts; success in these paths | vice, weakness, ugliness, perversity, corruption, peril

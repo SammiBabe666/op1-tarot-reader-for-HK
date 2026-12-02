@@ -1,0 +1,574 @@
+# TAROT ORACLE - Major Arcana. Original writing grounded in A. E. Waite, The Pictorial Key to the Tarot (1910).
+# Waite source notes for each card: data/waite_notes.txt and docs/WAITE_SOURCES.md.
+
+## The Fool | major | 0
+explain: A young wanderer steps toward a cliff edge, carefree. The card of beginnings taken without a map.
+symbol: A white sun, a small bag, a white rose and a dog at the heels: the spirit going out in search of experience.
+light: Fresh innocence, the courage to begin, a heart that has not yet learned to be afraid.
+shadow: Folly and heedless excess, the step taken because the edge was never seen.
++word: folly
++theme: a reckless first step
++tone: T
++kw: folly, extravagance, frenzy
++glance: You walk lightly toward an edge you have not yet looked down.
++reflect: Waite names this card folly, mania and extravagance. It is the bright foolishness of beginnings, full of light, yet blind to the drop below.
++ask: What would you begin if you did not need to know where it ends?
++past: Once you leapt before you looked, and some part of the journey since was born from that wild first step.
++present: Something in you longs to set out now, lightly and unguarded; take one breath at the edge before the leap.
++future: A sudden, unreasoned beginning may call to you; it could bring freedom, or a fall, depending on your care.
+-word: neglect
+-theme: a careless drifting
+-tone: S
+-kw: negligence, apathy, vanity
+-glance: The journey stalls; what was free has become careless.
+-reflect: Reversed, Waite gives negligence, absence, apathy and vanity. The wanderer no longer leaps; he drifts, and lets things fall where they will.
+-ask: What have you stopped tending because it no longer felt new?
+-past: A season of drifting and quiet neglect may have let something slip away while your eyes were elsewhere.
+-present: Apathy wears the mask of ease here; notice what you are leaving untended simply because it asks for effort.
+-future: If carelessness continues, small things may scatter; a little attention now could keep the path from fading.
+
+## The Magician | major | 1
+explain: A figure raises a wand to the sky and points to the earth: the will that turns thought into deed.
+symbol: The four suit emblems on the table, the infinity sign above his head: as above, so below.
+light: Skill, focus and the power to make use of everything already at hand.
+shadow: Will turned into trickery, cleverness used to deceive.
++word: will
++theme: a gathering of will
++tone: L
++kw: skill, subtlety, will
++glance: All the tools are on the table; your will is the missing hand.
++reflect: Waite gives skill, diplomacy and subtlety, and also self-confidence and will. Here the divine and the earthly meet through one steady, deliberate act.
++ask: What could you shape now if you trusted your own hand?
++past: A moment when you gathered your skill and chose to act has shaped much of what now stands around you.
++present: Your means are ready and your mind is clear enough; the question is only whether you will lift the wand.
++future: A chance to work real change may arrive, asking skill and intention more than luck.
+-word: disquiet
+-theme: a troubled mind
+-tone: S
+-kw: mental unease, disgrace
+-glance: The current is broken; the mind turns restless against itself.
+-reflect: Reversed, Waite speaks of the physician and the magus, of mental unease, disgrace and disquiet. The power is still present, but the channel is troubled.
+-ask: Where has your cleverness begun to work against you?
+-past: An old restlessness of mind, or a power misused, may still hum beneath the surface of your choices.
+-present: Your thoughts scatter faster than you can gather them; healing, not cunning, may be what this hour needs.
+-future: Unease may grow if gifts are spent on show; there may yet be a quieter way to use them well.
+
+## The High Priestess | major | 2
+explain: A veiled woman sits between two pillars, a scroll half hidden in her lap: knowledge that is kept, not told.
+symbol: The pillars of Boaz and Jachin, the veil of pomegranates, the moon at her feet: the threshold of secret wisdom.
+light: Silence, intuition, patient wisdom that knows when not to speak.
+shadow: Knowledge kept so close it becomes coldness, or a surface learning that only pretends to depth.
++word: silence
++theme: a held silence
++tone: T
++kw: secrets, silence, the unrevealed
++glance: A veil hangs before you now; what you seek is near, but not yet spoken.
++reflect: Waite names secrets, mystery, silence and the future as yet unrevealed. She keeps the scroll half hidden: the answer is not absent, only withheld.
++ask: What do you already know in the quiet, that you have not yet let yourself hear?
++past: Something learned in silence, and perhaps never spoken, has quietly guided the road that brought you here.
++present: Not every question wants an answer yet; patience may show more than any question pressed too hard.
++future: A hidden matter may slowly come to light, as long as you are willing to wait at the veil.
+-word: ardour
+-theme: a restless ardour
+-tone: S
+-kw: ardour, conceit, shallow lore
+-glance: The veil is torn by haste; passion speaks louder than wisdom.
+-reflect: Reversed, Waite gives passion, moral or physical ardour, conceit and surface knowledge. The temple is entered too quickly, and its stillness is lost.
+-ask: Where are you mistaking a strong feeling for a deep knowing?
+-past: A time of heat and certainty, built on what you only half understood, may still colour how you see things.
+-present: Feeling runs hot and fast; take care that knowing a little does not persuade you that you know it all.
+-future: Haste may draw you to grasp at mysteries too soon; a cooler mind could let them open in their own time.
+
+## The Empress | major | 3
+explain: A crowned woman rests in a field of ripening wheat: abundance, growth and the fertile world.
+symbol: Twelve stars in her crown, the sign of Venus on her shield, a stream falling through the trees.
+light: Fruitfulness, nurture, the long patience of things that grow.
+shadow: Doubt and difficulty in what is still unknown, growth that wavers before it can root.
++word: fruitfulness
++theme: a fruitful season
++tone: L
++kw: fruitfulness, action, initiative
++glance: What you have planted is ripening, slowly, in its own good season.
++reflect: Waite gives fruitfulness, action, initiative and length of days, yet also the unknown and the clandestine. Growth begins in darkness before it rises into the light.
++ask: What in your life is asking to be tended rather than pushed?
++past: A season of care and quiet growing laid down roots that still feed you, though you may have forgotten planting them.
++present: Something fertile is underway; give it warmth and time rather than demands, and it may outgrow your hopes.
++future: A ripening may come, of a work or a bond, if what is begun now is given room to grow.
+-word: clarity
+-theme: a slow unravelling
+-tone: T
+-kw: light, truth, vacillation
+-glance: A tangle loosens; the truth comes out, though the will still wavers.
+-reflect: Reversed, Waite speaks of light, truth, the unravelling of involved matters and public rejoicing, but also of vacillation. Clarity arrives, though resolve may not.
+-ask: Now that you can see more clearly, what still keeps you from choosing?
+-past: A knot of confusion was once untied, and that clearing still shapes how much you trust what you see.
+-present: Matters are coming plain before you; beware of wavering so long that the moment of clarity passes.
+-future: A truth may surface and something tangled may unwind; whether you act on it may remain your own question.
+
+## The Emperor | major | 4
+explain: A stern ruler on a stone throne, the ram at its corners: order, structure and the authority to protect.
+symbol: The ankh sceptre and the globe, armour beneath the robe, a barren mountain behind: power made firm.
+light: Stability, protection, the strength to build lasting structure.
+shadow: Rigidity, power that grows cold, rule that forgets why it was given.
++word: order
++theme: a firm foundation
++tone: L
++kw: stability, power, protection
++glance: Stand firm; you are strong enough to hold what must be held.
++reflect: Waite gives stability, power, protection and realization; aid, reason, conviction, authority and will. This is the throne built to shelter others, not only itself.
++ask: Where do you need firmer ground beneath your feet?
++past: A firm hand, perhaps your own, perhaps another, once built the walls that still give your life its shape.
++present: The moment asks for steadiness and clear rules; your strength now lies in what you can hold together.
++future: A foundation may be laid that will outlast doubt, if you are willing to take on the weight of it.
+-word: immaturity
+-theme: an unsteady throne
+-tone: T
+-kw: kindness, obstruction, youth
+-glance: Kindness softens the throne, but the order underneath begins to slip.
+-reflect: Reversed, Waite gives benevolence, compassion and credit, and also confusion, obstruction and immaturity. Warmth enters, yet the structure weakens.
+-ask: Where has gentleness become an excuse for avoiding the harder task?
+-past: Authority that was kind but unsteady, or not yet grown, may have left you building without a firm frame.
+-present: Compassion is present, yet something obstructs the work; a little more maturity may serve better than more mercy.
+-future: Plans may stall against obstacles or an untested hand; patience in growing up to the task may open the way.
+
+## The Hierophant | major | 5
+explain: A priest-teacher raises his hand in blessing over two kneeling followers: tradition and its keys.
+symbol: Crossed keys at his feet, the triple crown, two pillars: the outer doctrine that guards an inner door.
+light: Guidance, belonging, the mercy and wisdom held in tradition.
+shadow: Servitude to custom, conforming until your own voice falls silent.
++word: tradition
++theme: an old covenant
++tone: T
++kw: alliance, servitude, mercy
++glance: The old ways offer a key; ask whether it opens your door or another.
++reflect: Waite gives marriage alliance, captivity and servitude, and also mercy, goodness and inspiration. The bond of tradition can bless and bind in the same gesture.
++ask: Which inherited rule do you keep out of faith, and which out of fear?
++past: A teaching, a vow or a family rule once given to you still quietly decides much of what you allow yourself.
++present: You stand among customs and counsel; take what is merciful in them and question what only binds.
++future: A union or commitment may be offered, carrying both a blessing and a duty that you would need to weigh.
+-word: concord
+-theme: a softened bond
+-tone: T
+-kw: concord, overkindness, weakness
+-glance: Harmony comes easily, perhaps too easily to last.
+-reflect: Reversed, Waite gives society, good understanding and concord, but also overkindness and weakness. Fellowship is warm, though its edges may blur.
+-ask: Where does your wish to be agreeable outweigh your wish to be honest?
+-past: A time of easy agreement, of keeping the peace at any cost, may have left some truths unspoken.
+-present: Good company and understanding surround you; take care that softness does not become a quiet surrender.
+-future: Friendship and accord may grow, but too much yielding could weaken what you would want to protect.
+
+## The Lovers | major | 6
+explain: A man and a woman stand beneath a winged angel in a garden: love, choice and union.
+symbol: The tree of knowledge with its serpent, the tree of flames, the great angel: love before the fall, and the trial of it.
+light: Attraction, harmony, a bond that has passed through trial and holds.
+shadow: Choice made in haste, union that cannot bear the weight it was given.
++word: union
++theme: a chosen bond
++tone: L
++kw: love, beauty, trials overcome
++glance: Two paths, two hearts, one honest choice to make.
++reflect: Waite gives attraction, love, beauty and trials overcome. It is less the rush of romance than the harder beauty of a bond that has been tested.
++ask: What are you choosing, when you choose who and what you love?
++past: A bond, or a choice of the heart, once tested you, and how you met that trial still lives in you.
++present: Love or a deep agreement is near; it may ask you to choose with your whole heart, not half of it.
++future: A union may form, of people or of purposes, strong enough to carry you if it is chosen with open eyes.
+-word: frustration
+-theme: a broken design
+-tone: S
+-kw: failure, foolish designs
+-glance: The plan was made of longing more than sense, and now it falters.
+-reflect: Reversed, Waite gives failure and foolish designs, the frustration of marriage and contrarieties of every kind. Desire has outrun judgment.
+-ask: Which hope have you built without asking whether it can stand?
+-past: A design of the heart that did not hold may still shape how carefully you now approach love.
+-present: Something you set your heart on meets resistance; it may help to see the plan as it is, not as you wished.
+-future: Contrary forces may thwart a plan built too quickly; a slower, clearer choice could spare you that.
+
+## The Chariot | major | 7
+explain: A crowned warrior stands in a chariot drawn by two sphinxes, one dark and one light: victory by mastery.
+symbol: The starry canopy, the sphinxes pulling in different ways, no reins in his hands: conquest held by will alone.
+light: Triumph, self-command, the drive that carries you through.
+shadow: Victory that turns into presumption, force that seeks vengeance.
++word: triumph
++theme: a hard-won victory
++tone: L
++kw: succour, providence, triumph
++glance: Hold the opposing forces steady and they will carry you forward.
++reflect: Waite gives succour and providence, and also war, triumph, presumption and vengeance. Victory is near, but it can harden into pride.
++ask: What are you driving toward, and does it serve the one who drives?
++past: A struggle you once mastered, by holding together what pulled apart, gave you strength you still carry.
++present: Opposing forces pull at you; with steadiness rather than force, you may still turn them into motion.
++future: A victory may be within reach; whether it becomes pride or providence may depend on how you hold it.
+-word: defeat
+-theme: a lost course
+-tone: S
+-kw: riot, quarrel, defeat
+-glance: The sphinxes pull apart; the course is lost in quarrel.
+-reflect: Reversed, Waite gives riot, quarrel, dispute, litigation and defeat. The forces that should carry the chariot now tear against each other.
+-ask: Which inner conflict is stealing the strength you need to move?
+-past: A struggle that fell into dispute, or a battle lost, may still sit heavily in the way you approach a fight.
+-present: Quarrel and opposing aims stall your progress; mending the split within may matter more than winning outside.
+-future: If the conflict persists, effort may scatter into disputes; reconciling what pulls apart could change the course.
+
+## Strength | major | 8
+explain: A woman gently closes the jaws of a lion: courage that is quiet, and power that does not need force.
+symbol: The infinity sign over her head, the garland of roses binding woman and lion: passion tamed by love.
+light: Courage, patience, the gentle strength that masters rather than crushes.
+shadow: Power turned to tyranny, or courage that fails at the moment it is needed.
++word: courage
++theme: a gentle courage
++tone: L
++kw: power, courage, magnanimity
++glance: Gentleness is your strength now; the wild thing will yield to calm.
++reflect: Waite gives power, energy, action, courage and magnanimity, with success and honours. It is the strength that tames the lion through love, not chains.
++ask: What wild part of you needs patience instead of punishment?
++past: You once found the courage to face something fierce, perhaps within yourself, and that grace still steadies you.
++present: A force before you, or within you, asks for calm courage; soft hands may achieve what a fist could not.
++future: Inner strength may grow until it carries you through a trial with dignity, if you keep faith with gentleness.
+-word: tyranny
+-theme: a misused power
+-tone: S
+-kw: despotism, weakness, discord
+-glance: The lion is loose, or the hand that held it has become cruel.
+-reflect: Reversed, Waite gives despotism, abuse of power, weakness, discord and disgrace. Strength has fallen out of balance, either into force or into collapse.
+-ask: Are you holding on too hard, or have you let go of something you needed?
+-past: A time when power was misused, by you or upon you, may still echo in how you meet conflict.
+-present: Either force or weakness rules the moment; neither is true strength, and both may cost you dearly.
+-future: If balance is not restored, discord may follow; there could still be time to soften the grip or find your nerve.
+
+## The Hermit | major | 9
+explain: An old man stands alone on a peak, holding up a lantern: wisdom sought in solitude.
+symbol: The lantern with its six-pointed star, the staff, the grey cloak: the light of the one who has gone ahead.
+light: Prudence, inner guidance, the wisdom that comes from withdrawing.
+shadow: Isolation, secrecy turned into deceit, caution without reason.
++word: prudence
++theme: a lantern in solitude
++tone: T
++kw: prudence, circumspection
++glance: Step away from the crowd; your own small light is enough.
++reflect: Waite gives prudence and circumspection, and darker readings: treason, dissimulation, roguery and corruption. Solitude can yield wisdom, or a hiding place.
++ask: What can only be heard when you are alone?
++past: A period of solitude may have taught you to find answers beyond the voices of others.
++present: Withdraw for a while and carry your own lantern; not everyone around you may be all they seem.
++future: A time of retreat may come, offering a quieter wisdom than you would find among others.
+-word: concealment
+-theme: a fearful hiding
+-tone: S
+-kw: concealment, disguise, fear
+-glance: The lantern is hidden; caution has become a hiding place.
+-reflect: Reversed, Waite gives concealment, disguise, policy, fear and unreasoned caution. The hermit no longer seeks the light; he is avoiding being seen.
+-ask: What are you hiding from that might be gentler than you fear?
+-past: An old habit of hiding, or of caution without cause, may have kept you safe but also kept you small.
+-present: Fear dresses itself as wisdom here; ask whether this withdrawal protects you or only keeps you from life.
+-future: Too much caution could close doors that need only to be knocked on; the light may ask to be uncovered.
+
+## Wheel of Fortune | major | 10
+explain: A great wheel turns in the sky among strange creatures: fate, cycles, and the turning of luck.
+symbol: The sphinx above, the serpent descending, Anubis rising, and the four living creatures at the corners.
+light: Good fortune, success, the moment when the turning wheel lifts you.
+shadow: Excess and superfluity, too much of a good thing, the wheel turning past its height.
++word: fortune
++theme: a turning of fortune
++tone: L
++kw: destiny, fortune, success
++glance: The wheel is turning in your favour; ride it with open eyes.
++reflect: Waite gives destiny, fortune, success, elevation, luck and felicity. What rises will turn again, yet for now the wheel lifts you.
++ask: What would you do differently if you knew this luck would not last forever?
++past: A turn of fortune, unexpected and outside your hands, once set you on the course you walk today.
++present: Fortune is moving; you cannot steer the wheel, but you can choose how you meet its turning.
++future: A rise in fortune may arrive, a change of luck or circumstance, perhaps sooner than you expect.
+-word: excess
+-theme: an overflowing wheel
+-tone: T
+-kw: increase, abundance, superfluity
+-glance: There is plenty now, perhaps more than you need.
+-reflect: Reversed, Waite gives increase, abundance and superfluity. Not ill luck, but too much: the wheel overfills its cup.
+-ask: What in your life has grown beyond what you can truly hold?
+-past: A season of plenty, maybe more than was good for you, still shapes what you expect from life.
+-present: Abundance surrounds you; take care that more does not crowd out what is worth keeping.
+-future: Increase may come, yet excess could follow close behind; measure may preserve what good fortune brings.
+
+## Justice | major | 11
+explain: A crowned figure holds a sword upright and a pair of scales: fairness, truth and consequence.
+symbol: The balanced scales, the two-edged sword, the purple veil between the pillars: law that weighs and cuts.
+light: Equity, honesty, the right outcome for the deserving.
+shadow: Severity, bias, a judgment entangled in rules and pride.
++word: equity
++theme: a fair weighing
++tone: L
++kw: equity, rightness, probity
++glance: The scales are fair; what is true will be weighed as true.
++reflect: Waite gives equity, rightness, probity and executive power, with triumph of the deserving side in law. Honest actions find their balance.
++ask: What would you decide now if you could only act with complete honesty?
++past: A decision weighed fairly, or a debt rightly settled, has shaped the ground you stand on now.
++present: Truth and consequence are close at hand; act with honesty and the scales may favour you.
++future: A fair outcome may come to a matter in question, if what you bring to it is honest.
+-word: bias
+-theme: a harsh judgment
+-tone: S
+-kw: legal tangles, bias, severity
+-glance: The scales tilt; law and pride grow harsh and tangled.
+-reflect: Reversed, Waite gives law in all its departments, legal complications, bigotry, bias and excessive severity. Justice is present, but its hand is heavy.
+-ask: Where are you judging, or being judged, without mercy?
+-past: A harsh or biased judgment, given or received, may still weigh on how fairly you treat yourself.
+-present: Rules and grievances knot together; severity may win the argument and still lose the truth.
+-future: Complications or an uneven judgment could arise; fairness may require more patience than force.
+
+## The Hanged Man | major | 12
+explain: A man hangs upside down from a living tree, calm, his head ringed with light: surrender that reveals.
+symbol: The tau-shaped tree, the halo of light, the crossed leg: a suspension that is not suffering but vision.
+light: Wisdom through sacrifice, intuition, seeing the world from another angle.
+shadow: Self-interest, losing yourself in what the crowd thinks.
++word: surrender
++theme: a willing surrender
++tone: T
++kw: wisdom, sacrifice, intuition
++glance: Stop struggling; from upside down the world may finally make sense.
++reflect: Waite gives wisdom, circumspection, discernment, trials, sacrifice, intuition, divination and prophecy. The pause is not defeat but an opening.
++ask: What might you see if you stopped trying to stand upright for a while?
++past: A sacrifice, or a time of suspension you did not choose, quietly taught you to see in another way.
++present: This is a pause rather than a failure; let go of control, and a new understanding may come.
++future: A season of waiting may arrive, bringing insight if you allow it instead of fighting it.
+-word: the crowd
+-theme: a captured self
+-tone: S
+-kw: selfishness, the crowd
+-glance: You have come down from the tree, but only into the crowd.
+-reflect: Reversed, Waite gives selfishness, the crowd and the body politic. The inner vision is traded for comfort and the opinions of others.
+-ask: Whose voice have you mistaken for your own?
+-past: A time when you followed the crowd, or guarded only yourself, may have cost a deeper sight.
+-present: The noise of others is loud here; your own seeing may need protecting from what everyone thinks.
+-future: If you lean on approval, the deeper lesson may be missed; solitude could return it to you.
+
+## Death | major | 13
+explain: A skeleton in black armour rides a white horse; kings fall and children kneel: an ending that clears the way.
+symbol: The black banner with its white rose, the sun rising between two towers: endings that carry a hidden dawn.
+light: Release, transformation, the end that makes room for what comes after.
+shadow: Fear of change that turns ending into stagnation.
++word: ending
++theme: a necessary ending
++tone: S
++kw: end, mortality, destruction
++glance: Something is ending; let it, and see what the dawn behind it holds.
++reflect: Waite gives end, mortality, destruction and corruption, and the loss of a benefactor. Hard as it reads, the sun still rises between the towers behind the rider.
++ask: What are you keeping alive that has already finished?
++past: An ending you lived through, perhaps sudden, perhaps slow, cleared the ground for who you are now.
++present: A chapter is closing; resisting may only prolong the loss, while release may let you breathe again.
++future: A change may come that feels like an ending, yet it could be the clearing where something new can grow.
+-word: lethargy
+-theme: a deep stillness
+-tone: S
+-kw: inertia, sleep, lethargy
+-glance: The ending will not come, and so nothing new can begin.
+-reflect: Reversed, Waite gives inertia, sleep, lethargy, petrifaction and somnambulism, with hope destroyed. The change is held back, and life grows still.
+-ask: What would it cost you to finally let this end?
+-past: A time when nothing would move, when you slept through what needed to change, still lingers at your back.
+-present: You may feel frozen, half awake; even a small ending could let some life return.
+-future: If the old is not released, stagnation may deepen; a single brave step could break the stillness.
+
+## Temperance | major | 14
+explain: An angel pours water between two cups, one foot on land and one in the stream: the art of balance.
+symbol: The triangle within the square on the breast, the path to the far crown, irises by the water.
+light: Moderation, patience, the healing blend of opposites.
+shadow: Discord between rival interests, the mixing that will not mix.
++word: balance
++theme: a patient blending
++tone: L
++kw: economy, moderation, management
++glance: Pour slowly; balance is made, not found.
++reflect: Waite gives economy, moderation, frugality, management and accommodation. The angel teaches the patient mixing of what seems opposed.
++ask: What two parts of your life need to flow into one another?
++past: A time of patient balance, of learning to do just enough, has taught you more than any grand gesture.
++present: The moment asks for moderation; careful blending may heal what extremes have pulled apart.
++future: A gentler, more balanced way may open, if you are willing to go slowly and keep the measure.
+-word: discord
+-theme: a quarrel of interests
+-tone: S
+-kw: disunion, rival interests
+-glance: The cups will not mix; rival interests pull the water apart.
+-reflect: Reversed, Waite gives matters of churches, sects and the priesthood, disunion, unfortunate combinations and competing interests. Balance is lost among factions.
+-ask: Which loyalties within you are working against each other?
+-past: A split between groups, beliefs or parts of yourself may have left a quarrel still unresolved.
+-present: Competing interests crowd the moment; forcing them together may only deepen the discord.
+-future: Unfortunate alliances or divided aims could arise; choosing what truly belongs together may help.
+
+## The Devil | major | 15
+explain: A horned figure crouches above two chained figures who could slip their loose chains: bondage and desire.
+symbol: The inverted pentagram, the torch pointing down, the chains loose around the necks of the bound pair.
+light: Raw force and passion, the great effort that fate demands, not evil in itself.
+shadow: Bondage to desire, a fate accepted in weakness and blindness.
++word: fatality
++theme: a binding fate
++tone: S
++kw: violence, force, fatality
++glance: The chains are loose; part of you knows you could step free.
++reflect: Waite gives ravage, violence, vehemence, extraordinary efforts and fatality, yet he adds it is that which is predestined, but not for that reason evil.
++ask: What chain do you keep wearing because it feels familiar?
++past: A powerful pull, a fate or a hunger you could not resist, once bound you and still shapes your choices.
++present: Intense forces surround you; they need not be evil, but notice where they hold you without your consent.
++future: Something strong and fated may come; great effort could turn it toward freedom rather than bondage.
+-word: blindness
+-theme: a petty blindness
+-tone: S
+-kw: ill fate, weakness, blindness
+-glance: The force is smaller now, but so is the vision that might escape it.
+-reflect: Reversed, Waite gives evil fatality, weakness, pettiness and blindness. The great force shrinks into small habits that are harder to see.
+-ask: What small habit has quietly become your master?
+-past: Small weaknesses, unseen at the time, may have tied knots you are only now beginning to notice.
+-present: You may be bound by something petty that hides in plain sight; looking at it plainly could loosen it.
+-future: If blindness persists, a small fault could grow into a fate; clear eyes may yet prevent it.
+
+## The Tower | major | 16
+explain: Lightning strikes a crowned tower; figures fall from its windows: sudden collapse of what seemed secure.
+symbol: The crown struck from the summit, flames from the windows, the falling figures: pride brought low.
+light: A sudden truth that shatters illusion and lets the air in.
+shadow: Ruin, calamity, the fall that comes without warning.
++word: ruin
++theme: a sudden fall
++tone: S
++kw: distress, ruin, catastrophe
++glance: What was built on false ground is shaking now.
++reflect: Waite gives misery, distress, indigence, adversity, calamity, disgrace and ruin, an unforeseen catastrophe. Yet the walls that fall were never truly safe.
++ask: Which belief about your life is held up only by your fear of its fall?
++past: A sudden collapse once tore down something you thought secure, and you have been rebuilding since.
++present: A structure around you may be shaking; what is true will remain when the dust settles.
++future: An upheaval may come, unwelcome and abrupt, and yet it could free you from what was never sound.
+-word: lesser ruin
+-theme: a lesser ruin
+-tone: S
+-kw: lesser ruin, oppression
+-glance: The walls fall more quietly, yet something still holds you captive.
+-reflect: Reversed, Waite gives the same ruin in a lesser degree, and also oppression, imprisonment and tyranny. The fall is softened, but the walls may become a cell.
+-ask: What confines you that you have mistaken for shelter?
+-past: A smaller collapse, or a long confinement, may have taught you to live inside walls you never chose.
+-present: The crisis is muted, yet something oppressive lingers; notice where safety has turned into a cage.
+-future: Should the walls come down, they may fall more quietly than you fear; yet watch for what still holds you captive.
+
+## The Star | major | 17
+explain: A naked woman kneels by a pool, pouring water onto land and sea beneath a great star: hope after the storm.
+symbol: One great star and seven small, the bird on the tree, water given to earth and to water: grace that renews.
+light: Hope, renewal, bright prospects after loss.
+shadow: Privation and abandonment, or a pride that refuses help.
++word: hope
++theme: a returning hope
++tone: T
++kw: loss, privation, bright hope
++glance: Even after loss, a star is rising to guide you.
++reflect: Waite gives loss, theft, privation and abandonment, and in another reading, hope and bright prospects. The star shines most clearly over what has been stripped bare.
++ask: What hope have you set down that might be ready to be picked up again?
++past: A loss, or a time of being left behind, once stripped you bare, and from it a quiet hope was born.
++present: You may feel exposed or bereft, yet the star still shines; renewal often begins at the lowest point.
++future: Renewed hope may emerge when you allow yourself to believe in possibilities again.
+-word: arrogance
+-theme: a proud powerlessness
+-tone: S
+-kw: arrogance, haughtiness
+-glance: The star is clouded by pride; help is near but refused.
+-reflect: Reversed, Waite gives arrogance, haughtiness and impotence. The gift is still present, but a proud heart will not kneel to receive it.
+-ask: What help have you turned away because accepting it felt like weakness?
+-past: A time of pride, or of feeling powerless behind a proud face, may have kept a blessing at a distance.
+-present: Haughtiness and helplessness may be two sides of the same fear; softening could let the light back in.
+-future: If pride holds, hope may stay out of reach; humility could turn the star toward you again.
+
+## The Moon | major | 18
+explain: A moon looms over a path between two towers; a dog and a wolf howl, a crayfish climbs from the water.
+symbol: The path into the unknown, the creature from the deep, the dew of thought falling: the twilight of the mind.
+light: Imagination, the strange gifts of intuition and dream.
+shadow: Fear, deception and error, enemies hidden in the dark.
++word: illusion
++theme: a twilight of fears
++tone: S
++kw: hidden foes, deception, error
++glance: Not everything here is as it appears; walk slowly in this light.
++reflect: Waite gives hidden enemies, danger, calumny, darkness, terror, deception, occult forces and error. The path is real, but the light that shows it lies.
++ask: Which of your fears is a truth, and which only a shadow on the path?
++past: A time of confusion or deception, when nothing was as it seemed, still casts long shadows on what you trust.
++present: Not everything before you is as it appears; give yourself time to distinguish intuition from fear.
++future: Uncertain paths may lie ahead; patience and a steady heart could carry you safely through the twilight.
+-word: instability
+-theme: a wavering shadow
+-tone: T
+-kw: instability, lesser deceit
+-glance: The fog is thinning; what remains is only a flicker of doubt.
+-reflect: Reversed, Waite gives instability, inconstancy, silence and lesser degrees of deception and error. The night is not over, but it is lighter.
+-ask: What would steady you, while the light is still uncertain?
+-past: A season of shifting moods and small deceptions has passed, yet it may still make you wary.
+-present: Things waver and change their faces; small errors are possible, but the great fear is fading.
+-future: Inconstancy may follow you a while longer; a quiet, steady pace could see you through to clear day.
+
+## The Sun | major | 19
+explain: A child rides a white horse beneath a radiant sun, sunflowers behind a wall: joy, clarity, life.
+symbol: The red banner, the naked child, the sunflowers turned toward him: innocence reborn in the light.
+light: Happiness, contentment, warmth shared openly.
+shadow: The same joy in a lesser measure, a sun dimmed by cloud.
++word: joy
++theme: a clear joy
++tone: L
++kw: happiness, contentment
++glance: The sun is on you; let yourself be glad.
++reflect: Waite gives material happiness, fortunate marriage and contentment. It is the simplest blessing in the deck: life in the open light.
++ask: What joy are you allowed to feel today without earning it?
++past: A time of open joy, perhaps in childhood, perhaps more recent, still warms the ground you walk on.
++present: Light and contentment are present; receive them fully rather than waiting for the shadow.
++future: Happiness may grow, in a bond or a home, warm and plain as daylight, if you let it in.
+-word: lesser light
+-theme: a clouded sun
+-tone: T
+-kw: happiness in lesser measure
+-glance: The sun still shines, though thinly through the clouds.
+-reflect: Reversed, Waite gives the same meanings in a lesser sense. The joy is real, but partial; it asks to be noticed rather than expected.
+-ask: Can you be grateful for a light that is not complete?
+-past: A happiness that was real but incomplete may have taught you to expect less than you deserve.
+-present: Joy is present in smaller measure; tending it may let it grow brighter.
+-future: Contentment may come, though perhaps more modestly than hoped; it could still be enough to warm you.
+
+## Judgement | major | 20
+explain: An angel sounds a trumpet and the dead rise from their coffins, arms open: awakening and renewal.
+symbol: The banner with its cross, the figures rising from the sea, the trumpet call: the summons to rise.
+light: Renewal, awakening, a call answered.
+shadow: Timidity, the call heard but not answered.
++word: awakening
++theme: a summons to rise
++tone: L
++kw: change, renewal, outcome
++glance: A call is sounding; something in you is ready to rise.
++reflect: Waite gives change of position, renewal and outcome, and in another account, loss through a lawsuit. It is the hour of awakening, when what slept is called back.
++ask: What part of you has been waiting for permission to rise?
++past: A turning point, a call you answered or a reckoning you faced, changed your position in life.
++present: A summons is in the air; this may be the moment to rise from what has held you down.
++future: Renewal may come, a change of station or an outcome long awaited, if you are ready to answer.
+-word: hesitation
+-theme: a hesitant verdict
+-tone: T
+-kw: weakness, timidity, decision
+-glance: The trumpet sounds, but you hesitate at the edge of the grave.
+-reflect: Reversed, Waite gives weakness, pusillanimity and simplicity, and also deliberation, decision and sentence. The call is heard, but courage lags behind.
+-ask: What decision are you postponing out of fear of its verdict?
+-past: A moment when you held back from a call may still ask to be answered.
+-present: Deliberation is necessary, but timidity may be posing as it; the verdict is yours to give.
+-future: A decision or sentence may approach; facing it squarely could turn it into a beginning.
+
+## The World | major | 21
+explain: A dancing figure within a great wreath, the four living creatures at the corners: completion and wholeness.
+symbol: The oval wreath, the two wands, the four creatures of the evangelists: the circle of the work fulfilled.
+light: Completion, reward, the journey brought home.
+shadow: Fixity, a completion that refuses to move on.
++word: completion
++theme: a circle completed
++tone: L
++kw: success, recompense, voyage
++glance: A circle closes; the reward is the whole of the journey.
++reflect: Waite gives assured success, recompense, voyage, route, emigration, flight and change of place. The work is done, and the world opens wider.
++ask: What have you completed that you have not yet allowed yourself to honour?
++past: A cycle once brought to its close gave you a wholeness that still anchors you.
++present: Things are coming together; a fulfilment, or a journey, may be nearer than it seems.
++future: Success may come, and with it a voyage or change of place, as one chapter completes the next.
+-word: stagnation
+-theme: a stillness that stays
+-tone: S
+-kw: inertia, fixity, stagnation
+-glance: The dance has stopped; what was finished will not let go.
+-reflect: Reversed, Waite gives inertia, fixity, stagnation and permanence. The circle has closed so firmly that nothing new can pass through it.
+-ask: Where has finishing become a reason not to begin again?
+-past: A completed chapter you never quite left may still hold you in its familiar circle.
+-present: Things feel fixed in place; permanence comforts, but it may also be holding the door shut.
+-future: If nothing shifts, stillness may settle in; a small step outside the circle could restart the dance.

@@ -1,0 +1,365 @@
+# TAROT ORACLE - Suit of Wands (fire, will, enterprise). Original writing grounded in Waite (1910).
+
+## Ace of Wands | wands | ace
+explain: A hand from a cloud grasps a sprouting wand: the first spark of a new enterprise.
+symbol: Leaves falling from the living wood, a castle on the far hill: raw creative fire offered from beyond.
+light: Creation, invention, the spark that starts everything.
+shadow: The fire that falls into ruin, a beginning clouded before it can catch.
++word: spark
++theme: a first spark
++tone: L
++kw: creation, enterprise, birth
++glance: A spark is offered to you; the hand is open.
++reflect: Waite gives creation, invention, enterprise, birth and origin, even fortune and inheritance. It is the root of every fire not yet lit.
++ask: What wants to be born through you, if you would only begin?
++past: A beginning, a birth of an idea or a family, once gave you the fire that still drives you.
++present: The seed of an enterprise is in your hand; the spark is real, but it needs your breath to catch.
++future: A new undertaking may come, vital and full of promise, if you take hold of what is offered.
+-word: decadence
+-theme: a fallen fire
+-tone: S
+-kw: fall, decadence, clouded joy
+-glance: The spark sputters; joy is clouded before it can burn.
+-reflect: Reversed, Waite gives fall, decadence, ruin and perdition, and also a certain clouded joy. The fire is present, but it is falling rather than rising.
+-ask: What enthusiasm did you let die before it was given a chance?
+-past: A beginning that failed or faded may still make you hesitate to strike a new spark.
+-present: Something you began is losing its flame; ask whether it needs fuel, or a dignified ending.
+-future: Plans may falter or fall back if neglected; a clouded joy may remain, waiting to clear.
+
+## Two of Wands | wands | two
+explain: A lord stands on his battlements holding a globe, looking out to sea: power that wonders what is beyond.
+symbol: The globe in his hand, the fixed wand at his side, the rose and lily cross on the wall.
+light: Dominion, vision, the riches won by daring.
+shadow: Sadness in the midst of plenty, the weariness of the one who already has much.
++word: dominion
++theme: a lord at the window
++tone: T
++kw: riches, dominion, sadness
++glance: The world is in your hand, and still you look beyond the wall.
++reflect: Waite sets riches, fortune and magnificence beside physical suffering, chagrin and sadness. Here is the lord of the world who finds his world too small.
++ask: What do you possess that no longer feeds you?
++past: A time of mastery, when you held much yet longed for more, has shaped your restless heart.
++present: You may hold power over your situation, yet a quiet sadness asks what lies past these walls.
++future: Greater horizons may beckon; whether they bring riches or weariness may depend on why you go.
+-word: wonder
+-theme: a startled wonder
+-tone: T
+-kw: surprise, wonder, fear
+-glance: Something unexpected arrives, strange and a little frightening.
+-reflect: Reversed, Waite gives surprise, wonder, enchantment and emotion, and also trouble and fear. The world comes to the lord instead of waiting to be conquered.
+-ask: What surprised you lately, and what did it reveal you still fear?
+-past: A surprise, an enchantment or a shock once stirred emotions that still ripple through you.
+-present: Something unforeseen is stirring wonder and unease in equal measure; let both be felt.
+-future: An unexpected turn may come, enchanting or troubling, inviting you to meet it with open eyes.
+
+## Three of Wands | wands | three
+explain: A figure on a cliff watches ships sail out across the sea: plans sent forth, waiting for their return.
+symbol: Three planted staves, the ships of merchandise, the calm watcher on the height.
+light: Established strength, enterprise, trade and able cooperation.
+shadow: The long wait for the ships, toil before reward.
++word: enterprise
++theme: a fleet sent forth
++tone: L
++kw: strength, enterprise, trade
++glance: Your ships are on the water; watch, and trust the voyage.
++reflect: Waite gives established strength, enterprise, effort, trade and discovery: the ships carry merchandise, and an able partner may share the venture.
++ask: What have you already sent out into the world that you need to trust now?
++past: Plans you launched long ago, and partners who helped you, still carry goods toward your harbour.
++present: Your efforts are underway and the ground beneath you is firm; this is a time to watch, not to doubt.
++future: Ventures you begin now may return with rewards, especially if shared with trusted hands.
+-word: respite
+-theme: the end of toil
+-tone: L
+-kw: end of troubles, respite
+-glance: The hard labour is ending; the sea grows calm.
+-reflect: Reversed, Waite gives the end of troubles, suspension or cessation of adversity, toil and disappointment. The struggle is set down, at least for now.
+-ask: Can you let yourself rest now that the storm has passed?
+-past: An end to a long struggle once gave you breath, and taught you that troubles do not last forever.
+-present: Adversity is easing its grip; this respite is real and worth receiving.
+-future: The toil that weighs on you may soon be suspended, and quieter days could follow.
+
+## Four of Wands | wands | four
+explain: A garland hangs between four staves; two women raise flowers before a manor: celebration and home.
+symbol: The floral garland, the bridge to the old manor, the dancing figures: the harvest brought home.
+light: Peace, harmony, a haven and its rejoicing.
+shadow: Very little shadow here; only the risk of taking the haven for granted.
++word: haven
++theme: a harvest home
++tone: L
++kw: repose, harmony, prosperity
++glance: The harvest is home; rest beneath the garland.
++reflect: Waite gives country life, a haven of refuge, domestic harvest-home, repose, concord, harmony, prosperity and peace. A simple, lasting gladness.
++ask: Where is your haven, and when did you last truly rest there?
++past: A place or a time of peace and welcome gave you a refuge you can still return to in memory.
++present: Harmony is present or very near; let yourself celebrate what has been gathered in.
++future: A happy gathering, a homecoming or a season of peace may lie ahead.
+-word: felicity
+-theme: a steady felicity
+-tone: L
+-kw: increase, felicity, beauty
+-glance: Even turned, the garland still blooms; good things keep growing.
+-reflect: Reversed, Waite says the meaning remains unaltered: prosperity, increase, felicity, beauty and embellishment. Some blessings do not turn.
+-ask: What good thing in your life has stayed constant, unnoticed?
+-past: A blessing that endured through change has quietly sheltered you more than you knew.
+-present: Things are lovelier than they seem; a little attention may reveal how much has quietly grown.
+-future: Increase and beauty may continue to gather around you, whatever else may turn.
+
+## Five of Wands | wands | five
+explain: Five youths brandish staves as if in a sham battle: struggle, rivalry and the contest of life.
+symbol: The staves raised in disorder, none striking true: the fight that is also a game.
+light: Healthy competition, the vigour of striving among equals.
+shadow: Strife for its own sake, the struggle for riches that never ends.
++word: contest
++theme: a mock battle
++tone: T
++kw: competition, struggle
++glance: Everyone is striking and no one is winning; is this a fight or a game?
++reflect: Waite gives imitation, a sham fight, strenuous competition and the struggle in search of riches: the battle of life, played out among equals.
++ask: Which of your struggles would end if you stopped needing to win it?
++past: A time of rivalry and endless striving may have sharpened you, and also worn you down.
++present: Competition surrounds you; some of it is real, and some only noise to be stepped out of.
++future: A contest may come; it could strengthen you, if you remember what you are really fighting for.
+-word: dispute
+-theme: a bitter dispute
+-tone: S
+-kw: litigation, disputes, trickery
+-glance: The game has turned sour; disputes and tricks take the field.
+-reflect: Reversed, Waite gives litigation, disputes, trickery and contradiction. The sham fight is no longer playful; it has become a quarrel with consequences.
+-ask: What argument are you carrying that no longer serves the truth?
+-past: A quarrel or a deceit, perhaps one that went to judgment, may still bristle in your memory.
+-present: Contradictions and sly moves are in the air; clear speech may protect you more than cleverness.
+-future: Disputes may arise, even formal ones; patience and plain dealing could keep them from spreading.
+
+## Six of Wands | wands | six
+explain: A laurelled rider carries a crowned staff through a cheering crowd: victory and public acclaim.
+symbol: The laurel wreath on the staff and on the brow, the proud horse, the following footmen.
+light: Victory, great news, hope crowned with its desire.
+shadow: The fear of the defeated enemy at the gate; the cost of triumph.
++word: victory
++theme: a hope fulfilled
++tone: L
++kw: victory, great news, hope
++glance: The laurels are yours; good news rides toward you.
++reflect: Waite gives the victor triumphing, great news, expectation crowned with its own desire, and hope. The ride home after the long campaign.
++ask: Can you accept recognition without needing it to define you?
++past: A triumph you once earned, and the acclaim that followed, still lends you confidence.
++present: Success or welcome news may be at hand; let it be received with grace.
++future: A hope you hold may be fulfilled, carried home with honour, if you keep your course.
+-word: apprehension
+-theme: an enemy at the gate
+-tone: S
+-kw: fear, treachery, delay
+-glance: The victory feels uncertain; fear waits at the gate.
+-reflect: Reversed, Waite gives apprehension and fear, as of a victorious enemy at the gate, treachery and disloyalty, and indefinite delay.
+-ask: Whose loyalty do you doubt, and what has made you doubt it?
+-past: A betrayal, or a success that was snatched away, may still make you wary of good news.
+-present: Anxiety shadows your progress; delays or divided loyalties may be slowing you down.
+-future: Reward may be postponed or contested; watching your allies carefully could protect what you have won.
+
+## Seven of Wands | wands | seven
+explain: A young man on a height defends himself against six staves rising from below: holding your ground.
+symbol: The one raised staff against many, the high ground, the stance of one outnumbered but not beaten.
+light: Valour, the courage to hold your position against many.
+shadow: The exhaustion of endless defence, the argument that never rests.
++word: valour
++theme: a stand on high ground
++tone: L
++kw: valour, competition, success
++glance: Stand your ground; the height is yours.
++reflect: Waite gives valour, discussion and wordy strife, negotiation, competition and success. You hold the higher place, and you may yet prevail.
++ask: What is truly worth defending, and what are you defending out of habit?
++past: A time when you stood firm against many gave you a courage you can still call upon.
++present: Many voices press against you; your position is strong if you keep your footing.
++future: Challenges may rise against you, yet valour and steadiness could carry you to success.
+-word: perplexity
+-theme: a perplexed defence
+-tone: S
+-kw: perplexity, anxiety, indecision
+-glance: Doubt has entered the fortress; you hesitate on the height.
+-reflect: Reversed, Waite gives perplexity, embarrassment and anxiety, with a caution against indecision. The defender is unsure why he fights.
+-ask: What would you choose if you were not afraid of choosing wrongly?
+-past: A time of anxious indecision may have cost you ground you have not quite reclaimed.
+-present: Perplexity clouds your defence; a single clear choice could steady you more than any argument.
+-future: If indecision lingers, advantage may slip away; a firm decision may still hold the height.
+
+## Eight of Wands | wands | eight
+explain: Eight staves fly through the open sky over a river: swiftness, news, things in motion.
+symbol: The flight of wands in parallel, the open country below: energy released toward its end.
+light: Swiftness, great hope, the arrows of love finding their mark.
+shadow: The same arrows turned to jealousy and quarrel.
++word: swiftness
++theme: a swift arrival
++tone: L
++kw: haste, great hope, speed
++glance: Things are moving fast now; let them fly.
++reflect: Waite gives activity in undertakings, swiftness, an express messenger, great haste and great hope, speed toward an end: even the arrows of love.
++ask: What are you ready to let arrive quickly?
++past: A sudden rush of events, or of love, once carried you farther in days than years had done.
++present: Messages and movement come quickly now; hope is in the air, and decisions may need to be swift.
++future: News or an opportunity may arrive suddenly; being ready could let you ride its speed.
+-word: jealousy
+-theme: a jealous arrow
+-tone: S
+-kw: jealousy, quarrels, conscience
+-glance: The arrows turn inward and sting.
+-reflect: Reversed, Waite gives arrows of jealousy, internal dispute, the stings of conscience, quarrels and domestic disputes. The speed remains, but the aim is cruel.
+-ask: What sting of jealousy or conscience have you not looked at plainly?
+-past: Jealousy or quarrels at home may have left small wounds that still ache when touched.
+-present: Haste breeds friction here; slowing down may soften words that would otherwise wound.
+-future: Disputes may flare quickly; a calm word sent early could turn the arrows aside.
+
+## Nine of Wands | wands | nine
+explain: A wounded man leans on his staff, watchful, eight staves standing behind him: strength in reserve.
+symbol: The bandaged head, the wary glance, the palisade of staves: the fighter who has seen much.
+light: Strength in opposition, the resilience to meet the next attack.
+shadow: Guardedness that never rests, delay and suspicion.
++word: vigilance
++theme: a guarded strength
++tone: T
++kw: strength in opposition
++glance: You are tired, but you are still standing.
++reflect: Waite gives strength in opposition: attacked, this figure will meet the onslaught boldly. Yet he also names delay, suspension and adjournment.
++ask: What are you guarding, and is it still worth the vigil?
++past: You have weathered attacks before, and that resilience, though costly, remains your strength.
++present: Fatigue is real, yet your defences hold; a little more patience may see you through.
++future: Another trial may come, or a delay; your past endurance suggests you could meet it boldly.
+-word: adversity
+-theme: an obstacle course
+-tone: S
+-kw: obstacles, adversity, calamity
+-glance: The palisade breaks; obstacles gather on every side.
+-reflect: Reversed, Waite gives obstacles, adversity and calamity. The strength that once held now finds itself pressed beyond its means.
+-ask: Who could you let stand beside you, so you are not defending alone?
+-past: Hardships that piled up faster than you could meet them may have taught you to expect the worst.
+-present: Obstacles crowd the path; this is a time to seek help, not to prove you can bear it all.
+-future: Difficulties may gather if you go on alone; shared strength could lighten what is coming.
+
+## Ten of Wands | wands | ten
+explain: A man struggles under ten heavy staves, walking toward a distant town: the burden of success.
+symbol: The bowed back, the staves blocking his sight, the home still far ahead.
+light: Fortune and gain carried through effort.
+shadow: Oppression, the weight of what you insisted on carrying.
++word: burden
++theme: a heavy burden
++tone: S
++kw: oppression, false-seeming
++glance: You carry too much to see where you are going.
++reflect: Waite gives oppression simply, and also fortune, gain and success, but oppression of these. He adds false-seeming, disguise and perfidy.
++ask: Which of these burdens was never yours to carry?
++past: Responsibilities you once took on, perhaps too many, still weigh on how you move through life.
++present: The load is heavy, and it blocks your view; setting some of it down may be wisdom, not failure.
++future: If the burden keeps growing, success may become a weight; sharing it could change the road ahead.
+-word: intrigue
+-theme: a tangle of intrigues
+-tone: S
+-kw: difficulties, intrigues
+-glance: The burden is tangled in schemes and contrary forces.
+-reflect: Reversed, Waite gives contrarieties, difficulties and intrigues. The weight is now not only heavy but knotted, with others pulling on the ends.
+-ask: Who else has a hand on the load you carry?
+-past: Difficulties made worse by the schemes of others may have taught you to trust slowly.
+-present: Contrary forces and quiet intrigues complicate your burden; seeing them clearly is the first relief.
+-future: Complications may thicken; untangling one strand at a time could make the load bearable.
+
+## Page of Wands | wands | page
+explain: A young man in a desert landscape holds a tall staff and seems to announce something: news and a fresh spirit.
+symbol: The salamanders on his tunic, the pyramids on the horizon, the staff held like a proclamation.
+light: Faithful tidings, eager messages, the young fire of a new interest.
+shadow: Ill news and indecision, enthusiasm that wavers.
++word: tidings
++theme: a herald of tidings
++tone: L
++kw: faithful envoy, tidings
++glance: News is coming, carried by a faithful hand.
++reflect: Waite gives a dark young man, faithful, a lover or an envoy; strange tidings and family intelligence. A herald bearing something new.
++ask: What message have you been waiting for, and are you ready to hear it?
++past: News once carried to you, or a loyal young friend, opened a door you are still walking through.
++present: A message or a messenger is near; listen for the tone of fresh fire in what arrives.
++future: Tidings may come, perhaps from family or from far away, carrying a spark of something new.
+-word: ill news
+-theme: an uneasy rumour
+-tone: S
+-kw: ill news, indecision
+-glance: The message sours, or the messenger hesitates.
+-reflect: Reversed, Waite gives anecdotes, announcements and evil news, with indecision and the instability that goes with it.
+-ask: What news are you avoiding, and what would it cost to face it?
+-past: A rumour or a piece of unwelcome news may have unsettled you more than the facts deserved.
+-present: Uncertainty and loose talk are about; wait for the full story before you act on half of it.
+-future: Unsettling news may arrive; steadiness in receiving it could limit how far it shakes you.
+
+## Knight of Wands | wands | knight
+explain: A knight on a rearing horse rides past pyramid-like mounds: departure, flight and changing ground.
+symbol: The salamanders on his tunic, the flame-like plumes, the horse in mid-stride: fire on the move.
+light: Departure, adventure, the bold leap to new ground.
+shadow: Rupture and discord, the leaving that breaks things.
++word: departure
++theme: a sudden departure
++tone: T
++kw: departure, flight, change
++glance: The horse is already moving; you are leaving something behind.
++reflect: Waite gives departure, absence, flight, emigration and change of residence. It is the fire that cannot stay, riding toward a horizon still unseen.
++ask: What are you riding toward, and what are you riding away from?
++past: A departure, a move or a flight once changed your landscape entirely.
++present: Restlessness rides with you; a journey or a change of home may be stirring.
++future: A departure may come, perhaps to a new land or house, quick and full of fire.
+-word: rupture
+-theme: a rupture
+-tone: S
+-kw: rupture, division, discord
+-glance: The ride breaks something as it goes.
+-reflect: Reversed, Waite gives rupture, division, interruption and discord. The rider is gone, but he has left a broken gate behind him.
+-ask: What would it take to leave without burning the bridge?
+-past: A rupture, a quarrel at parting or an interruption, may still feel unfinished.
+-present: Division and interruption trouble the moment; impulsive moves may widen the break.
+-future: Discord may follow a hasty change; a gentler leaving could keep the door open.
+
+## Queen of Wands | wands | queen
+explain: A queen sits on a throne of lions holding a sunflower and a staff, a black cat at her feet.
+symbol: The sunflower, the lions, the black cat: warmth and magnetism with a secret, watchful wisdom.
+light: Warmth, honour, loyalty, a loving and capable heart.
+shadow: Jealousy, opposition and deceit when the warmth turns possessive.
++word: warmth
++theme: a warm and loyal heart
++tone: L
++kw: loving, honourable, capable
++glance: A warm, steady presence holds the hearth.
++reflect: Waite gives a dark woman, friendly, chaste, loving and honourable, with love of money or success in business. Magnetism with a good heart.
++ask: Where could your warmth be offered without losing yourself?
++past: A warm, capable woman, or your own warmth, once held things together when they might have scattered.
++present: Generosity and quiet confidence serve you well; your presence may be the steadying force.
++future: Success in work or a loyal friendship may grow from the warmth you choose to give.
+-word: jealousy
+-theme: a guarded hearth
+-tone: T
+-kw: thrift, obliging; jealousy
+-glance: The warmth is still there, but it guards jealously.
+-reflect: Reversed, Waite gives good, economical, obliging and serviceable; yet also opposition, jealousy, even deceit and infidelity. Care can turn possessive.
+-ask: Where does your care for others slip into wanting to control them?
+-past: A protective love that turned jealous, given or received, may still colour your bonds.
+-present: Usefulness and thrift are virtues here, but watch for jealousy beneath the helpfulness.
+-future: Opposition or jealousy may arise in a close bond; honest warmth could still dissolve it.
+
+## King of Wands | wands | king
+explain: A king leans forward on a throne carved with lions and salamanders, a flowering wand in hand.
+symbol: The living wand, the lion and salamander, the eager posture: noble fire ruled by conscience.
+light: Honesty, conscience, a generous and passionate leader.
+shadow: Severity, an austere hand that forgets its fire.
++word: integrity
++theme: an honest fire
++tone: L
++kw: honest, conscientious, noble
++glance: Lead with honesty; your fire is a gift when it is ruled by conscience.
++reflect: Waite gives a dark man, friendly, honest and conscientious, generally married, with a possible inheritance. A ruler whose passion serves others.
++ask: What would honest leadership look like in your life right now?
++past: An honest, passionate guide, or your own integrity, laid a foundation you still rely on.
++present: Your conscience is a compass now; act from honesty, and others may follow your fire.
++future: Responsibility or an inheritance may come; integrity could make it a blessing rather than a weight.
+-word: severity
+-theme: an austere rule
+-tone: T
+-kw: good but severe, austere
+-glance: Still good, but stern; the fire has cooled into rules.
+-reflect: Reversed, Waite gives good, but severe; austere, yet tolerant. The king remains just, but his warmth is held behind iron.
+-ask: Where could your standards make room for a little mercy?
+-past: A strict but fair authority may have taught you discipline at the cost of some warmth.
+-present: You may be holding yourself or others too sternly; tolerance is present, but it needs a gentler voice.
+-future: Austerity may be needed for a time; it could serve you well if kindness is not forgotten.

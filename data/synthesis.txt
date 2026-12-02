@@ -1,0 +1,80 @@
+# TAROT ORACLE - whole-reading synthesis (rule-based, offline).
+#
+# Each card orientation has a tone: L favourable, S difficult, T turning. The three tones of a reading
+# (Past, Present, Future) choose a template; two variants per pattern, the variant picked from the cards
+# so the same three cards always give the same sentence. {p} {n} {f} are the cards' themes.
+# Templates use "may" and "could": the reading never promises an outcome.
+
+LLL: {p} opened a door to {n}; kept with care, it may lead on toward {f}.
+LLL: From {p} through {n} a good current runs, and {f} may be where it carries you.
+LLS: {p} and {n} have blessed you, yet {f} may wait ahead; let the good days make you ready.
+LLS: Even in {n}, born of {p}, keep watch for {f}; foresight may soften it.
+LLT: {p} gave rise to {n}; what comes next, {f}, may turn on how you use this grace.
+LLT: Out of {p} and {n} the road bends toward {f}; the turning is yours to meet.
+LSL: {p} once held you, and {n} tests you now; beyond it, {f} may be waiting.
+LSL: Between {p} behind and {f} ahead lies {n}; it may be a passage, not a place.
+LSS: {p} did not spare you {n}, and {f} may follow; what sustained you once may do so again.
+LSS: The memory of {p} may be a lantern through {n}, and through {f}, should it come.
+LST: {p} gave you strength for {n}; from it, {f} may yet unfold in an unexpected way.
+LST: Though {n} weighs on you, {p} remains in you, and {f} may turn the story.
+LTL: {p} brought you to {n}; met with patience, it may lead to {f}.
+LTL: {n} stands between {p} and {f}: a hinge, not a wall.
+LTS: {p} led you into {n}; take care, for {f} may grow from careless choices here.
+LTS: From {p} into {n} the scales are shifting; steady them, or {f} may follow.
+LTT: After {p}, you stand in {n}; {f} may come still unshaped, waiting for your hand.
+LTT: {p} gave you ground to stand on, while {n} and {f} ask you to remain open.
+SLL: {p} lies behind you; {n} now, and {f} after, may be the healing it was asking for.
+SLL: Out of {p} came {n}, and the light may grow toward {f}.
+SLS: {p} gave way to {n}, but {f} may bring back the old weight; hold on to what is good now.
+SLS: {n} is a clearing between {p} and {f}; gather your strength while it shines.
+SLT: {p} is easing into {n}; {f} may test how deeply the change has taken root.
+SLT: After {p}, {n} arrives like a lamp; {f} may ask what you will do with its light.
+SSL: {p} and {n} have been heavy, yet {f} may be the dawn after a long night.
+SSL: Through {p} and into {n} you are still walking; {f} may wait at the end of it.
+SSS: {p}, then {n}, then perhaps {f}: a hard road, yet naming it is the first step off it.
+SSS: The pattern of {p} and {n} may repeat as {f}, unless something in you chooses otherwise.
+SST: {p} and {n} have worn you down; {f} may be the turning you need, if you allow it.
+SST: Out of {p} and {n}, {f} may open a door; it may be narrow, but it is real.
+STL: {p} left its mark, and {n} is shifting things; {f} may be the reward of that change.
+STL: From {p}, through {n}, toward {f}: the wound may become a doorway.
+STS: {p} still echoes in {n}; without care, {f} may follow the same pattern.
+STS: {n} could break the hold of {p}, or deepen it into {f}; the choice may rest with you.
+STT: {p} lies behind; {n} and {f} are still unwritten, and that is its own mercy.
+STT: Leaving {p}, you pass through {n}; {f} may ask you to trust what you cannot yet see.
+TLL: {p} prepared the way for {n}, and {f} may crown it.
+TLL: What began as {p} has found its light in {n}; {f} may follow in its own time.
+TLS: {p} led to {n}, but {f} may come if you grow careless with this good season.
+TLS: Enjoy {n}, born from {p}, yet keep a quiet watch for {f}.
+TLT: {p} brought {n}; {f} may ask you to choose again, and wisely.
+TLT: Between {p} and {f}, {n} gives you light to see by.
+TSL: {p} led into {n}, yet {f} may be the reward for enduring it.
+TSL: Out of {p}, {n} came hard; {f} may be its unexpected gift.
+TSS: {p} turned into {n}, and {f} may follow unless you change course.
+TSS: {n} grew from {p}; left untended, it may let {f} take root.
+TST: {p} opened onto {n}; {f} is still uncertain, and may yet turn in your favour.
+TST: {n} sits between two turnings, {p} and {f}; patience may be your guide.
+TTL: {p} and {n} keep everything in motion; {f} may be where it all settles.
+TTL: Through {p} and {n}, change has walked beside you; {f} may be its gift.
+TTS: {p} and {n} keep shifting the ground; find your footing, or {f} may follow.
+TTS: Amid {p} and {n}, look for solid ground before {f} arrives.
+TTT: {p}, {n}, {f}: all three are turning; a season of becoming, not of arriving.
+TTT: Nothing here is fixed: {p}, {n} and {f} ask you to move with the change.
+
+# Pattern notes: the grey line under the arrows. The first rule that matches is shown.
+note.majors3: three great arcana: a time of destiny
+note.reversed3: all reversed: what is blocked must turn
+note.suit3.wands: all wands: a reading of will and fire
+note.suit3.cups: all cups: a reading of the heart
+note.suit3.swords: all swords: a reading of the mind
+note.suit3.pentacles: all pentacles: body, work and purse
+note.majors2: two great arcana: larger forces at work
+note.suit2.wands: two wands: the will leads
+note.suit2.cups: two cups: the heart leads
+note.suit2.swords: two swords: the mind is tested
+note.suit2.pentacles: two pentacles: the earth speaks
+note.reversed2: two reversed: something is held back
+note.element.major: spirit
+note.element.wands: fire
+note.element.cups: water
+note.element.swords: air
+note.element.pentacles: earth

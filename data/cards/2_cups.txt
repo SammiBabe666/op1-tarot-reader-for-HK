@@ -1,0 +1,365 @@
+# TAROT ORACLE - Suit of Cups (water, feeling, love). Original writing grounded in Waite (1910).
+
+## Ace of Cups | cups | ace
+explain: A hand from a cloud offers an overflowing cup; a dove descends with a wafer: the heart filled.
+symbol: Five streams pouring into the lake of lilies, the dove and the Host: grace descending into feeling.
+light: Joy, contentment, nourishment, a heart that overflows.
+shadow: The false heart, feeling that cannot stay true.
++word: overflowing
++theme: an overflowing heart
++tone: L
++kw: joy, abundance, true heart
++glance: The cup overflows; let yourself receive.
++reflect: Waite calls it the house of the true heart: joy, content, abode, nourishment, abundance and fertility. A grace that fills more than it can hold.
++ask: What would it mean to let love in without measuring it?
++past: A time of deep emotional fullness, a love or a grace received, still nourishes you from within.
++present: Your heart is opening; something tender and abundant is ready to be received.
++future: A new love, or a new depth of feeling, may begin to overflow in your life.
+-word: instability
+-theme: a false heart
+-tone: S
+-kw: false heart, mutation
+-glance: The cup tips; feelings shift and will not stay.
+-reflect: Reversed, Waite gives the house of the false heart: mutation, instability and revolution. The vessel is still there, but its waters will not settle.
+-ask: Which feeling have you been calling love, that may be something else?
+-past: A love that changed or proved untrue may still teach you caution with your heart.
+-present: Emotions are unstable now; a promise or a feeling may not be what it first appeared.
+-future: Feelings may turn or prove fickle; staying honest with yourself could keep you steady.
+
+## Two of Cups | cups | two
+explain: A youth and a maiden exchange cups beneath a winged lion: a bond of love or deep friendship.
+symbol: The caduceus of Hermes, the lion head with wings: two hearts joined, and the passion that unites them.
+light: Love, union, friendship, sympathy between two.
+shadow: Passion that burns too hot to be wise.
++word: union
++theme: a pledge between two
++tone: L
++kw: love, friendship, concord
++glance: Two cups meet; a bond is pledged.
++reflect: Waite gives love, passion, friendship, affinity, union, concord and sympathy. Two souls agree, and something sacred rises over them.
++ask: Who meets you as an equal, and how do you honour that?
++past: A deep bond, of love or friendship, once taught you what it means to be truly met.
++present: A union of hearts or minds is near; it asks for honesty as well as warmth.
++future: A new partnership or a reconciliation may form, built on genuine sympathy.
+-word: passion
+-theme: a fevered passion
+-tone: T
+-kw: passion, desire
+-glance: Desire burns brighter than understanding.
+-reflect: Reversed, Waite records only passion. The bond remains, but heat outruns tenderness, and the cups may spill in the reaching.
+-ask: Is it the person you are drawn to, or the fire itself?
+-past: A passion that consumed more than it nourished may still shape how carefully you love.
+-present: Strong desire colours everything; feel it fully, but do not let it decide alone.
+-future: An intense attraction may arise; its gift and its danger could be the same fire.
+
+## Three of Cups | cups | three
+explain: Three maidens raise their cups in a garden of fruit: celebration, friendship and abundance shared.
+symbol: The harvest at their feet, the dance in a circle: joy multiplied by being shared.
+light: Merriment, fulfilment, healing among friends.
+shadow: Excess of pleasure, the feast that forgets tomorrow.
++word: joy
++theme: a shared joy
++tone: L
++kw: plenty, merriment, healing
++glance: Raise the cup with those who love you; this is a time to celebrate.
++reflect: Waite gives the conclusion of any matter in plenty, perfection and merriment, happy issue, victory, fulfilment, solace and healing.
++ask: Who are you celebrating with, and who might you have forgotten to invite?
++past: A season of shared joy and friendship once healed something in you that still feels whole.
++present: A happy issue is near; friendship and gladness may be the medicine this moment needs.
++future: A celebration or a good conclusion may come, best enjoyed in the company of others.
+-word: excess
+-theme: a feast too long
+-tone: T
+-kw: achievement, excess pleasure
+-glance: The matter is done; take care that the feast does not run too long.
+-reflect: Reversed, Waite gives expedition, dispatch, achievement and end, and also excess of physical enjoyment and the pleasures of the senses.
+-ask: When does celebration become a way of not feeling something else?
+-past: A swift ending, or a time of too much pleasure, may still echo in how you seek comfort.
+-present: Things conclude quickly; be wary of indulgence that dulls what needs to be felt.
+-future: A matter may close sooner than expected; restraint could keep joy from turning to excess.
+
+## Four of Cups | cups | four
+explain: A young man sits beneath a tree, arms crossed, ignoring a cup offered from a cloud: discontent.
+symbol: Three cups before him, a fourth held out by a hand from the air: a gift unseen through weariness.
+light: Contemplation, a pause to reconsider what truly satisfies.
+shadow: Weariness, disgust and imagined vexations.
++word: weariness
++theme: a weary refusal
++tone: S
++kw: weariness, disgust, aversion
++glance: You are tired of what is before you; a new gift waits unnoticed.
++reflect: Waite gives weariness, disgust, aversion and imaginary vexations: as if the wine of this world had caused satiety. Some pleasure is blended in, but no joy.
++ask: What are you refusing to see because you are tired of looking?
++past: A time of discontent, when nothing satisfied, may have taught you to look past the obvious.
++present: Boredom or aversion fogs your view; an offer may be hovering just outside it.
++future: A gift may arrive that you could miss if weariness keeps your eyes closed.
+-word: novelty
+-theme: a new instruction
+-tone: L
+-kw: novelty, new instruction
+-glance: The fog lifts; something new catches your eye.
+-reflect: Reversed, Waite gives novelty, presage, new instruction and new relations. The young man finally looks up, and the offered cup is there.
+-ask: What new thing are you finally ready to learn?
+-past: A new teaching or relationship once lifted you from a long apathy.
+-present: Fresh relations and new lessons are stirring; curiosity is returning.
+-future: A new bond or new knowledge may arrive, bringing you out of stillness.
+
+## Five of Cups | cups | five
+explain: A cloaked figure mourns three spilled cups, while two still stand behind him: grief and what remains.
+symbol: The black cloak, the spilled cups, the bridge leading to a house beyond: loss with a path home.
+light: Inheritance that remains, the cups still standing.
+shadow: Loss and bitterness, the eyes that see only what was spilled.
++word: loss
++theme: a mourning of losses
++tone: S
++kw: loss, inheritance, regret
++glance: Three cups have fallen, but two still stand behind you.
++reflect: Waite gives loss, but something remains over: inheritance, patrimony and transmission, though not what was hoped. Grief and gift stand side by side.
++ask: What is still standing that your grief has kept you from turning toward?
++past: A loss you mourned, perhaps an inheritance that was not what you hoped, shaped the heart you carry.
++present: Grief has its place, yet something of value remains; you may turn toward it when you are ready.
++future: A loss may come with something left over; what remains could be enough to carry you home.
+-word: return
+-theme: a return of kin
+-tone: T
+-kw: news, alliances, return
+-glance: Someone returns; old ties and new tidings come back across the bridge.
+-reflect: Reversed, Waite gives news, alliances, affinity, consanguinity, ancestry and return, but also false projects. Kinship calls, though some hopes are hollow.
+-ask: Which old bond wants to be renewed, and which plan deserves doubt?
+-past: A return, a family tie or a news of kin may have changed the meaning of an old loss.
+-present: News and alliances are moving; trust the return of kinship, but test any scheme.
+-future: Someone or something may come back to you; a few plans attached to it may prove false.
+
+## Six of Cups | cups | six
+explain: Children play in an old garden; one offers the other a cup filled with flowers: memory and innocence.
+symbol: The flowering cups, the old manor, the guard walking away: the garden of the past.
+light: Sweet memory, childhood, kindness without calculation.
+shadow: Living in what has vanished.
++word: memory
++theme: an old garden of memory
++tone: T
++kw: memories, the past
++glance: Memory offers you a cup of flowers.
++reflect: Waite gives a card of the past and of memories, looking back on childhood; happiness and enjoyment, but coming from the past. Things that have vanished.
++ask: What from your past still blooms, and what only haunts?
++past: Childhood or an innocent time has left you a sweetness that still flavours your days.
++present: Memories are close at hand; let them comfort you, without trying to live inside them.
++future: Something from the past may return in a new form, perhaps a person or a forgotten joy.
+-word: renewal
+-theme: a renewal ahead
+-tone: L
+-kw: the future, renewal
+-glance: The garden turns toward tomorrow.
+-reflect: Reversed, Waite gives the future, renewal, and that which will come to pass presently. The gaze turns from memory to what is about to bloom.
+-ask: What new season are you ready to walk into?
+-past: A moment when you stopped looking back and turned toward renewal set you on your present path.
+-present: The future is calling more loudly than the past; it may be time to let memory rest.
+-future: Something new may come to pass soon, a renewal you might already sense approaching.
+
+## Seven of Cups | cups | seven
+explain: A figure faces seven cups floating in clouds, each holding a vision: dreams, choices, illusions.
+symbol: The castle, the jewels, the wreath, the dragon, the veiled figure: the many faces of desire.
+light: Imagination, vision, the fairy favours of the mind.
+shadow: Illusion, attainment that never lasts.
++word: reverie
++theme: a cloud of visions
++tone: T
++kw: fantasy, reflection, imagination
++glance: Many visions shimmer before you; not all of them are real.
++reflect: Waite gives fairy favours, images of reflection, sentiment and imagination, things seen in the glass of contemplation: some attainment, but nothing permanent.
++ask: Which dream would you still choose if it took years to come true?
++past: Dreams and fantasies once filled your days, some kind and some deceptive, and they still whisper to you.
++present: You are surrounded by possibilities, beautiful and unreal; it may be time to name the one that is true.
++future: Many options may appear; imagination could serve you if it leads to one honest choice.
+-word: resolve
+-theme: a firm resolve
+-tone: L
+-kw: desire, will, determination
+-glance: From the many dreams, one becomes a plan.
+-reflect: Reversed, Waite gives desire, will, determination and project. The clouds clear, and the dreamer chooses one cup and reaches for it.
+-ask: Which single desire is strong enough to become your work?
+-past: A moment when you chose one dream and committed to it still shows in what you have built.
+-present: Your will is gathering; a clear project is emerging from the fog of fantasy.
+-future: Determination may turn a vision into something real, if you keep your eye on one cup.
+
+## Eight of Cups | cups | eight
+explain: A man walks away from eight stacked cups toward the mountains under an eclipsed moon: leaving behind.
+symbol: The gap among the cups, the waning moon, the staff of the pilgrim: what is left behind on purpose.
+light: The courage to leave what no longer fulfils.
+shadow: Decline, abandoning too soon.
++word: decline
++theme: a quiet leaving
++tone: T
++kw: decline, slight consequence
++glance: What you leave behind may matter less than it seemed.
++reflect: Waite gives the decline of a matter, or that a matter thought important is really of slight consequence. The pilgrim turns from the cups without looking back.
++ask: What are you ready to walk away from, though it once seemed everything?
++past: You once left something behind that seemed vital, and found it mattered less than you feared.
++present: A matter is fading; perhaps it was never as important as it looked.
++future: You may feel called to leave something behind; it could be smaller than the freedom it opens.
+-word: feasting
+-theme: a sudden feast
+-tone: L
+-kw: great joy, feasting
+-glance: Turn around: there is feasting behind you.
+-reflect: Reversed, Waite gives great joy, happiness and feasting. What seemed a melancholy departure becomes a homecoming to celebration.
+-ask: What joy might you be walking away from too quickly?
+-past: A sorrow that turned unexpectedly into joy may have taught you to wait before you leave.
+-present: Happiness is nearer than you think; this may be a time to stay and celebrate.
+-future: Great joy may arrive where you expected only endings.
+
+## Nine of Cups | cups | nine
+explain: A well-fed man sits contented before a row of nine cups: satisfaction and the wish granted.
+symbol: The crossed arms, the curtained table of cups: the pleasures of the body, enjoyed and secured.
+light: Contentment, well-being, success and satisfaction.
+shadow: Smugness, a satisfaction that is only of the flesh.
++word: contentment
++theme: a wish granted
++tone: L
++kw: concord, contentment, success
++glance: Your wish is near; sit back and enjoy what is yours.
++reflect: Waite gives concord, contentment, physical bonhomie; success, advantage and satisfaction. It is the card of well-being earned and enjoyed.
++ask: What would contentment look like if you allowed it today?
++past: A time of plenty and satisfaction gave you a memory of contentment you can return to.
++present: Satisfaction is close; you may let yourself enjoy what you have achieved.
++future: A wish may be granted, comfortably and with a full table.
+-word: truth
+-theme: a truth or a mistake
+-tone: T
+-kw: truth, loyalty; mistakes
+-glance: The full table hides a choice: a truth, or a mistake.
+-reflect: Reversed, Waite gives truth, loyalty and liberty, yet readings vary and include mistakes and imperfections. Contentment must be tested.
+-ask: Is your satisfaction built on truth, or on something you would rather not check?
+-past: Loyalty and honesty, or a mistake you made in comfort, have left their mark on you.
+-present: Look beneath the comfort; there may be a truth to honour or an error to correct.
+-future: Freedom and loyalty may be offered; an imperfection could appear if you grow careless.
+
+## Ten of Cups | cups | ten
+explain: A couple raise their arms toward a rainbow of ten cups while children dance: love made a home.
+symbol: The rainbow arc of cups, the house among the trees, the family together: heaven over hearth.
+light: Contentment, love and friendship brought to their fullness.
+shadow: The false heart behind a happy face.
++word: harmony
++theme: a house of love
++tone: L
++kw: contentment, human love
++glance: The rainbow rests over your home.
++reflect: Waite gives contentment and the repose of the entire heart, the perfection of human love and friendship; also the town or country of the Querent.
++ask: Who belongs in your rainbow, and do they know it?
++past: Love and belonging once gave your heart full repose, and that peace still steadies you.
++present: Contentment of the whole heart is near; your circle of love may be your greatest wealth.
++future: A happy home or lasting bond may grow, perfecting what love has begun.
+-word: indignation
+-theme: a heart that turns
+-tone: S
+-kw: false heart, indignation
+-glance: The rainbow fades; the home is troubled.
+-reflect: Reversed, Waite gives the repose of the false heart, indignation and violence. The family scene is a mask over anger that has not been spoken.
+-ask: What anger lives quietly in a place you call home?
+-past: Strife or a false peace at home may still echo in how safe you feel with others.
+-present: Indignation stirs beneath appearances; naming it gently may prevent it from erupting.
+-future: Harmony could crack if resentments are hidden; honesty may protect the home.
+
+## Page of Cups | cups | page
+explain: A young page gazes at a fish rising from his cup: imagination, a gentle message, a dreamy heart.
+symbol: The fish from the cup, the waves behind, the tunic of lotus flowers: pictures of the mind made visible.
+light: Reflection, meditation, a message of the heart.
+shadow: Seduction and artifice, sweetness used to deceive.
++word: reverie
++theme: a gentle message
++tone: L
++kw: message, reflection, service
++glance: A small, tender message rises from the depths.
++reflect: Waite gives a fair young man impelled to render service; news, a message, application, reflection and meditation. The imagination speaks softly.
++ask: What quiet message has your heart been trying to send you?
++past: A gentle young person, or a tender insight, once offered you a message you still carry.
++present: Your imagination is awake; listen for small, strange messages, and answer with care.
++future: News of the heart may arrive, or an invitation to serve something you love.
+-word: seduction
+-theme: a sweet deception
+-tone: S
+-kw: seduction, deception, artifice
+-glance: The message is sweet, but it may not be honest.
+-reflect: Reversed, Waite gives taste, inclination, attachment, seduction, deception and artifice. The dream is used to beguile.
+-ask: What attachment have you mistaken for truth?
+-past: A pleasing deception, or an attachment that blinded you, still shapes how you trust charm.
+-present: Charm and flattery are in the air; enjoy them, but do not let them choose for you.
+-future: An enticing offer may come; looking twice could reveal whether it is sincere.
+
+## Knight of Cups | cups | knight
+explain: A knight rides slowly holding out a cup, his helm winged: an approach, a proposal, a message of feeling.
+symbol: The winged helm and heels, the calm horse, the river: imagination that comes bearing gifts.
+light: Arrival, invitation, a graceful proposal.
+shadow: Trickery and fraud dressed in courtesy.
++word: invitation
++theme: an invitation of the heart
++tone: L
++kw: arrival, proposal, invitation
++glance: Someone approaches, cup in hand.
++reflect: Waite gives arrival and approach, a messenger, advances, proposition, demeanour, invitation and incitement. The knight comes gently, but he comes.
++ask: Which invitation are you ready to accept?
++past: An invitation, proposal or graceful arrival once changed the course of your feelings.
++present: Someone or something is approaching with an offer; receive it with an open, careful heart.
++future: A proposal or welcome arrival may be on its way to you.
+-word: duplicity
+-theme: a courtly fraud
+-tone: S
+-kw: trickery, artifice, fraud
+-glance: The offered cup may hide a trick.
+-reflect: Reversed, Waite gives trickery, artifice, subtlety, swindling, duplicity and fraud. The charm is real; the intention is not.
+-ask: What fine words have you been taking at face value?
+-past: A charming deceiver, or your own duplicity, may still make you wary of courtesy.
+-present: Not every graceful offer is honest now; let actions speak louder than words.
+-future: A tempting proposition could prove hollow; patience may unmask it.
+
+## Queen of Cups | cups | queen
+explain: A queen on a throne at the edge of the sea gazes into an ornate, closed cup: vision and loving intelligence.
+symbol: The closed cup like a reliquary, the sea at her feet, the shells and water-spirits: feeling that sees.
+light: Loving intelligence, vision, devotion, wisdom of the heart.
+shadow: Perversity and dishonour, feeling turned toward vice.
++word: devotion
++theme: a seeing heart
++tone: L
++kw: devotion, vision, wisdom
++glance: Look deeply; your heart sees what reason misses.
++reflect: Waite gives a good, fair woman, honest and devoted; loving intelligence and the gift of vision; success, happiness, wisdom and virtue.
++ask: What does your heart see, that your mind has not caught up to?
++past: A devoted, wise woman, or your own inner vision, once guided you when you could not see the way.
++present: Your intuition and compassion are strong now; trust their quiet sight.
++future: Happiness may come through loving wisdom, yours or that of someone deeply devoted.
+-word: dishonour
+-theme: a clouded mirror
+-tone: S
+-kw: perversity, dishonour
+-glance: The mirror is clouded; feeling turns crooked.
+-reflect: Reversed, Waite gives a good woman otherwise distinguished, yet also a perverse woman, vice, dishonour and depravity. The vision is turned toward the wrong things.
+-ask: Where has your empathy become a way of losing yourself?
+-past: An emotional entanglement that led away from honour may still unsettle your sense of yourself.
+-present: Feelings may lead you astray; ground your compassion in your own values.
+-future: Emotional confusion could cost you dearly; clarity of heart may keep you true.
+
+## King of Cups | cups | king
+explain: A king sits on a throne floating on a rough sea, a cup in one hand, a sceptre in the other.
+symbol: The ship and the leaping fish, the throne steady on the waves: feeling governed by calm intelligence.
+light: Equity, creative intelligence, responsibility, a kind and steady mind.
+shadow: Double-dealing, injustice, loss through a dishonest hand.
++word: equity
++theme: a calm upon the sea
++tone: L
++kw: equity, creative mind
++glance: Stay calm on the sea; your steadiness is your power.
++reflect: Waite gives a fair man of business, law or divinity, responsible and disposed to oblige; equity, art and science, creative intelligence.
++ask: How do you stay kind when the sea is rough?
++past: A steady, responsible guide, or your own calm, helped you through rough emotional waters.
++present: Your balance of feeling and reason is needed; others may look to your composure.
++future: A wise counsel or a fair authority may come to your aid, or you may become one.
+-word: roguery
+-theme: a double dealing
+-tone: S
+-kw: dishonesty, injustice, loss
+-glance: The calm is a mask; something dishonest moves beneath.
+-reflect: Reversed, Waite gives a dishonest, double-dealing man; roguery, exaction, injustice, vice, scandal, pillage and considerable loss.
+-ask: Where do you suspect a smooth surface is hiding a dishonest current?
+-past: A betrayal by someone who seemed calm and kind may still affect who you trust.
+-present: Beware of smooth dealings; injustice or exploitation may lie beneath a pleasant face.
+-future: A loss through dishonesty may threaten; careful scrutiny could protect what is yours.

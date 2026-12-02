@@ -1,0 +1,365 @@
+# TAROT ORACLE - Suit of Pentacles (earth, body, work, wealth). Original writing grounded in Waite (1910).
+
+## Ace of Pentacles | pentacles | ace
+explain: A hand from a cloud holds a golden pentacle over a garden with a flowering arch: earthly blessing.
+symbol: The lilies of the garden, the hedge arch, the mountains beyond: abundance offered at the gate.
+light: Contentment, felicity, wealth that nourishes.
+shadow: The evil side of wealth, riches that corrupt.
++word: felicity
++theme: a golden gift
++tone: L
++kw: contentment, felicity, gold
++glance: A golden seed is placed in your palm.
++reflect: Waite gives perfect contentment, felicity, ecstasy, speedy intelligence and gold. The earth itself offers a gift, simple and complete.
++ask: What real, tangible blessing is in your hands right now?
++past: A gift, an opportunity or a sound beginning in the material world once gave you solid ground.
++present: A practical blessing is offered; plant it well, and it may grow into lasting security.
++future: A prosperous beginning may arrive, steady and real, if you tend it with care.
+-word: greed
+-theme: a gilded snare
+-tone: S
+-kw: wealth gone wrong, ill news
+-glance: The gold glitters, but it may weigh on the soul.
+-reflect: Reversed, Waite gives the evil side of wealth and bad intelligence, and also great riches. Abundance remains, but it carries a shadow.
+-ask: What would you lose if you gained everything you want?
+-past: Wealth, or the hunger for it, may once have cost you more than it gave.
+-present: Riches or ill tidings about money are near; guard your values as carefully as your purse.
+-future: Material gain could come with a shadow; wisdom may keep it from souring.
+
+## Two of Pentacles | pentacles | two
+explain: A young man dances, juggling two pentacles joined by an endless cord, ships rising on waves behind.
+symbol: The cord in the shape of infinity, the tall hat, the heaving sea: balance kept in motion.
+light: Gaiety, recreation, the grace of keeping many things in play.
+shadow: Agitation and embroilment, the juggle that never stops.
++word: juggling
++theme: a dance of balance
++tone: T
++kw: gaiety, recreation, messages
++glance: You are juggling, and still you dance.
++reflect: Waite gives gaiety, recreation and its connections, news and messages in writing, and also obstacles, agitation, trouble and embroilment.
++ask: What are you balancing that you might be allowed to set down?
++past: A time of juggling many demands taught you a lightness that still serves you.
++present: Many things are in motion; keep your rhythm, and let some joy into the effort.
++future: Messages, letters or a playful season may come, along with some agitation to balance.
+-word: forced gaiety
+-theme: a forced smile
+-tone: T
+-kw: forced gaiety, letters
+-glance: The smile is held in place; the juggle grows tiring.
+-reflect: Reversed, Waite gives enforced gaiety and simulated enjoyment, the literal sense, handwriting, composition and letters of exchange.
+-ask: Where are you pretending to enjoy what only exhausts you?
+-past: A time of keeping up appearances may have hidden how tired you truly were.
+-present: Forced cheer may be masking strain; written words or exchanges may need attention.
+-future: Papers, letters or agreements may arrive; honesty about your energy could serve you.
+
+## Three of Pentacles | pentacles | three
+explain: A sculptor works in a monastery while a monk and a designer study the plans: skill recognized.
+symbol: The cathedral arch with its three pentacles, the plans in hand: craft in service of a greater work.
+light: Skilled labour, trade, renown for good work.
+shadow: Mediocrity, pettiness, weakness in the work.
++word: craft
++theme: a mastered craft
++tone: L
++kw: trade, skilled labour, renown
++glance: Your skill is seen; the work is worthy.
++reflect: Waite gives metier, trade and skilled labour, and also nobility, renown and glory. The craftsman is honoured for what his hands have shaped.
++ask: What work of yours deserves to be done with care, whether or not anyone sees?
++past: Skilled work you did, and the recognition it earned, laid a foundation you still build on.
++present: Your craft is valued; collaborating with others may raise the work higher.
++future: Recognition for your skill may come, perhaps through a shared undertaking.
+-word: mediocrity
+-theme: a careless work
+-tone: S
+-kw: mediocrity, pettiness, weakness
+-glance: The work falls short; pettiness creeps in.
+-reflect: Reversed, Waite gives mediocrity in work and otherwise, puerility, pettiness and weakness. The craft has lost its care.
+-ask: Where have you settled for less than you know you could do?
+-past: Work done half-heartedly, or petty disputes over it, may still diminish your confidence.
+-present: Mediocrity or small quarrels threaten your craft; refocus on what the work truly needs.
+-future: A project could falter through weak effort; renewed care might restore its worth.
+
+## Four of Pentacles | pentacles | four
+explain: A crowned figure clutches a pentacle, two beneath his feet and one upon his crown: holding on.
+symbol: The city behind him, the pentacles pinned at every point: security, and the fear of losing it.
+light: Security, legacy, surety of possessions.
+shadow: Grasping, holding so tight that nothing new can come.
++word: holding
++theme: a tight grip
++tone: T
++kw: surety, possession, legacy
++glance: You hold on tightly to what is yours.
++reflect: Waite gives the surety of possessions, cleaving to that which one has, gift, legacy and inheritance. Safety is real, but so is the grip.
++ask: What are you holding so tightly that your hands cannot receive?
++past: Something you inherited or saved has given you security, and perhaps a habit of holding on.
++present: Your resources are secure; consider whether your grip is protecting or confining them.
++future: An inheritance or a period of safety may come; generosity could keep it from hardening you.
+-word: suspense
+-theme: a delayed gain
+-tone: S
+-kw: suspense, delay, opposition
+-glance: The gain is delayed; something stands in the way.
+-reflect: Reversed, Waite gives suspense, delay and opposition. What was held tightly now waits in uncertainty.
+-ask: What would you do if the delay continued, and you still had enough?
+-past: A gain that was delayed or opposed may still make you anxious about security.
+-present: Things are on hold, perhaps through someone else; patience may be harder than action.
+-future: Opposition or suspense may slow your plans; steadiness could help you wait it out.
+
+## Five of Pentacles | pentacles | five
+explain: Two ragged figures pass through the snow beneath a lit church window: hardship, and help close by.
+symbol: The glowing window, the crutch and the bare feet: need passing by the place of sanctuary.
+light: Companionship in hardship, the bond that survives poverty.
+shadow: Material trouble, destitution, feeling shut out in the cold.
++word: hardship
++theme: a cold winter
++tone: S
++kw: material trouble, need
++glance: The night is cold, but the window is lit.
++reflect: Waite gives material trouble above all, destitution or otherwise; he also notes a reading of love and lovers, concordance and affinities, as companions in hard times.
++ask: Where might help be closer than your pride has let you see?
++past: A time of hardship, of need or of being left out, still shapes how safe you feel.
++present: Material worries may be heavy; you may not be as alone in them as you think.
++future: A lean season may come; companionship and humility could see you through.
+-word: disorder
+-theme: a ruinous disorder
+-tone: S
+-kw: disorder, ruin, discord
+-glance: The cold turns to chaos; things fall into disorder.
+-reflect: Reversed, Waite gives disorder, chaos, ruin, discord and profligacy. Hardship becomes confusion, and resources scatter.
+-ask: What one thing could you set in order today?
+-past: A time of chaos or waste may have scattered what you worked for.
+-present: Disorder and discord are near; small acts of order could prevent greater loss.
+-future: Profligacy or discord may threaten; restraint now could hold things together.
+
+## Six of Pentacles | pentacles | six
+explain: A merchant weighs coins in a balance and gives to two kneeling beggars: charity and its measure.
+symbol: The scales, the open hand, the kneeling poor: wealth shared and weighed.
+light: Gifts, generosity, present prosperity.
+shadow: Charity that keeps score, giving as power.
++word: generosity
++theme: a gift in balance
++tone: L
++kw: gifts, prosperity, attention
++glance: Give, and receive; the scales are kind now.
++reflect: Waite gives presents, gifts and gratification; also attention and vigilance: now is the accepted time, and present prosperity.
++ask: Are you giving freely, or keeping a quiet account?
++past: A gift received, or one you gave, once changed the fortunes of another, perhaps your own.
++present: Prosperity is present enough to share; generosity now may return in kind.
++future: Help or a gift may arrive at the right time, or you may be the one to give it.
+-word: envy
+-theme: an envious desire
+-tone: S
+-kw: desire, envy, illusion
+-glance: The scales tip toward envy.
+-reflect: Reversed, Waite gives desire, cupidity, envy, jealousy and illusion. Giving and taking are clouded by wanting.
+-ask: Whose fortune do you envy, and what does that teach you about your own longing?
+-past: Envy, or a generosity that carried strings, may have soured an old relationship.
+-present: Desire and illusion colour your sense of what is fair; look at the scales honestly.
+-future: Jealousy may arise around money or gifts; clarity could keep it from spreading.
+
+## Seven of Pentacles | pentacles | seven
+explain: A young man leans on his hoe and gazes at seven pentacles growing on a bush: the pause before the harvest.
+symbol: The ripening bush, the resting tool, the thoughtful gaze: patience over growing wealth.
+light: Patience, the harvest that comes from steady labour.
+shadow: Impatience, anxiety about money.
++word: patience
++theme: a patient harvest
++tone: T
++kw: money, business, barter
++glance: Pause and consider what you have grown.
++reflect: Waite gives money, business, barter; also altercation and quarrels, and in other readings innocence, ingenuity and purgation. Wealth is ripening, slowly.
++ask: What are you growing that needs more time than you would like?
++past: Patient work, or a business quarrel, once taught you the real price of what you own.
++present: Your efforts are ripening; this may be a moment to assess, not to rush.
++future: A harvest may come from steady work, though business dealings could bring some friction.
+-word: impatience
+-theme: an anxious ledger
+-tone: S
+-kw: money worries, impatience
+-glance: Worry over money crowds out the waiting.
+-reflect: Reversed, Waite gives cause for anxiety regarding money that one may propose to lend; impatience, apprehension and suspicion.
+-ask: What would change if you trusted the slow work a little longer?
+-past: A loan, a debt or an anxiety about money may still make you suspicious of others.
+-present: Impatience and apprehension cloud judgment; check carefully before lending or spending.
+-future: Money worries may arise; caution and patience could prevent a loss.
+
+## Eight of Pentacles | pentacles | eight
+explain: An artisan carves pentacles one by one at his bench, the finished ones displayed: diligent work.
+symbol: The hammer and chisel, the row of finished pentacles, the town in the distance: work done for its own sake.
+light: Work, employment, skill in craft and business.
+shadow: Skill turned to cunning, ambition that empties.
++word: diligence
++theme: a patient labour
++tone: L
++kw: work, craftsmanship, skill
++glance: One more careful stroke; the work is becoming yours.
++reflect: Waite gives work, employment, commission, craftsmanship, skill in craft and business, perhaps in its preparatory stage. Mastery built one pentacle at a time.
++ask: What skill are you quietly building, stroke by stroke?
++past: Patient labour once taught you a skill that still earns your living and your pride.
++present: Diligent, careful work is what is called for now; mastery is being built.
++future: Employment or a commission may come, or the reward of long practice.
+-word: cunning
+-theme: a hollow ambition
+-tone: S
+-kw: vanity, usury, cunning
+-glance: Skill bends toward cunning; ambition loses its heart.
+-reflect: Reversed, Waite gives voided ambition, vanity, cupidity, exaction and usury; skill in the sense of an ingenious mind turned to cunning.
+-ask: Is your work still serving what you love, or only what you want?
+-past: Ambition that emptied out, or cleverness used for gain, may have left you uneasy.
+-present: Beware of shortcuts that trade craft for advantage; the work may suffer.
+-future: Vanity or greed could hollow out a project; returning to the work itself might save it.
+
+## Nine of Pentacles | pentacles | nine
+explain: A woman in a rich robe stands alone in a vineyard, a falcon on her gloved hand: self-sufficient grace.
+symbol: The hooded falcon, the ripe grapes, the manor behind: refinement earned and held with discernment.
+light: Prudence, safety, accomplishment, discernment.
+shadow: Deception and bad faith hidden behind fine appearances.
++word: discernment
++theme: a quiet accomplishment
++tone: L
++kw: prudence, safety, success
++glance: You have made this garden; walk in it with pride.
++reflect: Waite gives prudence, safety, success, accomplishment, certitude and discernment. A calm self-possession, earned by careful choices.
++ask: What have you accomplished that you could enjoy more fully?
++past: Prudent choices once secured a measure of independence that still serves you.
++present: You stand on safe ground of your own making; trust your discernment.
++future: Accomplishment and security may come, the fruit of careful and patient choices.
+-word: bad faith
+-theme: a gilded deceit
+-tone: S
+-kw: roguery, deception, bad faith
+-glance: The garden is fine, but someone deals in bad faith.
+-reflect: Reversed, Waite gives roguery, deception, voided project and bad faith. The fair appearance conceals a broken promise.
+-ask: Which promise around you rests on bad faith?
+-past: A deception or a broken project may still make you guarded about what is offered.
+-present: Something here may not be honest; look past the polish.
+-future: A plan could be voided by bad faith; discernment may protect you.
+
+## Ten of Pentacles | pentacles | ten
+explain: An old man sits with his dogs beneath an archway while a family gathers: wealth across generations.
+symbol: The ten pentacles laid out as the Tree of Life, the coats of arms, the child among the elders.
+light: Gain, riches, the abode of a family, a legacy secured.
+shadow: Chance and loss, fortune staked on a throw.
++word: lineage
++theme: an old inheritance
++tone: L
++kw: gain, riches, family
++glance: Generations stand behind you, and their wealth is more than gold.
++reflect: Waite gives gain, riches, family matters, archives, extraction and the abode of a family. Wealth that is also lineage and belonging.
++ask: What have you inherited, in blood or in spirit, that you could honour?
++past: Your family, your lineage or an inheritance shaped the ground you stand on.
++present: Family matters and long-term security are in focus; what you build now may outlast you.
++future: Gain or a family matter may come to the fore, bringing security that reaches beyond you.
+-word: hazard
+-theme: a game of hazard
+-tone: S
+-kw: chance, loss, games of hazard
+-glance: Fortune is put at risk; the dice are rolling.
+-reflect: Reversed, Waite gives chance, fatality, loss, robbery and games of hazard; sometimes gift, dowry or pension. Fortune is no longer settled.
+-ask: What are you gambling that you could not bear to lose?
+-past: A loss, a gamble or a family fortune changed by chance may still affect your sense of security.
+-present: Risk and chance surround your resources; protect what cannot be replaced.
+-future: Losses or windfalls may come by chance; prudence could guard your foundations.
+
+## Page of Pentacles | pentacles | page
+explain: A youth in a green field holds a pentacle up before his eyes, absorbed: study and the first step to mastery.
+symbol: The ploughed field, the distant grove, the coin held like a book: the scholar of the earth.
+light: Study, scholarship, reflection, careful application.
+shadow: Prodigality, dissipation, unfavourable news.
++word: study
++theme: a patient study
++tone: L
++kw: study, scholarship, news
++glance: Study what is in your hands; it holds a lesson.
++reflect: Waite gives application, study, scholarship and reflection; also news and messages, and rule or management. The student of the material world.
++ask: What would you learn if you gave it your full, unhurried attention?
++past: A period of study or careful application set down the skills you rely on now.
++present: Focus and patient learning serve you; news of a practical kind may also arrive.
++future: A new course of study or a practical message may open a door.
+-word: dissipation
+-theme: a scattered spending
+-tone: S
+-kw: prodigality, luxury, ill news
+-glance: Attention drifts; resources are scattered.
+-reflect: Reversed, Waite gives prodigality, dissipation, liberality and luxury, with unfavourable news.
+-ask: Where are your energy and money leaking away?
+-past: A time of spending freely, perhaps carelessly, may have taught a hard lesson.
+-present: Distraction and indulgence weaken your focus; unwelcome news may need attention.
+-future: Unfavourable tidings may arrive; careful habits could soften their impact.
+
+## Knight of Pentacles | pentacles | knight
+explain: A knight sits still on a heavy horse, holding a pentacle, looking over ploughed fields: steady duty.
+symbol: The motionless horse, the furrowed land: the slow, reliable strength of the earth.
+light: Utility, responsibility, rectitude, the patient worker.
+shadow: Inertia, idleness, stagnation.
++word: steadiness
++theme: a slow and steady path
++tone: L
++kw: utility, duty, rectitude
++glance: Slow and steady; every step counts.
++reflect: Waite gives utility, serviceableness, interest, responsibility and rectitude. The knight is heavy and slow, but he can be trusted.
++ask: What responsibility, quietly kept, is building something lasting?
++past: Steady effort and responsibility once carried you through when inspiration failed.
++present: Patient reliability is your strength now; the slow road may be the sure one.
++future: Responsibilities may increase, rewarding the steady and the honest.
+-word: stagnation
+-theme: a stalled horse
+-tone: S
+-kw: inertia, idleness, stagnation
+-glance: The horse will not move; stillness has become idleness.
+-reflect: Reversed, Waite gives inertia, idleness, repose of that kind, stagnation; also placidity, discouragement and carelessness.
+-ask: Is this rest, or is it giving up?
+-past: A period of stagnation or discouragement may have stalled plans that still wait.
+-present: Inertia holds you; even a small movement may break its spell.
+-future: If discouragement deepens, things may stall; one steady step could restart the journey.
+
+## Queen of Pentacles | pentacles | queen
+explain: A queen sits in a flowering bower gazing at the pentacle in her lap, a rabbit at her feet: abundant care.
+symbol: The roses and fruit, the rabbit, the goat on the throne: earthly abundance tended with love.
+light: Opulence, generosity, security, freedom.
+shadow: Suspicion, fear, mistrust of what one has.
++word: abundance
++theme: a generous abundance
++tone: L
++kw: opulence, generosity, security
++glance: You have enough to share; let the garden feed others too.
++reflect: Waite gives opulence, generosity, magnificence, security and liberty. She contemplates her pentacle with a deep and quiet sense of plenty.
++ask: How could your security become a kind of freedom?
++past: A generous, nurturing presence, or your own care, gave you a security that still sustains you.
++present: Abundance and practical care are with you; share them, and they may grow.
++future: Security and freedom may come together, through generosity and grounded wisdom.
+-word: mistrust
+-theme: a fearful mistrust
+-tone: S
+-kw: suspicion, fear, mistrust
+-glance: The garden is guarded by fear.
+-reflect: Reversed, Waite gives evil, suspicion, suspense, fear and mistrust. Plenty is present, but it is watched with anxious eyes.
+-ask: What do you fear losing so much that you cannot enjoy it?
+-past: Mistrust, perhaps learned from loss, may still keep your hands closed.
+-present: Suspicion clouds your abundance; fear may be stealing what scarcity never could.
+-future: Fear of loss could sour what you have; trust, where it is earned, may restore peace.
+
+## King of Pentacles | pentacles | king
+explain: A king sits among vines and bulls, robed in grapes, a pentacle on his knee: mastery of the material world.
+symbol: The bull heads on the throne, the castle behind, the vines: worldly success rooted in the earth.
+light: Valour, realizing intelligence, success in business.
+shadow: Vice, weakness, corruption, peril.
++word: mastery
++theme: a rooted mastery
++tone: L
++kw: valour, business, aptitude
++glance: You have the means to make it real.
++reflect: Waite gives valour, realizing intelligence, business and normal intellectual aptitude, sometimes mathematical gifts, with success in these paths.
++ask: What would you build if you trusted your practical wisdom?
++past: A capable, grounded guide, or your own practical mastery, built the security you rely on.
++present: You have the means and the know-how; steady, practical action may bring success.
++future: Success in business or material affairs may come, rooted in sound judgment.
+-word: corruption
+-theme: a corrupted throne
+-tone: S
+-kw: vice, weakness, corruption
+-glance: The throne is rich, but rot has entered it.
+-reflect: Reversed, Waite gives vice, weakness, ugliness, perversity, corruption and peril. Wealth is held by a hand that has gone soft or crooked.
+-ask: Where has comfort made you careless with your values?
+-past: Corruption or weakness in a figure of wealth may still affect how you see success.
+-present: Material power may be tempting you toward compromise; guard your integrity.
+-future: Peril may come through greed or weakness; honesty could keep your foundations sound.

@@ -1,0 +1,365 @@
+# TAROT ORACLE - Suit of Swords (air, mind, conflict). Original writing grounded in Waite (1910).
+
+## Ace of Swords | swords | ace
+explain: A hand from a cloud holds an upright sword crowned with a wreath: the force of a clear, cutting mind.
+symbol: The crown, the olive and palm hanging from it, the falling drops of light: power in its excess.
+light: Triumph, conquest, the clarity that cuts through confusion.
+shadow: Force carried to excess, results that turn disastrous.
++word: conquest
++theme: a clean conquest
++tone: L
++kw: triumph, conquest, force
++glance: A clear blade rises; the truth cuts cleanly.
++reflect: Waite gives triumph, the excessive degree in everything, conquest and the triumph of force. It is a card of great power, in love or in hatred.
++ask: What truth are you ready to wield, and with what care?
++past: A moment of clarity or conquest once cut through confusion and gave your life a sharper edge.
++present: Force and clarity are at your disposal; use them to cut through, not to wound.
++future: A breakthrough may come, swift and decisive, carrying great power for good or ill.
+-word: excess
+-theme: a blade turned wild
+-tone: T
+-kw: disaster; augmentation
+-glance: The same power, but its results may scatter or multiply.
+-reflect: Reversed, Waite gives the same, but with disastrous results; also conception, childbirth, augmentation and multiplicity. Force breeds more than it means to.
+-ask: What have you set in motion that is growing beyond your intention?
+-past: A force you unleashed, or one turned against you, multiplied in ways you could not foresee.
+-present: Power is gathering, but its outcome is uncertain; a lighter hand may prevent harm.
+-future: Something may multiply or be born from your actions; watch that force does not outrun wisdom.
+
+## Two of Swords | swords | two
+explain: A blindfolded woman sits by the sea holding two crossed swords across her heart: a balance held by will.
+symbol: The blindfold, the crossed blades, the crescent moon and the rocky sea: peace kept in a state of arms.
+light: Equipoise, courage, friendship and concord.
+shadow: Imposture, falsehood, a balance kept only by not looking.
++word: equipoise
++theme: a guarded balance
++tone: T
++kw: equipoise, courage, concord
++glance: You hold the balance, though you cannot yet see.
++reflect: Waite gives conformity and the equipoise it implies: courage, friendship, concord in a state of arms; also tenderness, affection and intimacy.
++ask: What are you refusing to see in order to keep the peace?
++past: A truce or a careful balance once kept you safe, though it may have cost you some sight.
++present: You hold opposing forces in balance; this peace is real, but it may need to open its eyes.
++future: A tense agreement or friendship may form, steady as long as both blades are held.
+-word: duplicity
+-theme: a hidden falsehood
+-tone: S
+-kw: imposture, falsehood
+-glance: The blindfold hides a lie, not a balance.
+-reflect: Reversed, Waite gives imposture, falsehood, duplicity and disloyalty. The calm pose conceals a deception, perhaps from oneself.
+-ask: Where are you being deceived, or deceiving yourself, to avoid a choice?
+-past: A false friend or a self-deception may have kept you blind longer than you knew.
+-present: Something is not as balanced as it seems; disloyalty may hide behind the stillness.
+-future: Deceit may surface; removing the blindfold could hurt, then free you.
+
+## Three of Swords | swords | three
+explain: A heart is pierced by three swords beneath a sky of cloud and rain: sorrow, separation, heartbreak.
+symbol: The heart, the three blades, the falling rain: grief that comes from division.
+light: The honesty of grief, the release that tears bring.
+shadow: Rupture, separation, a heart divided.
++word: sorrow
++theme: a pierced heart
++tone: S
++kw: removal, absence, rupture
++glance: The heart aches; let the rain fall.
++reflect: Waite gives removal, absence, delay, division, rupture and dispersion. It is the plain image of a heart pierced by separation.
++ask: What sorrow is asking to be felt rather than fixed?
++past: A separation or heartbreak once divided your life into before and after.
++present: Sorrow is present, perhaps from absence or rupture; it may need tears more than answers.
++future: A separation or delay may come; grief could pass through you rather than settle.
+-word: confusion
+-theme: a wandering grief
+-tone: S
+-kw: alienation, error, confusion
+-glance: The wound has turned to confusion; the mind wanders.
+-reflect: Reversed, Waite gives mental alienation, error, loss, distraction, disorder and confusion. Sorrow has spread from the heart into the mind.
+-ask: What would help you gather your thoughts, gently, around your grief?
+-past: A sorrow left unattended may have spread into confusion that lingered for a long time.
+-present: Grief scatters your thoughts; small, steady routines may help bring you back.
+-future: Disorder may follow loss if it is not faced; gentle attention could keep you clear.
+
+## Four of Swords | swords | four
+explain: A knight lies in effigy upon a tomb, hands joined in prayer, beneath a stained-glass window: rest.
+symbol: One sword beneath him, three hanging above, the quiet chapel: the stillness after battle.
+light: Retreat, repose, the healing silence of rest.
+shadow: Exile and solitude, withdrawal that becomes a tomb.
++word: repose
++theme: a vigil of rest
++tone: T
++kw: vigilance, retreat, solitude
++glance: Lay down the sword for now; rest is not defeat.
++reflect: Waite gives vigilance, retreat, solitude, the repose of a hermit, exile, the tomb and coffin. A stillness that guards and heals.
++ask: Where are you still keeping watch when you need to sleep?
++past: A time of retreat or exile, chosen or forced, gave you rest you did not know you needed.
++present: This is a time to rest and recover; withdrawal now may protect your strength.
++future: A period of quiet or solitude may come, bringing healing if you allow it.
+-word: caution
+-theme: a careful stewardship
+-tone: L
+-kw: wise administration, economy
+-glance: Rise from rest with careful steps.
+-reflect: Reversed, Waite gives wise administration, circumspection, economy, avarice, precaution and testament. The knight wakes, and plans with care.
+-ask: What deserves careful stewardship now that you are rested?
+-past: Prudence and careful management once preserved something that could easily have been lost.
+-present: Careful planning serves you well; just take care that caution does not tip into miserliness.
+-future: Matters of order, savings or inheritance may require your wise attention.
+
+## Five of Swords | swords | five
+explain: A disdainful man gathers swords while two defeated figures walk away toward the sea: a hollow victory.
+symbol: The swords on the ground, the scornful smile, the torn sky: winning that costs honour.
+light: The lesson learned from a fight that should not have been fought.
+shadow: Degradation, dishonour, loss.
++word: dishonour
++theme: a hollow victory
++tone: S
++kw: degradation, dishonour, loss
++glance: Someone has won, but no one has gained.
++reflect: Waite gives degradation, destruction, revocation, infamy, dishonour and loss. The man who gathers the swords has won nothing of value.
++ask: Which battle could you lose with dignity rather than win with shame?
++past: A conflict that ended in humiliation, on one side or the other, still casts a shadow over you.
++present: Victory at any cost may cost too much; ask what honour remains on this field.
++future: A clash could leave someone diminished; choosing a different path may spare you the shame.
+-word: mourning
+-theme: a burial of pride
+-tone: S
+-kw: loss, burial, mourning
+-glance: The loss is mourned; something is laid to rest.
+-reflect: Reversed, Waite says the same, adding burial and obsequies. The defeat is now followed by grief, and perhaps by a needed ending.
+-ask: What part of an old conflict is ready to be buried?
+-past: A defeat that had to be grieved before it could be left behind still asks to be honoured.
+-present: Mourning what was lost may be the way through; pride may need its own small burial.
+-future: An ending may need to be grieved; doing so honestly could clear the ground.
+
+## Six of Swords | swords | six
+explain: A ferryman carries a woman and child across the water to a distant shore: passage away from trouble.
+symbol: The six swords standing in the boat, the smooth water ahead, the rough water behind.
+light: A journey toward calmer waters, an expedient found.
+shadow: Carrying old wounds into the new place.
++word: passage
++theme: a crossing to calmer water
++tone: L
++kw: journey by water, expedient
++glance: You are being carried toward calmer water.
++reflect: Waite gives a journey by water, route, way, envoy and expedient. The passage is quiet, and the swords travel with the passengers.
++ask: What are you carrying across with you, and could some of it be left behind?
++past: A move or a passage away from trouble once brought you to the shore where you now stand.
++present: A transition is underway; the water grows calmer, even if the swords still ride with you.
++future: A journey, literal or inner, may carry you toward more peaceful ground.
+-word: confession
+-theme: a declaration
+-tone: T
+-kw: declaration, confession
+-glance: Something hidden is spoken aloud.
+-reflect: Reversed, Waite gives declaration, confession and publicity; one account gives a proposal of love. What was carried in silence comes into the open.
+-ask: What would you say if you were sure it would be heard?
+-past: A confession or a public declaration once changed how others saw you.
+-present: Words that were held back are ready to come out; how they are spoken may matter greatly.
+-future: A declaration, or perhaps a proposal, may come to light.
+
+## Seven of Swords | swords | seven
+explain: A man steals away with five swords, leaving two behind, glancing back at a camp: a bold or sly attempt.
+symbol: The furtive glance, the tents, the swords left standing: a plan that may succeed or be discovered.
+light: Hope, confidence, a clever design.
+shadow: Quarrels and plans that may fail.
++word: attempt
++theme: a daring attempt
++tone: T
++kw: design, attempt, hope
++glance: The plan is bold; not every sword is in your hands.
++reflect: Waite gives design, attempt, wish, hope and confidence, and also quarrelling, a plan that may fail, and annoyance. A gamble half taken.
++ask: What part of your plan have you left behind in your haste?
++past: A risky design you once attempted, half successful, still shapes how you take chances.
++present: You are attempting something clever; check what you are leaving unprotected.
++future: An attempt may succeed in part, though quarrels could follow if care is not taken.
+-word: counsel
+-theme: a word of counsel
+-tone: T
+-kw: good advice; slander
+-glance: Listen for good counsel, and beware of idle talk.
+-reflect: Reversed, Waite gives good advice, counsel, wisdom, and also slander and babbling. Words become either a gift or a weapon.
+-ask: Whose advice have you been avoiding, and whose gossip have you been hearing?
+-past: Wise counsel, or unkind talk, once shaped a choice you made.
+-present: Good advice is available now; take care not to drown it in chatter.
+-future: A word of wisdom may come, though rumours may travel alongside it.
+
+## Eight of Swords | swords | eight
+explain: A bound and blindfolded woman stands among eight swords, the castle far behind: a prison of the mind.
+symbol: The loose bindings, the open path at her feet, the swords that do not quite enclose her.
+light: The realization that the prison may be partly of your own making.
+shadow: Bad news, crisis, power in trammels.
++word: binding
++theme: a mind in trammels
++tone: S
++kw: bad news, crisis, censure
++glance: You feel trapped, but the bindings may be looser than they seem.
++reflect: Waite gives bad news, violent chagrin, crisis, censure, power in trammels, conflict and calumny. The power is real, but it is bound.
++ask: Which of your restraints would loosen if you moved, just a little?
++past: A crisis or harsh judgment once held you bound, and you may still flinch at its memory.
++present: You may feel censured or confined; take one step, and see which swords truly block your way.
++future: A difficulty may come that feels like a trap; calm attention could reveal the way out.
+-word: disquiet
+-theme: an unforeseen snare
+-tone: S
+-kw: disquiet, treachery, fatality
+-glance: Unease grows; something unforeseen is moving.
+-reflect: Reversed, Waite gives disquiet, difficulty, opposition, accident, treachery, what is unforeseen, and fatality. The trap is now outside, not only within.
+-ask: What would it take to feel safe enough to look clearly?
+-past: An accident or betrayal you could not have foreseen still unsettles your sense of safety.
+-present: Unease and opposition stir; be careful and observant, without letting fear choose for you.
+-future: The unexpected may arrive; quiet preparation could soften its blow.
+
+## Nine of Swords | swords | nine
+explain: A figure sits up in bed, face in hands, nine swords hanging in the darkness: the long night of worry.
+symbol: The quilt of roses and astrological signs, the carved bed: sorrow that comes at night.
+light: Compassion for your own sorrow; the night does end.
+shadow: Despair, disappointment, fear that feeds itself.
++word: despair
++theme: a sleepless night
++tone: S
++kw: failure, deception, despair
++glance: The night feels endless, but it is still only night.
++reflect: Waite gives failure, miscarriage, delay, deception, disappointment and despair. It is the hour when sorrow is loudest; it is not the whole of the day.
++ask: Who could you let sit with you through this night?
++past: A season of sleepless sorrow once shaped you; you carried yourself through it.
++present: Worry and disappointment weigh heavily; this may be a moment to reach for another hand.
++future: A disappointment may come; it need not be faced alone, and the morning may change its face.
+-word: doubt
+-theme: a suspicious doubt
+-tone: S
+-kw: suspicion, doubt, shame
+-glance: Doubt and shame keep you awake; some fears are reasonable, some are not.
+-reflect: Reversed, Waite gives imprisonment, suspicion, doubt, reasonable fear and shame. The night is quieter, but still guarded.
+-ask: Which of your fears is wise, and which is shame speaking?
+-past: Suspicion or shame may have confined you for a while, even after the danger passed.
+-present: Some caution is warranted, yet shame may be making the walls higher than they need to be.
+-future: Doubts may linger; separating reasonable fear from shame could set you free.
+
+## Ten of Swords | swords | ten
+explain: A figure lies face down, pierced by ten swords, while a pale dawn rises over the water: the lowest point.
+symbol: The black sky lifting into gold at the horizon, the hand making a sign of blessing.
+light: The end of the worst; nothing further can fall.
+shadow: Pain, affliction, tears and desolation.
++word: desolation
++theme: the lowest point
++tone: S
++kw: pain, affliction, tears
++glance: This is the bottom; from here, the dawn.
++reflect: Waite gives pain, affliction, tears, sadness and desolation, and adds that it is not especially a card of violent death. A deep ending, yet the sky behind is clearing.
++ask: What remains of you, even here, that no sword has touched?
++past: A time of real affliction once brought you to the ground, and yet you rose to read this.
++present: Pain may feel complete; remember the pale gold at the horizon, and that you need not bear it alone.
++future: A hard ending may arrive, but it could also mark the last of a long trouble.
+-word: respite
+-theme: a fleeting advantage
+-tone: T
+-kw: advantage, success, favour
+-glance: Relief comes, though it may not stay.
+-reflect: Reversed, Waite gives advantage, profit, success and favour, though none of these are permanent; also power and authority.
+-ask: How can you use this respite well while it lasts?
+-past: A sudden reprieve once lifted you, and taught you to use good fortune quickly.
+-present: Things improve; favour and advantage are present, though they may be brief.
+-future: A turn for the better may come; using it wisely could make it last longer.
+
+## Page of Swords | swords | page
+explain: A lithe youth holds a sword upright, walking rough ground under a windy sky: the watchful mind.
+symbol: The wind-blown clouds, the birds, the alert stance: vigilance that moves quickly.
+light: Vigilance, examination, a sharp and curious eye.
+shadow: Spying, unpreparedness, the unforeseen.
++word: vigilance
++theme: a watchful eye
++tone: T
++kw: vigilance, spying, examination
++glance: Watch closely; something wants to be examined.
++reflect: Waite gives authority, overseeing, secret service, vigilance, spying and examination. The page watches the wind, alert to every shift.
++ask: What are you watching for, and what might you be missing?
++past: A time of watchfulness, or of being watched, sharpened your mind and your guard.
++present: Close attention is needed; examine the details before you speak.
++future: News may come from careful observation, yours or someone keeping watch.
+-word: unprepared
+-theme: an unguarded moment
+-tone: S
+-kw: unforeseen, unprepared
+-glance: You are caught off guard; something was not foreseen.
+-reflect: Reversed, Waite gives the more evil side of these qualities: what is unforeseen, an unprepared state, and sickness is also intimated.
+-ask: Where could a little preparation spare you a great deal of trouble?
+-past: Being caught unprepared once taught you how quickly circumstances can change.
+-present: An unexpected development may find you off balance; care for your health and readiness.
+-future: Something unforeseen may arise; simple preparation now could soften it.
+
+## Knight of Swords | swords | knight
+explain: A knight charges at full speed with his sword raised, clouds racing behind: courage and the rush to battle.
+symbol: The galloping horse, the storm-torn trees: the force of a mind set on its purpose.
+light: Skill, bravery, the capacity to defend and to act.
+shadow: Wrath, war, destruction, the charge that cannot stop.
++word: bravery
++theme: a headlong charge
++tone: T
++kw: skill, bravery, enmity
++glance: The charge has begun; courage rides with fury.
++reflect: Waite gives skill, bravery, capacity, defence and address, and also enmity, wrath, war, destruction and opposition. Courage and conflict share one horse.
++ask: What are you charging toward, and have you looked at what lies in the way?
++past: A brave or reckless charge once carried you through, and perhaps also left some wreckage.
++present: Your courage is high; aim it carefully, for it could defend or destroy.
++future: A conflict or a bold opportunity may come quickly; skill could serve better than speed.
+-word: imprudence
+-theme: a reckless folly
+-tone: S
+-kw: imprudence, incapacity
+-glance: The charge goes astray; recklessness outruns skill.
+-reflect: Reversed, Waite gives imprudence, incapacity and extravagance. The knight rides without aim, spending force he does not have.
+-ask: Where are you rushing because waiting feels unbearable?
+-past: A rash decision or an overreach may still be costing you energy.
+-present: Haste and extravagance are risky now; slowing down could spare you a fall.
+-future: Recklessness may lead to trouble; measured steps might bring you farther.
+
+## Queen of Swords | swords | queen
+explain: A queen sits in profile, sword raised, one hand lifted as if in welcome: sharp clarity and grief known.
+symbol: The butterflies on her crown, the clouds below, the single bird: a mind refined by sorrow.
+light: Clear perception, honesty, wisdom born from sorrow.
+shadow: Malice, bigotry, deceit, a coldness that cuts.
++word: clarity
++theme: a clear-eyed sorrow
++tone: T
++kw: sadness, absence, mourning
++glance: You see clearly now, because you have known sorrow.
++reflect: Waite gives widowhood, female sadness, absence, sterility, mourning, privation and separation. Her clarity is earned through what she has lost.
++ask: What has your sorrow taught you to see that others miss?
++past: A loss or separation shaped you into someone who sees clearly and speaks plainly.
++present: Clarity and honesty are needed, even if they feel stern; grief may be part of the moment.
++future: A time of absence or separation may come, bringing hard-won clear sight.
+-word: malice
+-theme: a sharpened tongue
+-tone: S
+-kw: malice, bigotry, deceit
+-glance: The blade has turned spiteful.
+-reflect: Reversed, Waite gives malice, bigotry, artifice, prudery, bale and deceit. The sharp mind has curdled into judgment and cunning.
+-ask: Where has your hurt become sharpness toward others?
+-past: Cold judgment or cunning, given or received, may still sting.
+-present: Harsh words or deceit are near; guard your tongue, and your heart.
+-future: Malice could appear in a guise of righteousness; honesty may disarm it.
+
+## King of Swords | swords | king
+explain: A king sits in judgment with an unsheathed sword, clouds and birds behind him: authority and law.
+symbol: The upright sword, the butterflies and crescents on the throne: the power to decide.
+light: Judgment, authority, command, clear intelligence.
+shadow: Cruelty, perfidy, evil intention.
++word: judgment
++theme: a stern judgment
++tone: T
++kw: judgment, power, command
++glance: Decide with a clear mind; your judgment carries weight.
++reflect: Waite says the card means whatever arises out of the idea of judgment: power, command, authority, militant intelligence, law and offices of the crown.
++ask: What judgment are you being asked to make, and is it fair?
++past: A powerful judgment or authority once shaped your path, perhaps through law or strict counsel.
++present: You may need to decide firmly; keep fairness alongside authority.
++future: A legal matter, a ruling or a position of command may come before you.
+-word: cruelty
+-theme: a cruel command
+-tone: S
+-kw: cruelty, perversity, perfidy
+-glance: Judgment turns cruel; authority forgets its purpose.
+-reflect: Reversed, Waite gives cruelty, perversity, barbarity, perfidy and evil intention. Power is used to harm, not to judge.
+-ask: Where are you meeting cruelty, outside or within?
+-past: A cruel authority or a harsh inner judge may have left deep marks.
+-present: Beware of those, or that part of you, who use rules as weapons.
+-future: An unjust or cruel judgment may be attempted; firm, calm resistance could protect you.
