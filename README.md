@@ -44,8 +44,8 @@ Shift + T2 is never touched (synth mode keeps its own Shift + T2).
 3. Press **Review changes** and send the update to the OP-1 over USB, as the workshop guides you.
 4. On the OP-1: press **HELP, then T2.**
 
-* **Requires** a Hundekraft core with cold-tier feature support (3.3.2, the current release, has it). An older core
-  refuses the file at boot and simply carries on without it.
+* **Requires** Hundekraft 3.3.2. Its own built-in features (Oblique Strategies, the resource monitor) load the
+  same way the Oracle does; on an older version it may not load.
 * **Help T2:** the Oracle claims `page:t2`, replacing Hundekraft's "coming soon" demo there. If another installed plugin
   also claims T2, kennel keeps one of them and shows a toast.
 * **Recovery:** if the OP-1 ever fails to start after adding a plugin, switch it off and on again; Hundekraft starts
@@ -53,8 +53,11 @@ Shift + T2 is never touched (synth mode keeps its own Shift + T2).
 
 ## A good neighbour
 
-* **Cold tier:** the Oracle has no audio code, so it loads into kennel's cold memory tier and stays out of the
-  memory synths and effects share. File: 336 KB (code 17.8 KB; art and text 307 KB); RAM while loaded: 36 KB.
+* **Memory ("cold tier"):** Hundekraft sets aside a separate 2.5 MB area for plugins with no sound code; its
+  documentation calls it the cold tier, and its own Oblique Strategies and resource monitor are built to load there. The Oracle has
+  no sound code, so its 336 KB file loads into that area rather than the main plugin memory that synths and effects
+  use, unless the area is already full (then Hundekraft puts it in the main memory instead). Code 17.8 KB; art and
+  text 307 KB; 36 KB of working memory.
 * No audio processing, no background work, no file writes, no settings rows, no allocation. When the page isn't on
   screen, the only thing it does is a quick check of each key press for Shift + T2.
 * Only three cards are ever decompressed, each about 6.6 KB of pixels.

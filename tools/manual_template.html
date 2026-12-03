@@ -50,7 +50,7 @@
 <section id="need"><div class="secnum">02</div><h2>what you need</h2>
 <table class="facts">
 <tr><td>op‑1</td><td>the original teenage engineering op‑1 (not the op‑1 field)</td></tr>
-<tr><td>firmware</td><td>hundekraft 3.3.2 or later: a kennel core with cold‑tier feature support. an older core refuses the file at boot and carries on without it</td></tr>
+<tr><td>firmware</td><td>hundekraft 3.3.2. on an older version it may not load</td></tr>
 <tr><td>computer</td><td>a browser that can run the <a href="https://hundekraft.github.io/op1-workshop/">hundekraft op‑1 workshop</a>, and a usb cable</td></tr>
 <tr><td>the file</td><td><a href="https://github.com/SammiBabe666/op1-tarot-reader-for-HK/raw/main/build/tarot-oracle-test1.knl">tarot-oracle-test1.knl</a> · 335,988 bytes · sha‑256 <code style="font-size:11px">d5ee440f…cb6d256d</code></td></tr>
 </table>
@@ -184,7 +184,7 @@
 <section id="neighbour"><div class="secnum">15</div><h2>memory and manners</h2>
 <table class="facts">
 <tr><td>file</td><td>336 kb: code 17.8 kb, art and text 307 kb (compressed)</td></tr>
-<tr><td>memory tier</td><td>cold: the oracle has no audio code, so hundekraft loads it outside the memory synths and effects share</td></tr>
+<tr><td>where it loads</td><td>hundekraft's "cold tier": a separate 2.5 mb area for plugins without sound, kept apart from the main plugin memory synths and effects use. if it's full, the oracle goes in the main memory instead. <a href="#faq">more in the faq</a></td></tr>
 <tr><td>ram</td><td>36 kb while loaded (three decoded cards, their text, the screen's text slots)</td></tr>
 <tr><td>while hidden</td><td>nothing runs except a quick look at each key press for shift + t2</td></tr>
 <tr><td>never</td><td>audio processing, background tasks, file writes, settings rows, firmware changes, changes to other plugins</td></tr>
@@ -195,7 +195,7 @@
 <section id="troubleshooting"><div class="secnum">16</div><h2>troubleshooting</h2>
 <dl class="faq">
 <dt>the op‑1 won't start after the update.</dt><dd>switch it off and on. hundekraft starts once without plugin files, so you can remove the plugin in the workshop and send another update. please tell us in a github issue.</dd>
-<dt>help → t2 shows the "coming soon" demo, not the oracle.</dt><dd>the plugin didn't load. check your hundekraft version (3.3.2 or later is needed for cold‑tier plugins), then add the file again under your plugins and review changes. if another plugin also claims t2, the workshop warns you and the op‑1 shows a toast at boot.</dd>
+<dt>help → t2 shows the "coming soon" demo, not the oracle.</dt><dd>the plugin didn't load. check your hundekraft version (3.3.2 is needed), then add the file again under your plugins and review changes. if another plugin also claims t2, the workshop warns you and the op‑1 shows a toast at boot.</dd>
 <dt>text runs off the edge or is cut short.</dt><dd>the oracle wraps text with the op‑1's own font, but its fit was checked against a model of that font. if a line is cut, please send a photo: it's the most useful thing you can report.</dd>
 <dt>the cards look wrong (mirrored, shifted, strange colours).</dt><dd>please send a photo and say which op‑1 you have (if you know the screen revision). the oracle supports all three panels, but has only been seen in simulation so far.</dd>
 <dt>an encoder seems to do nothing.</dt><dd>some do nothing on some screens (see <a href="#controls">controls</a>). while cards are being dealt, only blue responds.</dd>
@@ -212,6 +212,7 @@
 <dl class="faq">
 <dt>does it use ai or the internet?</dt><dd>no. every sentence was written ahead of time and lives inside the .knl. the whole reading is put together by simple rules on the op‑1 itself.</dd>
 <dt>is the shuffle really random?</dt><dd>yes: a fisher‑yates draw of three cards without replacement, from a random generator stirred with the op‑1 processor's cycle counter on every draw. in testing over 200,000 readings, every card appeared evenly in every position, about half reversed, and never twice in one reading.</dd>
+<dt>what is this "cold" memory?</dt><dd>it's hundekraft's own name, from its plugin documentation. hundekraft keeps a separate area of the op‑1's memory, 2.5 mb, for plugins that never run while sound is being made: its own oblique strategies and resource monitor are built to load there. that memory is a little slower to reach, which hundekraft's documentation says is fine for screen and button code. the oracle makes no sound, so it can live there too, and its 336 kb doesn't use up the main plugin memory where synths and effects load. if that area is ever full, hundekraft puts the oracle in the main memory instead.</dd>
 <dt>does it affect my sound or tape?</dt><dd>no. it has no audio code at all.</dd>
 <dt>are these waite's words?</dt><dd>no. they're original writing grounded in his meanings. where a reflection says "waite gives…", it's naming his terms, not quoting him. the source notes list his terms for every card.</dd>
 <dt>can i use my own deck?</dt><dd>the build tools take any 78 card images named like the originals. see the readme on github.</dd>
@@ -222,7 +223,7 @@
 <section id="status"><div class="secnum">19</div><h2>test status</h2>
 <table><tr><th>check</th><th>status</th></tr>
 <tr><td>compiles for the op‑1 (bfin‑elf gcc 13.3.0, hundekraft 3.3.2 packer)</td><td class="k">passed</td></tr>
-<tr><td>valid plugin file, cold tier, relocates (hundekraft's reference loader)</td><td class="k">passed</td></tr>
+<tr><td>valid plugin file, cold‑tier rules, relocates (hundekraft's reference loader)</td><td class="k">passed</td></tr>
 <tr><td>shuffle, controls, shortcut, text fit, synthesis (871,309 checks on a computer)</td><td class="k">passed in simulation</td></tr>
 <tr><td>boots and runs on a real op‑1</td><td>not yet tested: <a href="index.html#testing">help test it</a></td></tr></table>
 </section>

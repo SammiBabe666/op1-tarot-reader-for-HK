@@ -62,4 +62,4 @@ Use the T2 page on the Help pages (press Help, then T2). Note what you see: a ph
 * Text sizes 8 and 9 are smaller than most stock pages (12). They should be readable on the OLED; please confirm.
 * The "dim" treatment of unselected cards and the line widths were chosen for the 400 x 200 panel. The 376 and 320
   panels are covered in simulation (`docs/screenshots/p376_reading.png`, `p320_reading.png`) but not on hardware.
-* Needs a core with cold-tier support (Hundekraft 3.3.2 has it). Older cores refuse the file.
+* Needs Hundekraft 3.3.2 (its own built-in features use the same cold area). On an older version it may not load.

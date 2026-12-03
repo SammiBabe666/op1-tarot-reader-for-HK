@@ -15,7 +15,7 @@ are in [`docs/screenshots`](screenshots).
 | Depth | GLANCE / REFLECTION / MEDITATION (white) | From the Waite brief. |
 | Orange facets | SECRET (position sentence) / MEANING / SYMBOL / LIGHT / SHADOW | The database fields for each card. |
 | Whole reading | 4th green stop; orange (or green) push shows the synthesis | Rule-based and offline. |
-| Memory | Cold tier (`"cold": true`) | No audio code, so it stays out of the shared plugin memory. |
+| Memory | Cold tier (`"cold": true`) | Hundekraft's separate 2.5 MB area for plugins with no audio-thread code (its plugin-format doc, "Cold tier"). Used instead of the main plugin arena unless the cold area is full. |
 | Naming | Pentacles (not Spheres) | The owner's choice; it matches the deck. |
 
 ## Screens
