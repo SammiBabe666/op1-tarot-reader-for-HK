@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nola Drift · tarot oracle for the op‑1</title>
+<meta name="description" content="Tarot Oracle: a three-card tarot reading hidden inside the original OP-1. A Hundekraft .knl plugin by Nola Drift with the full Rider-Waite-Smith deck and Waite-based interpretations. Unofficial.">
+<meta property="og:title" content="Tarot Oracle for the OP-1 · Nola Drift">
+<meta property="og:description" content="A three-card tarot reading hidden inside the original OP-1. Hundekraft .knl plugin.">
+<meta property="og:image" content="site/poster.jpg">
+<link rel="icon" type="image/png" href="site/favicon.png"><link rel="apple-touch-icon" href="site/apple-touch-icon.png">
+<link rel="stylesheet" href="site/style.css">
+</head><body>
+<div class="news" role="note"><span class="pulse" aria-hidden="true"></span><span><b>test build 1 is out.</b> looking for hardware testers on the original op‑1 with hundekraft 3.3.2. <a href="#testing">how to help ↓</a></span></div>
+<div class="top"><a class="logo" href="#"><span class="dot"></span>Nola Drift · tarot oracle</a>
+<nav><a class="plain" href="#watch">watch</a><a class="plain" href="#controls">controls</a><a class="plain" href="#install">install</a><a class="plain" href="manual.html">manual</a><a class="plain" href="https://sammibabe666.github.io/unofficial-TE-FX-mic-hub/">fx‑mic hub ↗</a><a class="coffee" href="https://buymeacoffee.com/sammibabe666" target="_blank" rel="noopener">☕ buy me a coffee</a><a class="dl" href="https://github.com/SammiBabe666/op1-tarot-reader-for-HK/raw/main/build/tarot-oracle-test1.knl">download .knl ↓</a></nav></div>
+
+<div class="wrap single"><main>
+<img class="brand" src="site/nola_drift_logo.png" alt="Nola Drift" width="900" height="569">
+
+<div class="hero"><div>
+<div class="eyebrow">op‑1 tool plugin · hundekraft .knl · test build 1</div>
+<h1>a tiny oracle<br><em>inside the op‑1.</em></h1>
+<p class="lead">a three‑card tarot reading for the original teenage engineering op‑1. push blue and the deck is shuffled: <b>past</b>, <b>present</b> and <b>future</b> are dealt onto the screen from the full rider‑waite‑smith deck, read in the voice of a. e. waite's <i>pictorial key to the tarot</i> (1910).</p>
+<div class="stats"><div><b>78</b>cards</div><div><b>468</b>secrets</div><div><b>3</b>depths</div><div><b>336 kb</b>one .knl</div></div>
+<div class="cta"><a class="button primary" href="https://github.com/SammiBabe666/op1-tarot-reader-for-HK/raw/main/build/tarot-oracle-test1.knl">download .knl (336 kb) ↓</a><a class="button" href="manual.html">read the manual</a><a class="button" href="https://github.com/SammiBabe666/op1-tarot-reader-for-HK">view on github ↗</a></div>
+<p class="note">unofficial community plugin. it needs a modded original op‑1 running hundekraft and is not made or endorsed by teenage engineering or hundekraft. hopefully coming soon to hundekraft.</p>
+</div>
+<figure class="screen"><img src="screenshots/03_reading.png" alt="The Tarot Oracle reading screen: The Moon, The High Priestess and The Tower reversed" width="1200" height="600"><div class="knobs"><i style="background:var(--blue)"></i><i style="background:var(--green)"></i><i style="background:#fff"></i><i style="background:var(--red)"></i></div></figure>
+</div>
+
+<section id="watch"><div class="secnum">01</div><h2>watch</h2>
+<p class="cline">a one‑minute walk through the oracle, with an original witch house score.</p>
+<div class="vids"><figure class="vid"><video controls preload="metadata" playsinline poster="site/poster.jpg" src="site/demo.mp4"></video>
+<figcaption><b>demo · 1 min</b> · shuffle and deal, the three positions, reading depth, the orange secret, the whole reading and shift + t2.</figcaption></figure></div>
+<p class="note">the screens are rendered on a computer by the plugin's own c code, not filmed on an op‑1.</p>
+</section>
+
+<section id="what"><div class="secnum">02</div><h2>what it does</h2>
+<p class="lead">it's oblique strategies' darker sibling: a small, quiet utility that happens to hold an entire tarot deck. no sound, no fuss. open it between takes, ask it something, and see what turns up.</p>
+<div class="grid4">
+<div class="pcard"><div class="pglyph">✦</div><div class="ptitle">a true shuffle</div><p>three different cards every time, each upright or reversed. the deck is really shuffled, never cycled.</p></div>
+<div class="pcard"><div class="pglyph">☽</div><div class="ptitle">past · present · future</div><p>every card has its own sentence for each position: what shaped you, what's unfolding, what may emerge.</p></div>
+<div class="pcard"><div class="pglyph">◐</div><div class="ptitle">three depths</div><p>glance for one line, reflection for waite's meaning, meditation for a question to sit with.</p></div>
+<div class="pcard"><div class="pglyph">◉</div><div class="ptitle">the orange secret</div><p>push orange and the card tells you its secret, written for this card, this orientation and this place in the spread.</p></div>
+<div class="pcard"><div class="pglyph">△</div><div class="ptitle">the whole reading</div><p>one sentence that ties past, present and future together. rule‑based and offline: no internet, no ai.</p></div>
+<div class="pcard"><div class="pglyph">†</div><div class="ptitle">a good neighbour</div><p>lives on clock → t2. no audio code, no background work. it loads into hundekraft's cold tier and leaves your synths their memory.</p></div>
+</div>
+</section>
+
+<section id="controls"><div class="secnum">03</div><h2>the controls</h2>
+<p class="lead">open it with <b>clock</b> mode, then <b>t2</b>. the four encoders speak in their own colours.</p>
+<div class="two" style="margin-top:22px"><div>
+<table><tr><th>encoder</th><th>turn</th><th>push</th></tr>
+<tr><td><span class="btn blue"></span><b>new</b></td><td>(nothing)</td><td>shuffle and deal a new reading</td></tr>
+<tr><td><span class="btn green"></span><b>pick</b></td><td>past / present / future / whole</td><td>open the card (or the whole reading); push again to go back</td></tr>
+<tr><td><span class="btn white"></span><b>depth</b></td><td>glance / reflection / meditation</td><td>(nothing)</td></tr>
+<tr><td><span class="btn red"></span><b>reveal</b></td><td>secret / meaning / symbol / light / shadow</td><td>reveal the card's secret; push again to close</td></tr>
+</table>
+<div class="callout"><b>shift + t2</b> deals a new reading. on the oracle it shuffles at once; anywhere else in clock mode it opens the oracle with a fresh spread. one reading per press, so holding it never repeats.</div>
+</div><div>
+<table class="facts">
+<tr><td>runs on</td><td>original op‑1 with hundekraft 3.3.2 (kennel core with cold‑tier support)</td></tr>
+<tr><td>lives on</td><td>clock mode · t2 (replaces hundekraft's "coming soon" demo there)</td></tr>
+<tr><td>the deck</td><td>all 78 rider‑waite‑smith cards (pamela colman smith, 1909), 8 colours each, drawn natively on any op‑1 panel</td></tr>
+<tr><td>the voice</td><td>original writing grounded in a. e. waite, 1910: upright and reversed meanings, card by card</td></tr>
+<tr><td>memory</td><td>336 kb file in the cold tier · 36 kb ram · no audio processing</td></tr>
+<tr><td>status</td><td>test build 1: compiled and checked with hundekraft's own loader, not yet run on hardware</td></tr>
+</table></div></div>
+</section>
+
+<section id="screens"><div class="secnum">04</div><h2>the screens</h2>
+<div class="shots">
+<figure class="vid"><img src="screenshots/01_startup.png" alt="start screen" loading="lazy"><figcaption><b>start</b> · the deck is waiting</figcaption></figure>
+<figure class="vid"><img src="screenshots/02_anim_deal.png" alt="dealing" loading="lazy"><figcaption><b>shuffle</b> · cutting, riffling, dealing</figcaption></figure>
+<figure class="vid"><img src="screenshots/03_reading.png" alt="reading" loading="lazy"><figcaption><b>reading</b> · green picks a position</figcaption></figure>
+<figure class="vid"><img src="screenshots/05_focus_reflection.png" alt="card at reflection depth" loading="lazy"><figcaption><b>card</b> · white sets the depth</figcaption></figure>
+<figure class="vid"><img src="screenshots/06_reveal_secret.png" alt="the secret" loading="lazy"><figcaption><b>secret</b> · orange reveals</figcaption></figure>
+<figure class="vid"><img src="screenshots/09_synthesis.png" alt="the whole reading" loading="lazy"><figcaption><b>whole reading</b> · past → present → future</figcaption></figure>
+</div>
+<p class="note">simulated captures from the plugin's own drawing code. card pixels and layout are exact; the lettering stands in for the op‑1's own font.</p>
+</section>
+
+<section id="install"><div class="secnum">05</div><h2>install</h2>
+<ol class="steps">
+<li>download <span class="files">tarot-oracle-test1.knl</span> (above, or from <a href="https://github.com/SammiBabe666/op1-tarot-reader-for-HK/tree/main/build">github</a>).</li>
+<li>open the <a href="https://hundekraft.github.io/op1-workshop/">hundekraft op‑1 workshop ↗</a> and drop the file under <b>your plugins</b>.</li>
+<li>press <b>review changes</b> and send the update to your op‑1 over usb, as the workshop guides you.</li>
+<li>on the op‑1: <b>clock</b>, then <b>t2</b>. push blue.</li>
+</ol>
+<div class="callout">if the op‑1 ever won't start after adding a plugin, switch it off and on: hundekraft starts once without plugin files. to remove the oracle, press <b>remove</b> in the workshop and confirm on the op‑1 with t1. <a href="manual.html#troubleshooting">more in the manual →</a></div>
+</section>
+
+<section id="testing"><div class="secnum">06</div><h2>help test it</h2>
+<p class="lead">the oracle compiles with the same blackfin toolchain hundekraft uses and passes hundekraft's own loader checks, and its code has been through 870,000+ checks on a computer. but it hasn't met a real op‑1 yet. if you have one on hundekraft 3.3.2, you can be the first.</p>
+<ol class="steps">
+<li>does it boot, and does clock → t2 show the start screen?</li>
+<li>do the cards look right: sharp, true colours, reversed cards upside down?</li>
+<li>is the text readable? does anything run off the screen?</li>
+<li>do all four encoders and shift + t2 work as described?</li>
+</ol>
+<p>a photo of the screen says more than words. share it in an <a href="https://github.com/SammiBabe666/op1-tarot-reader-for-HK/issues">issue on github</a>. the full checklist is in the <a href="https://github.com/SammiBabe666/op1-tarot-reader-for-HK/blob/main/docs/TEST_CHECKLIST.md">test notes</a>.</p>
+</section>
+
+<section id="credits"><div class="secnum">07</div><h2>credits</h2>
+<table class="facts">
+<tr><td>made by</td><td>Nola Drift</td></tr>
+<tr><td>artwork</td><td>pamela colman smith, rider‑waite‑smith tarot (1909), public domain</td></tr>
+<tr><td>interpretations</td><td>original writing grounded in a. e. waite, <i>the pictorial key to the tarot</i> (1910), public domain. <a href="https://github.com/SammiBabe666/op1-tarot-reader-for-HK/blob/main/docs/WAITE_SOURCES.md">waite source notes ↗</a></td></tr>
+<tr><td>platform</td><td>built on hundekraft's kennel sdk (based on op1r‑src). thank you, hundekraft.</td></tr>
+<tr><td>licence</td><td>gpl‑3.0‑or‑later with the op‑1 firmware permission · source on <a href="https://github.com/SammiBabe666/op1-tarot-reader-for-HK">github</a></td></tr>
+</table>
+</section>
+
+<div class="support"><p><b>the oracle is free, forever.</b> if it found a place in your practice, you can say thanks with a coffee. 🖤</p><a class="button" href="https://buymeacoffee.com/sammibabe666" target="_blank" rel="noopener">☕ buy me a coffee</a></div>
+<div class="brandfoot"><img src="site/nola_drift_logo.png" alt="Nola Drift" width="900" height="569" loading="lazy"></div>
+<footer>Nola Drift · <a href="manual.html">manual</a> · <a href="https://github.com/SammiBabe666/op1-tarot-reader-for-HK">github</a> · <a href="https://sammibabe666.github.io/unofficial-TE-FX-mic-hub/">fx‑mic hub</a> · <a href="https://sammibabe666.github.io/unofficial-TE-FX-mic-hub/works.html">other works</a> · <a href="https://www.youtube.com/@noladrift666">youtube</a><br>
+unofficial fan project. op‑1 is a product of teenage engineering; hundekraft is a community project. this plugin is not made, endorsed or supported by either.</footer>
+</main></div>
+</body></html>

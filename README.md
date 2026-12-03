@@ -6,6 +6,8 @@ interpreted in the spirit of A. E. Waite's *The Pictorial Key to the Tarot* (191
 
 The cards are the wisdom. The OP-1 is the vessel. The interpretation is the voice.
 
+**Website, demo video and full manual:** https://sammibabe666.github.io/op1-tarot-reader-for-HK/
+
 ![reading](docs/screenshots/03_reading.png)
 
 > **Status: test build, not yet hardware-verified.** `build/tarot-oracle-test1.knl` is a real kennel plugin file,
@@ -96,8 +98,8 @@ make -C test && python3 tools/render_host.py
 | `assets/cards/original/` | the deck as supplied; `assets/cards/op1/` the 8-colour versions the plugin carries |
 | `build/` | `tarot-oracle-test1.knl`, the functional test build |
 | `test/` | host test harness (the plugin's own code with stand-in firmware calls) |
-| `tools/` | validator, asset generator, screenshot renderer, docs generator |
-| `docs/` | design, test checklist, Waite sources, simulated screenshots |
+| `tools/` | validator, asset generator, screenshot renderer, docs and manual generators |
+| `docs/` | the website (`index.html`, `manual.html`, `site/`), design, test checklist, Waite sources, simulated screenshots |
 | `mockups/` | the approved design mockups |
 
 ## Credits and licence

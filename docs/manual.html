@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nola Drift · tarot oracle manual</title>
+<meta name="description" content="The complete manual for Tarot Oracle, a three-card tarot reading plugin for the original OP-1 running Hundekraft.">
+<link rel="icon" type="image/png" href="site/favicon.png"><link rel="apple-touch-icon" href="site/apple-touch-icon.png">
+<link rel="stylesheet" href="site/style.css">
+</head><body>
+<div class="top"><a class="logo" href="index.html"><span class="dot"></span>Nola Drift · tarot oracle</a>
+<nav><a class="plain" href="index.html">home</a><a class="plain here" href="manual.html">manual</a><a class="plain" href="https://github.com/SammiBabe666/op1-tarot-reader-for-HK">github ↗</a><a class="coffee" href="https://buymeacoffee.com/sammibabe666" target="_blank" rel="noopener">☕ buy me a coffee</a><a class="dl" href="https://github.com/SammiBabe666/op1-tarot-reader-for-HK/raw/main/build/tarot-oracle-test1.knl">download .knl ↓</a></nav></div>
+
+<div class="wrap">
+<aside>
+<div class="h">getting started</div>
+<a href="#intro"><span class="n">01</span>introduction</a>
+<a href="#need"><span class="n">02</span>what you need</a>
+<a href="#install"><span class="n">03</span>install</a>
+<a href="#open"><span class="n">04</span>open and leave</a>
+<div class="h">using it</div>
+<a href="#screen"><span class="n">05</span>the screen</a>
+<a href="#controls"><span class="n">06</span>controls</a>
+<a href="#walk"><span class="n">07</span>a reading, step by step</a>
+<a href="#positions"><span class="n">08</span>the three positions</a>
+<a href="#depth"><span class="n">09</span>reading depth</a>
+<a href="#secrets"><span class="n">10</span>secrets and facets</a>
+<a href="#reversed"><span class="n">11</span>reversed cards</a>
+<a href="#whole"><span class="n">12</span>the whole reading</a>
+<a href="#shortcut"><span class="n">13</span>shift + t2</a>
+<div class="h">reference</div>
+<a href="#deck"><span class="n">14</span>the deck</a>
+<a href="#neighbour"><span class="n">15</span>memory and manners</a>
+<a href="#troubleshooting"><span class="n">16</span>troubleshooting</a>
+<a href="#remove"><span class="n">17</span>removing it</a>
+<a href="#faq"><span class="n">18</span>faq</a>
+<a href="#status"><span class="n">19</span>test status</a>
+<a href="#credits"><span class="n">20</span>credits</a>
+</aside>
+<main>
+<div style="padding:20px 0 30px;border-bottom:1px solid var(--line)">
+<div class="eyebrow">manual · test build 1</div>
+<h1>the tarot oracle<br><em>manual.</em></h1>
+<p class="lead">everything about the oracle: how to install it, every control on every screen, how the cards speak, and what to do if something goes wrong.</p>
+</div>
+
+<section id="intro"><div class="secnum">01</div><h2>introduction</h2>
+<p>the tarot oracle is a small plugin for the original op‑1 running hundekraft. it deals a three‑card reading (past, present and future) from the full 78‑card rider‑waite‑smith deck and lets you read each card at three depths, uncover a secret written for its place in the spread, and hear the reading as a whole.</p>
+<p>it was made in the spirit of the oblique strategies cards already in hundekraft: something to reach for between takes, when a song, or a night, needs a nudge. the interpretations follow a. e. waite's <i>the pictorial key to the tarot</i> (1910), the book written to accompany this deck, including his distinct meanings for reversed cards.</p>
+<div class="callout">the oracle never makes sound and never promises an outcome. futures are written as possibilities ("may", "could"), never as fate.</div>
+</section>
+
+<section id="need"><div class="secnum">02</div><h2>what you need</h2>
+<table class="facts">
+<tr><td>op‑1</td><td>the original teenage engineering op‑1 (not the op‑1 field)</td></tr>
+<tr><td>firmware</td><td>hundekraft 3.3.2 or later: a kennel core with cold‑tier feature support. an older core refuses the file at boot and carries on without it</td></tr>
+<tr><td>computer</td><td>a browser that can run the <a href="https://hundekraft.github.io/op1-workshop/">hundekraft op‑1 workshop</a>, and a usb cable</td></tr>
+<tr><td>the file</td><td><a href="https://github.com/SammiBabe666/op1-tarot-reader-for-HK/raw/main/build/tarot-oracle-test1.knl">tarot-oracle-test1.knl</a> · 335,988 bytes · sha‑256 <code style="font-size:11px">d5ee440f…cb6d256d</code></td></tr>
+</table>
+</section>
+
+<section id="install"><div class="secnum">03</div><h2>install</h2>
+<ol class="steps">
+<li>download <span class="files">tarot-oracle-test1.knl</span>.</li>
+<li>open the <a href="https://hundekraft.github.io/op1-workshop/">hundekraft op‑1 workshop ↗</a>. under <b>your plugins</b>, drop the file (or choose it). the workshop checks it and keeps it in your browser.</li>
+<li>press <b>review changes</b>. the workshop lists what will change on the op‑1: the oracle is added, and it takes over clock <b>t2</b>.</li>
+<li>connect the op‑1 over usb and send the update, following the workshop's steps.</li>
+<li>when the op‑1 restarts: <b>clock</b>, then <b>t2</b>.</li>
+</ol>
+<div class="callout">your own plugin files travel with usb updates. a full firmware download from the workshop only holds workshop plugins, so add the oracle through <b>your plugins</b>. files are stored for the workshop's address in that browser; clearing site data forgets them.</div>
+</section>
+
+<section id="open"><div class="secnum">04</div><h2>open and leave</h2>
+<p><b>open:</b> press the <b>clock</b> mode key, then <b>t2</b>. the first time, you'll see the start screen: three face‑down cards and "the deck is waiting".</p>
+<p><b>leave:</b> press <b>t2</b> again to return to the clock, or press any mode key. your reading stays where you left it: come back with clock → t2 and the same three cards are waiting.</p>
+<p>the other clock pages are untouched: t1 is still the resource monitor, t3 settings, t4 chord mode, and shift + help still opens oblique strategies.</p>
+</section>
+
+<section id="screen"><div class="secnum">05</div><h2>the screen</h2>
+<figure class="vid" style="max-width:760px"><img src="screenshots/03_reading.png" alt="the reading screen" style="image-rendering:pixelated"><figcaption><b>the reading</b> · the moon, the high priestess, the tower reversed</figcaption></figure>
+<table style="margin-top:18px"><tr><th>area</th><th>what it shows</th></tr>
+<tr><td class="k">top</td><td>"tarot oracle" and the reading number since you opened the page.</td></tr>
+<tr><td class="k">middle</td><td>the three cards in their own artwork. the selected card has a green frame and the others are dimmed. a reversed card is drawn upside down.</td></tr>
+<tr><td class="k">labels</td><td>past, present, future. the selected one is green. a small turned triangle ▽ beside a label means that card is reversed.</td></tr>
+<tr><td class="k">bottom</td><td>what each encoder does right now, in its own colour: blue, green, white, orange.</td></tr>
+</table>
+<p class="note">the op‑1's bottom screen edge can hide a few pixels on some oleds, so the oracle keeps everything inside hundekraft's safe area. it draws itself to fit whichever panel your op‑1 has (400 × 200, 376 × 188 or 320 × 156).</p>
+</section>
+
+<section id="controls"><div class="secnum">06</div><h2>controls</h2>
+<h3>on the reading</h3>
+<table><tr><th>encoder</th><th>turn</th><th>push</th></tr>
+<tr><td><span class="btn blue"></span>blue</td><td>(nothing)</td><td>shuffle and deal a new reading</td></tr>
+<tr><td><span class="btn green"></span>green</td><td>select past → present → future → whole</td><td>open the selected card; on whole, show the whole reading</td></tr>
+<tr><td><span class="btn white"></span>white</td><td>set the depth for when you open a card</td><td>(nothing)</td></tr>
+<tr><td><span class="btn red"></span>orange</td><td>(nothing)</td><td>reveal the selected card's secret; on whole, the whole reading</td></tr></table>
+<h3>on a card</h3>
+<table><tr><th>encoder</th><th>turn</th><th>push</th></tr>
+<tr><td><span class="btn blue"></span>blue</td><td>(nothing)</td><td>new reading (back to the spread)</td></tr>
+<tr><td><span class="btn green"></span>green</td><td>move to the previous / next card</td><td>back to the reading</td></tr>
+<tr><td><span class="btn white"></span>white</td><td>glance → reflection → meditation</td><td>(nothing)</td></tr>
+<tr><td><span class="btn red"></span>orange</td><td>(nothing)</td><td>reveal this card's secret</td></tr></table>
+<h3>on a secret or the whole reading</h3>
+<table><tr><th>encoder</th><th>turn</th><th>push</th></tr>
+<tr><td><span class="btn blue"></span>blue</td><td>(nothing)</td><td>new reading</td></tr>
+<tr><td><span class="btn green"></span>green</td><td>(nothing)</td><td>close</td></tr>
+<tr><td><span class="btn white"></span>white</td><td>(nothing)</td><td>(nothing)</td></tr>
+<tr><td><span class="btn red"></span>orange</td><td>secret → meaning → symbol → light → shadow (round)</td><td>close, back to where you were</td></tr></table>
+<p class="note">one encoder detent moves one step. while the cards are being dealt (about a second), only blue responds.</p>
+</section>
+
+<section id="walk"><div class="secnum">07</div><h2>a reading, step by step</h2>
+<ol class="steps">
+<li>hold a question in mind, or none at all. push <b>blue</b>. the deck is cut, riffled and dealt; the cards turn over one by one: past, present, future.</li>
+<li>look at the spread first. notice which cards are reversed (upside down, ▽) and which suits or great arcana appear.</li>
+<li>turn <b>green</b> to the card that calls to you and push it. read its name, keywords and the glance line.</li>
+<li>turn <b>white</b> for more: reflection explains waite's meaning; meditation leaves you with a question.</li>
+<li>push <b>orange</b> for the card's secret: one sentence written for this card, this way up, in this position. turn orange to read its meaning, symbol, light and shadow.</li>
+<li>back on the spread, turn green past future to <b>whole</b> and push: the reading in one sentence.</li>
+<li>when you're ready for another, push blue, or shift + t2.</li>
+</ol>
+</section>
+
+<section id="positions"><div class="secnum">08</div><h2>the three positions</h2>
+<table><tr><th>position</th><th>asks</th><th>how it speaks</th></tr>
+<tr><td class="k">past</td><td>what has shaped the present situation?</td><td>reflective: experiences, old decisions, lessons, what you may still be carrying</td></tr>
+<tr><td class="k">present</td><td>what energy, challenge or opportunity is unfolding?</td><td>immediate and contemplative: what deserves your attention now</td></tr>
+<tr><td class="k">future</td><td>what direction, possibility or consequence may emerge?</td><td>conditional: what may develop if things continue, what to prepare for. never a promise</td></tr></table>
+<p>every card has its own sentence for every position and orientation: 78 cards × 2 orientations × 3 positions = <b>468</b> secrets.</p>
+</section>
+
+<section id="depth"><div class="secnum">09</div><h2>reading depth</h2>
+<div class="two"><div>
+<table><tr><th>depth</th><th>what you get</th></tr>
+<tr><td class="k">glance</td><td>one short sentence: the card at a glance</td></tr>
+<tr><td class="k">reflection</td><td>a deeper explanation of the card's traditional meaning, naming waite's own terms</td></tr>
+<tr><td class="k">meditation</td><td>a contemplative question to take with you</td></tr></table>
+<p>the depth pips beside the depth name (top right on a card) show where you are. changing depth never changes the cards.</p>
+</div><figure class="vid"><img src="screenshots/05b_focus_meditation.png" alt="meditation depth" style="image-rendering:pixelated"><figcaption><b>meditation</b> · the high priestess, present</figcaption></figure></div>
+</section>
+
+<section id="secrets"><div class="secnum">10</div><h2>secrets and facets</h2>
+<p>push orange on a card (or on the reading, for the selected card) and the screen opens like a sealed letter: an orange frame, an eye, the card, and its secret. turn orange to move through five facets:</p>
+<table><tr><th>facet</th><th>what it is</th></tr>
+<tr><td class="k">secret</td><td>the sentence for this card, this orientation, this position</td></tr>
+<tr><td class="k">meaning</td><td>a plain explanation of the card, for anyone new to tarot</td></tr>
+<tr><td class="k">symbol</td><td>the central symbolism of pamela colman smith's image</td></tr>
+<tr><td class="k">light</td><td>the card's positive expression</td></tr>
+<tr><td class="k">shadow</td><td>the card's challenging expression</td></tr></table>
+<figure class="vid" style="max-width:760px;margin-top:18px"><img src="screenshots/06_reveal_secret.png" alt="a secret" style="image-rendering:pixelated"><figcaption><b>a secret from the tower</b> · future, reversed</figcaption></figure>
+</section>
+
+<section id="reversed"><div class="secnum">11</div><h2>reversed cards</h2>
+<p>about half of all cards land reversed. the oracle follows waite card by card, and in waite a reversal is rarely a simple opposite. it may mean delay, excess, weakness, a lesser degree, or a quality turned the wrong way. a few examples:</p>
+<table><tr><th>card</th><th>reversed, after waite</th></tr>
+<tr><td class="k">four of wands</td><td>the meaning stays: prosperity, felicity, beauty</td></tr>
+<tr><td class="k">wheel of fortune</td><td>not ill luck but excess: increase, superfluity</td></tr>
+<tr><td class="k">the tower</td><td>the same ruin in a lesser degree, and also oppression, imprisonment</td></tr>
+<tr><td class="k">the sun</td><td>the same joy, in a lesser sense</td></tr>
+<tr><td class="k">eight of cups</td><td>great joy, happiness, feasting</td></tr>
+<tr><td class="k">ten of swords</td><td>advantage and favour, though none of it permanent</td></tr></table>
+</section>
+
+<section id="whole"><div class="secnum">12</div><h2>the whole reading</h2>
+<p>turn green past future to <b>whole</b>: all three cards light up, with arrows from past to present to future. push orange (or green) and the oracle speaks the reading as one sentence.</p>
+<p>it's built from rules, not ai, and it works offline. each card, each way up, carries a tone: <b>favourable</b>, <b>difficult</b> or <b>turning</b>. the three tones choose one of 54 sentence shapes, and the cards' own themes fill it in, so a past obstacle meeting a present opportunity reads differently from a slow fall into a hard future. above the sentence:</p>
+<ul><li>the three cards' words, past / present / future;</li>
+<li>a pattern note, when the cards share something: three great arcana ("a time of destiny"), all reversed, a suit repeated ("two cups: the heart leads"), or else the three elements present (spirit, fire, water, air, earth).</li></ul>
+<figure class="vid" style="max-width:760px"><img src="screenshots/09_synthesis.png" alt="the whole reading" style="image-rendering:pixelated"><figcaption><b>the whole reading</b> · the same three cards always give the same sentence</figcaption></figure>
+</section>
+
+<section id="shortcut"><div class="secnum">13</div><h2>shift + t2</h2>
+<p>hold <b>shift</b> and press <b>t2</b> for a new reading:</p>
+<ul><li><b>with the oracle on screen:</b> it shuffles and deals at once.</li>
+<li><b>anywhere else in clock mode</b> (the clock, oblique strategies, another t page): it opens the oracle with a fresh reading.</li>
+<li><b>outside clock mode:</b> nothing changes. synth mode's own shift + t2 works as always.</li></ul>
+<p>one reading per press: holding the keys never repeats, and you need to let go of t2 before it fires again. the oracle registers the combination with hundekraft (<code>key:clock:shift+t2</code>), so the workshop can warn you if another plugin wants it.</p>
+<div class="callout">why not shift + help + 1? on hundekraft, shift + help opens oblique strategies and t1 opens the resource monitor. shift + t2 was free, so the oracle never steps on another feature.</div>
+</section>
+
+<section id="deck"><div class="secnum">14</div><h2>the deck</h2>
+<p>all 78 cards of the rider‑waite‑smith tarot, drawn by pamela colman smith (1909). each card is stored at 88 × 150 pixels with its own 8‑colour palette, and only the three on screen are ever decompressed.</p>
+<div class="cards78"><b>major arcana</b>
+the fool<br>
+the magician<br>
+the high priestess<br>
+the empress<br>
+the emperor<br>
+the hierophant<br>
+the lovers<br>
+the chariot<br>
+strength<br>
+the hermit<br>
+wheel of fortune<br>
+justice<br>
+the hanged man<br>
+death<br>
+temperance<br>
+the devil<br>
+the tower<br>
+the star<br>
+the moon<br>
+the sun<br>
+judgement<br>
+the world<br>
+<b>wands · fire</b>
+ace of wands<br>
+two of wands<br>
+three of wands<br>
+four of wands<br>
+five of wands<br>
+six of wands<br>
+seven of wands<br>
+eight of wands<br>
+nine of wands<br>
+ten of wands<br>
+page of wands<br>
+knight of wands<br>
+queen of wands<br>
+king of wands<br>
+<b>cups · water</b>
+ace of cups<br>
+two of cups<br>
+three of cups<br>
+four of cups<br>
+five of cups<br>
+six of cups<br>
+seven of cups<br>
+eight of cups<br>
+nine of cups<br>
+ten of cups<br>
+page of cups<br>
+knight of cups<br>
+queen of cups<br>
+king of cups<br>
+<b>swords · air</b>
+ace of swords<br>
+two of swords<br>
+three of swords<br>
+four of swords<br>
+five of swords<br>
+six of swords<br>
+seven of swords<br>
+eight of swords<br>
+nine of swords<br>
+ten of swords<br>
+page of swords<br>
+knight of swords<br>
+queen of swords<br>
+king of swords<br>
+<b>pentacles · earth</b>
+ace of pentacles<br>
+two of pentacles<br>
+three of pentacles<br>
+four of pentacles<br>
+five of pentacles<br>
+six of pentacles<br>
+seven of pentacles<br>
+eight of pentacles<br>
+nine of pentacles<br>
+ten of pentacles<br>
+page of pentacles<br>
+knight of pentacles<br>
+queen of pentacles<br>
+king of pentacles<br></div>
+</section>
+
+<section id="neighbour"><div class="secnum">15</div><h2>memory and manners</h2>
+<table class="facts">
+<tr><td>file</td><td>336 kb: code 17.8 kb, art and text 307 kb (compressed)</td></tr>
+<tr><td>memory tier</td><td>cold: the oracle has no audio code, so hundekraft loads it outside the memory synths and effects share</td></tr>
+<tr><td>ram</td><td>36 kb while loaded (three decoded cards, their text, the screen's text slots)</td></tr>
+<tr><td>while hidden</td><td>nothing runs except a quick look at each key press for shift + t2</td></tr>
+<tr><td>never</td><td>audio processing, background tasks, file writes, settings rows, firmware changes, changes to other plugins</td></tr>
+<tr><td>claims</td><td><code>page:t2</code>, <code>key:clock:shift+t2</code>. if another plugin claims t2, hundekraft keeps one and shows a toast</td></tr>
+</table>
+</section>
+
+<section id="troubleshooting"><div class="secnum">16</div><h2>troubleshooting</h2>
+<dl class="faq">
+<dt>the op‑1 won't start after the update.</dt><dd>switch it off and on. hundekraft starts once without plugin files, so you can remove the plugin in the workshop and send another update. please tell us in a github issue.</dd>
+<dt>clock → t2 shows the "coming soon" demo, not the oracle.</dt><dd>the plugin didn't load. check your hundekraft version (3.3.2 or later is needed for cold‑tier plugins), then add the file again under your plugins and review changes. if another plugin also claims t2, the workshop warns you and the op‑1 shows a toast at boot.</dd>
+<dt>text runs off the edge or is cut short.</dt><dd>the oracle wraps text with the op‑1's own font, but its fit was checked against a model of that font. if a line is cut, please send a photo: it's the most useful thing you can report.</dd>
+<dt>the cards look wrong (mirrored, shifted, strange colours).</dt><dd>please send a photo and say which op‑1 you have (if you know the screen revision). the oracle supports all three panels, but has only been seen in simulation so far.</dd>
+<dt>an encoder seems to do nothing.</dt><dd>some do nothing on some screens (see <a href="#controls">controls</a>). while cards are being dealt, only blue responds.</dd>
+</dl>
+</section>
+
+<section id="remove"><div class="secnum">17</div><h2>removing it</h2>
+<ol class="steps"><li>in the workshop, under your plugins, press <b>remove</b> next to the oracle (undo is offered).</li>
+<li>press <b>review changes</b> and send the update.</li>
+<li>confirm on the op‑1 with <b>t1</b>. clock t2 goes back to hundekraft's own page.</li></ol>
+</section>
+
+<section id="faq"><div class="secnum">18</div><h2>faq</h2>
+<dl class="faq">
+<dt>does it use ai or the internet?</dt><dd>no. every sentence was written ahead of time and lives inside the .knl. the whole reading is put together by simple rules on the op‑1 itself.</dd>
+<dt>is the shuffle really random?</dt><dd>yes: a fisher‑yates draw of three cards without replacement, from a random generator stirred with the op‑1 processor's cycle counter on every draw. in testing over 200,000 readings, every card appeared evenly in every position, about half reversed, and never twice in one reading.</dd>
+<dt>does it affect my sound or tape?</dt><dd>no. it has no audio code at all.</dd>
+<dt>are these waite's words?</dt><dd>no. they're original writing grounded in his meanings. where a reflection says "waite gives…", it's naming his terms, not quoting him. the source notes list his terms for every card.</dd>
+<dt>can i use my own deck?</dt><dd>the build tools take any 78 card images named like the originals. see the readme on github.</dd>
+<dt>will it be part of hundekraft?</dt><dd>hopefully, one day. for now it's an unofficial plugin you add yourself.</dd>
+</dl>
+</section>
+
+<section id="status"><div class="secnum">19</div><h2>test status</h2>
+<table><tr><th>check</th><th>status</th></tr>
+<tr><td>compiles for the op‑1 (bfin‑elf gcc 13.3.0, hundekraft 3.3.2 packer)</td><td class="k">passed</td></tr>
+<tr><td>valid plugin file, cold tier, relocates (hundekraft's reference loader)</td><td class="k">passed</td></tr>
+<tr><td>shuffle, controls, shortcut, text fit, synthesis (871,309 checks on a computer)</td><td class="k">passed in simulation</td></tr>
+<tr><td>boots and runs on a real op‑1</td><td>not yet tested: <a href="index.html#testing">help test it</a></td></tr></table>
+</section>
+
+<section id="credits"><div class="secnum">20</div><h2>credits</h2>
+<table class="facts">
+<tr><td>made by</td><td>Nola Drift</td></tr>
+<tr><td>artwork</td><td>pamela colman smith, rider‑waite‑smith tarot (1909), public domain</td></tr>
+<tr><td>interpretations</td><td>original writing grounded in a. e. waite, <i>the pictorial key to the tarot</i> (1910), public domain</td></tr>
+<tr><td>platform</td><td>hundekraft's kennel sdk, based on op1r‑src by pcppcp</td></tr>
+<tr><td>licence</td><td>gpl‑3.0‑or‑later with the op‑1 firmware permission</td></tr>
+</table>
+<div class="brandfoot"><img src="site/nola_drift_logo.png" alt="Nola Drift" width="900" height="569" loading="lazy"></div>
+<footer>Nola Drift · <a href="index.html">tarot oracle</a> · <a href="https://github.com/SammiBabe666/op1-tarot-reader-for-HK">github</a> · <a href="https://sammibabe666.github.io/unofficial-TE-FX-mic-hub/">fx‑mic hub</a> · <a href="https://buymeacoffee.com/sammibabe666">☕ buy me a coffee</a><br>
+unofficial fan project. op‑1 is a product of teenage engineering; hundekraft is a community project. this plugin is not made, endorsed or supported by either.</footer>
+</section>
+</main></div>
+</body></html>
