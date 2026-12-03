@@ -10,7 +10,7 @@ The cards are the wisdom. The OP-1 is the vessel. The interpretation is the voic
 
 ![reading](docs/screenshots/03_reading.png)
 
-> **Status: test build, not yet hardware-verified.** `build/tarot-oracle-test1.knl` is a real kennel plugin file,
+> **Status: test build, not yet hardware-verified.** `build/tarot.knl` is a real kennel plugin file,
 > compiled with the Blackfin toolchain (GCC 13.3.0, the compiler Hundekraft is built with) and checked with
 > Hundekraft's reference loader. It has **not been run on an OP-1 yet**. See [docs/TEST_CHECKLIST.md](docs/TEST_CHECKLIST.md).
 
@@ -32,7 +32,7 @@ A small turned triangle next to a position label marks a **reversed** card, and 
 ## Install (original OP-1 with Hundekraft)
 
 1. Open the Hundekraft workshop: <https://hundekraft.github.io/op1-workshop/>.
-2. Under **Your plugins**, drop `build/tarot-oracle-test1.knl`.
+2. Under **Your plugins**, drop `build/tarot.knl`.
 3. Press **Review changes** and send the update to the OP-1 over USB, as the workshop guides you.
 4. On the OP-1: press **Shift + Help** until the Oracle shows (clock, Oblique Strategies, Oracle).
 
@@ -47,8 +47,8 @@ A small turned triangle next to a position label marks a **reversed** card, and 
 
 * **Memory ("cold tier"):** Hundekraft sets aside a separate 2.5 MB area for plugins with no sound code; its
   documentation calls it the cold tier, and its own Oblique Strategies and resource monitor are built to load there. The Oracle has
-  no sound code, so its 336 KB file loads into that area rather than the main plugin memory that synths and effects
-  use, unless the area is already full (then Hundekraft puts it in the main memory instead). Code 17.8 KB; art and
+  no sound code, so its 335 KB file loads into that area rather than the main plugin memory that synths and effects
+  use, unless the area is already full (then Hundekraft puts it in the main memory instead). Code 17.4 KB; art and
   text 307 KB; 36 KB of working memory.
 * No audio processing, no background work, no file writes, no settings rows, no allocation. When the view isn't on
   screen, it does nothing at all.
@@ -77,9 +77,11 @@ A small turned triangle next to a position label marks a **reversed** card, and 
 python3 tools/tarot_data.py assets/cards/original     # validate the database (78 cards, fit, charset)
 python3 tools/build_assets.py
 
-# 2. the plugin: Hundekraft's packer from the matching SDK (hundekraft-3.3.2-source, ext/kennel)
+# 2. the plugin: Hundekraft 3.4's packer (ext/kennel). The folder must be named after the plugin and the file
+#    <name>.knl, so pack a copy of src called tarot
 . ~/Documents/op1-toolchain/env.sh                     # the shared bfin-elf GCC 13.3.0 toolchain
-python3 <kennel>/tools/kennel/pack.py src -o build/tarot-oracle.knl
+cp -r src tarot
+python3 <kennel>/tools/kennel/pack.py tarot -o build/tarot.knl
 
 # 3. host tests and simulated screenshots
 make -C test && python3 tools/render_host.py
@@ -92,7 +94,7 @@ make -C test && python3 tools/render_host.py
 | `src/` | plugin source (`tarot_feature.c` feature, `tarot_screen.c` view, `tarot_core.c` logic, `inflate.c`), `plugin.json`, generated `tarot_data.c` |
 | `data/` | interpretation database (`cards/`), synthesis rules, Waite source notes |
 | `assets/cards/original/` | the deck as supplied; `assets/cards/op1/` the 8-colour versions the plugin carries |
-| `build/` | `tarot-oracle-test1.knl`, the functional test build |
+| `build/` | `tarot.knl`, the functional test build |
 | `test/` | host test harness (the plugin's own code with stand-in firmware calls) |
 | `tools/` | validator, asset generator, screenshot renderer, docs and manual generators |
 | `docs/` | the website (`index.html`, `manual.html`, `site/`), design, test checklist, Waite sources, simulated screenshots |

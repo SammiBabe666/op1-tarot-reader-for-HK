@@ -6,7 +6,7 @@
 <link rel="stylesheet" href="site/style.css">
 </head><body>
 <div class="top"><a class="logo" href="index.html"><span class="dot"></span>Nola Drift · tarot oracle</a>
-<nav><a class="plain" href="index.html">home</a><a class="plain here" href="manual.html">manual</a><a class="plain" href="https://github.com/SammiBabe666/op1-tarot-reader-for-HK">github ↗</a><a class="hublink" href="https://sammibabe666.github.io/unofficial-TE-FX-mic-hub/">visit the FX Mic hub!</a><a class="coffee" href="https://buymeacoffee.com/sammibabe666" target="_blank" rel="noopener">☕ buy me a coffee</a><a class="dl" href="https://github.com/SammiBabe666/op1-tarot-reader-for-HK/raw/main/build/tarot-oracle-test1.knl">download .knl ↓</a></nav></div>
+<nav><a class="plain" href="index.html">home</a><a class="plain here" href="manual.html">manual</a><a class="plain" href="https://github.com/SammiBabe666/op1-tarot-reader-for-HK">github ↗</a><a class="hublink" href="https://sammibabe666.github.io/unofficial-TE-FX-mic-hub/">visit the FX Mic hub!</a><a class="coffee" href="https://buymeacoffee.com/sammibabe666" target="_blank" rel="noopener">☕ buy me a coffee</a><a class="dl" href="https://github.com/SammiBabe666/op1-tarot-reader-for-HK/raw/main/build/tarot.knl">download .knl ↓</a></nav></div>
 
 <div class="wrap">
 <aside>
@@ -52,13 +52,13 @@
 <tr><td>op‑1</td><td>the original teenage engineering op‑1 (not the op‑1 field)</td></tr>
 <tr><td>firmware</td><td>hundekraft 3.4. on 3.3.2 there is room for only one help view, and oblique strategies takes it</td></tr>
 <tr><td>computer</td><td>a browser that can run the <a href="https://hundekraft.github.io/op1-workshop/">hundekraft op‑1 workshop</a>, and a usb cable</td></tr>
-<tr><td>the file</td><td><a href="https://github.com/SammiBabe666/op1-tarot-reader-for-HK/raw/main/build/tarot-oracle-test1.knl">tarot-oracle-test1.knl</a> · 335,988 bytes · sha‑256 <code style="font-size:11px">d5ee440f…cb6d256d</code></td></tr>
+<tr><td>the file</td><td><a href="https://github.com/SammiBabe666/op1-tarot-reader-for-HK/raw/main/build/tarot.knl">tarot.knl</a> · 335,112 bytes · sha‑256 <code style="font-size:11px">5e68a4d8…dd391304d</code></td></tr>
 </table>
 </section>
 
 <section id="install"><div class="secnum">03</div><h2>install</h2>
 <ol class="steps">
-<li>download <span class="files">tarot-oracle-test1.knl</span>.</li>
+<li>download <span class="files">tarot.knl</span>.</li>
 <li>open the <a href="https://hundekraft.github.io/op1-workshop/">hundekraft op‑1 workshop ↗</a>. under <b>your plugins</b>, drop the file (or choose it). the workshop checks it and keeps it in your browser.</li>
 <li>press <b>review changes</b>. the workshop lists what will change on the op‑1: the oracle is added as a help view, after oblique strategies.</li>
 <li>connect the op‑1 over usb and send the update, following the workshop's steps.</li>
@@ -180,7 +180,7 @@
 
 <section id="neighbour"><div class="secnum">15</div><h2>memory and manners</h2>
 <table class="facts">
-<tr><td>file</td><td>336 kb: code 17.8 kb, art and text 307 kb (compressed)</td></tr>
+<tr><td>file</td><td>335 kb: code 17.4 kb, art and text 307 kb (compressed)</td></tr>
 <tr><td>where it loads</td><td>hundekraft's "cold tier": a separate 2.5 mb area for plugins without sound, kept apart from the main plugin memory synths and effects use. if it's full, the oracle goes in the main memory instead. <a href="#faq">more in the faq</a></td></tr>
 <tr><td>ram</td><td>36 kb while loaded (three decoded cards, their text, the screen's text slots)</td></tr>
 <tr><td>while hidden</td><td>nothing runs at all</td></tr>
@@ -209,7 +209,7 @@
 <dl class="faq">
 <dt>does it use ai or the internet?</dt><dd>not on the op‑1: it never connects to anything, and nothing is generated while you use it. every sentence is fixed text inside the .knl, and the whole reading is put together by simple rules on the op‑1 itself. the oracle itself was made with ai help: claude helped write the code, the docs and the card text, grounded in waite's 1910 book. the idea, design and direction are Nola Drift's.</dd>
 <dt>is the shuffle really random?</dt><dd>yes: a fisher‑yates draw of three cards without replacement, from a random generator stirred with the op‑1 processor's cycle counter on every draw. in testing over 200,000 readings, every card appeared evenly in every position, about half reversed, and never twice in one reading.</dd>
-<dt>what is this "cold" memory?</dt><dd>it's hundekraft's own name, from its plugin documentation. hundekraft keeps a separate area of the op‑1's memory, 2.5 mb, for plugins that never run while sound is being made: its own oblique strategies and resource monitor are built to load there. that memory is a little slower to reach, which hundekraft's documentation says is fine for screen and button code. the oracle makes no sound, so it can live there too, and its 336 kb doesn't use up the main plugin memory where synths and effects load. if that area is ever full, hundekraft puts the oracle in the main memory instead.</dd>
+<dt>what is this "cold" memory?</dt><dd>it's hundekraft's own name, from its plugin documentation. hundekraft keeps a separate area of the op‑1's memory, 2.5 mb, for plugins that never run while sound is being made: its own oblique strategies and resource monitor are built to load there. that memory is a little slower to reach, which hundekraft's documentation says is fine for screen and button code. the oracle makes no sound, so it can live there too, and its 335 kb doesn't use up the main plugin memory where synths and effects load. if that area is ever full, hundekraft puts the oracle in the main memory instead.</dd>
 <dt>does it affect my sound or tape?</dt><dd>no. it has no audio code at all.</dd>
 <dt>are these waite's words?</dt><dd>no. they're new text, written with claude's help and grounded in his meanings. where a reflection says "waite gives…", it's naming his terms, not quoting him. the source notes list his terms for every card.</dd>
 <dt>can i use my own deck?</dt><dd>the build tools take any 78 card images named like the originals. see the readme on github.</dd>
@@ -219,7 +219,7 @@
 
 <section id="status"><div class="secnum">19</div><h2>test status</h2>
 <table><tr><th>check</th><th>status</th></tr>
-<tr><td>compiles for the op‑1 (bfin‑elf gcc 13.3.0, hundekraft 3.3.2 packer)</td><td class="k">passed</td></tr>
+<tr><td>compiles for the op‑1 (bfin‑elf gcc 13.3.0, hundekraft 3.4 packer)</td><td class="k">passed</td></tr>
 <tr><td>valid plugin file, cold‑tier rules, relocates (hundekraft's reference loader)</td><td class="k">passed</td></tr>
 <tr><td>shuffle, controls, shortcut, text fit, synthesis (871,309 checks on a computer)</td><td class="k">passed in simulation</td></tr>
 <tr><td>boots and runs on a real op‑1</td><td>not yet tested: <a href="index.html#testing">help test it</a></td></tr></table>

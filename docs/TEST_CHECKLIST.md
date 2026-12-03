@@ -1,9 +1,9 @@
 # Test checklist: Tarot Oracle test build 1
 
-Build under test: `build/tarot-oracle-test1.knl`, 335,988 bytes,
-SHA-256 `d5ee440ff2fb8a0175e4ed43ab5e344adc245af4018d0acff1f1ba05cb6d256d`.
+Build under test: `build/tarot.knl`, 335,112 bytes,
+SHA-256 `5e68a4d8a09524afaa4420b032651796e38611d8d6a11207e085920dd391304d`.
 Compiler: bfin-elf GCC 13.3.0 + binutils 2.38 (the shared toolchain in `~/Documents/op1-toolchain`). Packer and SDK:
-Hundekraft 3.3.2 source (`hundekraft-3.3.2-source.tar.gz`, SHA-256 verified against the workshop's checksum file).
+Hundekraft 3.4 packer (`ext/kennel/tools/kennel/pack.py`).
 
 Three kinds of evidence, kept apart:
 
@@ -30,7 +30,7 @@ Three kinds of evidence, kept apart:
 | 12 | Card images render | n/a | pass: the plugin's own pixel writes, see `docs/screenshots/` | **not yet** |
 | 13 | Long names and texts do not overflow | n/a | pass for all 78 cards x 2 orientations x 3 positions x 3 depths x 5 facets (with a *width model* of the stock font) | **not yet**: the real font may be wider or narrower |
 | 14 | Correct exit and cleanup | n/a | by design: nothing runs while the view is hidden; no allocation | not yet |
-| 15 | Memory use is small | pass: file 336 KB in the cold tier; .bss 36 KB | n/a | not yet (workshop memory bar) |
+| 15 | Memory use is small | pass: file 335 KB in the cold tier; .bss 36 KB | n/a | not yet (workshop memory bar) |
 | 16 | Other plugins and normal OP-1 use unaffected | claims `view:tarot` only | n/a | **not yet** |
 | 17 | Interpretation database complete | pass: `tools/tarot_data.py`: 78 cards, 468 position sentences, no placeholders, all artwork present | n/a | n/a |
 | 18 | Works offline, no external dependencies | pass: no network or AI service; one core import | n/a | n/a |
