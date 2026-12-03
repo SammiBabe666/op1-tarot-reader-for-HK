@@ -1,7 +1,7 @@
 # TAROT ORACLE: a tiny tarot oracle hidden inside the OP-1
 
 A three-card tarot reading (Past, Present, Future) for the **original OP-1 running Hundekraft**. It's a small
-kennel feature plugin (`.knl`) that lives on **Clock mode, T2**. It contains the whole 78-card Rider-Waite-Smith deck,
+kennel feature plugin (`.knl`) that lives on the **Help pages, T2** (press Help, then T2). It contains the whole 78-card Rider-Waite-Smith deck,
 interpreted in the spirit of A. E. Waite's *The Pictorial Key to the Tarot* (1910).
 
 The cards are the wisdom. The OP-1 is the vessel. The interpretation is the voice.
@@ -16,7 +16,7 @@ The cards are the wisdom. The OP-1 is the vessel. The interpretation is the voic
 
 ## Controls
 
-Open it: **CLOCK mode, then T2.** Press T2 again (or another mode key) to leave.
+Open it: press **HELP, then T2.** Press T2 again (or another mode key) to leave.
 
 | Control | What it does |
 |---|---|
@@ -26,26 +26,27 @@ Open it: **CLOCK mode, then T2.** Press T2 again (or another mode key) to leave.
 | **White** turn | Depth: **GLANCE** (one line), **REFLECTION** (Waite's meaning, deeper), **MEDITATION** (a question). The cards never change |
 | **Orange** push | Reveal the card's secret, written for this card, this orientation and this position. Push again to close. On WHOLE: one sentence linking Past, Present and Future |
 | **Orange** turn | While a secret is open: SECRET, MEANING, SYMBOL, LIGHT, SHADOW |
-| **Shift + T2** | Shortcut for a new reading. With the Oracle on screen it deals at once. Anywhere else in Clock mode, it opens the Oracle with a fresh reading. One reading per press; release T2 before it fires again |
+| **Shift + T2** | Shortcut for a new reading. With the Oracle on screen it deals at once. Anywhere else on the Help pages (the clock, Oblique Strategies, another T page), it opens the Oracle with a fresh reading. One reading per press; release T2 before it fires again |
 
 A small turned triangle next to a position label marks a **reversed** card, and reversed cards are drawn upside down.
 
 ### Why Shift + T2
 The original request was Shift + Help + 1, but those keys are already taken: **Shift + Help** opens Oblique
-Strategies, and **T1** opens the resource monitor. No plugin claims a `key:clock:...` combination, and Clock mode does
-nothing with Shift + T2, so the Oracle takes that one. It declares it as a claim (`key:clock:shift+t2`) so the
-workshop can warn about any clash. Outside Clock mode, Shift + T2 is never touched (synth mode keeps its own Shift + T2).
+Strategies, and **T1** opens the resource monitor. No plugin claims a `key:clock:...` combination, and the Help pages do
+nothing with Shift + T2, so the Oracle takes that one. It declares it as a claim (`key:clock:shift+t2`; "clock" is
+Hundekraft's internal name for the Help pages) so the workshop can warn about any clash. Away from the Help pages,
+Shift + T2 is never touched (synth mode keeps its own Shift + T2).
 
 ## Install (original OP-1 with Hundekraft)
 
 1. Open the Hundekraft workshop: <https://hundekraft.github.io/op1-workshop/>.
 2. Under **Your plugins**, drop `build/tarot-oracle-test1.knl`.
 3. Press **Review changes** and send the update to the OP-1 over USB, as the workshop guides you.
-4. On the OP-1: **CLOCK, then T2.**
+4. On the OP-1: press **HELP, then T2.**
 
 * **Requires** a Hundekraft core with cold-tier feature support (3.3.2, the current release, has it). An older core
   refuses the file at boot and simply carries on without it.
-* **Clock T2:** the Oracle claims `page:t2`, replacing Hundekraft's "coming soon" demo there. If another installed plugin
+* **Help T2:** the Oracle claims `page:t2`, replacing Hundekraft's "coming soon" demo there. If another installed plugin
   also claims T2, kennel keeps one of them and shows a toast.
 * **Recovery:** if the OP-1 ever fails to start after adding a plugin, switch it off and on again; Hundekraft starts
   once without plugin files. **Remove** the plugin in the workshop and confirm on the OP-1 with T1.

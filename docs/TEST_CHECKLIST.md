@@ -22,7 +22,7 @@ Three kinds of evidence, kept apart:
 | 4 | Plugin loads and starts without crashing | n/a | pass: init and update run under sanitizers | **not yet** |
 | 5 | Three unique cards per reading | n/a | pass: 200,000 readings, never a duplicate | not yet |
 | 6 | Readings are random and uniform | n/a | pass: chi-squared 217 on 231 degrees of freedom; reversed 50.0%; 0 repeated consecutive readings | not yet |
-| 7 | Shift + T2 shortcut works | n/a | pass: draws on the Oracle; opens it with a new reading from elsewhere in Clock | **not yet** |
+| 7 | Shift + T2 shortcut works | n/a | pass: draws on the Oracle; opens it with a new reading from elsewhere on the Help pages | **not yet** |
 | 8 | Holding the shortcut does not repeat | n/a | pass: one reading per press; release required | **not yet** |
 | 9 | Shortcut leaves other keys alone | n/a | pass: T2 alone, Shift+T1, Shift+Help, and Shift+T2 in every other mode untouched | not yet |
 | 10 | Blue: new reading (with shuffle animation) | n/a | pass | not yet |
@@ -40,17 +40,17 @@ Three kinds of evidence, kept apart:
 
 ## On the OP-1: please check
 
-Use the T2 page in Clock mode. Note what you see: a phone photo of the screen helps a lot.
+Use the T2 page on the Help pages (press Help, then T2). Note what you see: a phone photo of the screen helps a lot.
 
-1. The OP-1 boots normally after the update. CLOCK, then T2, shows the TAROT ORACLE start screen.
+1. The OP-1 boots normally after the update. HELP, then T2, shows the TAROT ORACLE start screen.
 2. Blue push: the shuffle animation plays, then three cards appear. Do the images look right: sharp, correct
    colours, not mirrored, reversed cards upside down?
 3. Text: is it readable? Does anything run off the right edge or into the bottom of the screen?
 4. Green turn and push, white turn, orange push and turn: all as in the README.
-5. Shift + T2 on the Oracle deals once; holding it does not deal again; Shift + T2 from the stock clock (or another
-   Clock page) opens the Oracle with a fresh reading.
+5. Shift + T2 on the Oracle deals once; holding it does not deal again; Shift + T2 from another Help page (the clock, Oblique
+   Strategies, T1, T3, T4) opens the Oracle with a fresh reading.
 6. Shift + Help still opens Oblique Strategies; T1 still opens the resource monitor; synth Shift + T2 unchanged.
-7. Leave and come back (another mode, then CLOCK, then T2): the reading is still there.
+7. Leave and come back (another mode, then HELP, then T2): the reading is still there.
 8. Play notes and record to tape with the Oracle open: no clicks, no slowdown.
 9. Workshop memory bar: note the numbers before and after adding the plugin.
 
