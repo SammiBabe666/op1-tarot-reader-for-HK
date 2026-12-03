@@ -24,7 +24,7 @@
 <a href="#secrets"><span class="n">10</span>secrets and facets</a>
 <a href="#reversed"><span class="n">11</span>reversed cards</a>
 <a href="#whole"><span class="n">12</span>the whole reading</a>
-<a href="#shortcut"><span class="n">13</span>shift + t2</a>
+<a href="#views"><span class="n">13</span>the help views</a>
 <div class="h">reference</div>
 <a href="#deck"><span class="n">14</span>the deck</a>
 <a href="#neighbour"><span class="n">15</span>memory and manners</a>
@@ -50,7 +50,7 @@
 <section id="need"><div class="secnum">02</div><h2>what you need</h2>
 <table class="facts">
 <tr><td>op‑1</td><td>the original teenage engineering op‑1 (not the op‑1 field)</td></tr>
-<tr><td>firmware</td><td>hundekraft 3.3.2. on an older version it may not load</td></tr>
+<tr><td>firmware</td><td>hundekraft 3.4. on 3.3.2 there is room for only one help view, and oblique strategies takes it</td></tr>
 <tr><td>computer</td><td>a browser that can run the <a href="https://hundekraft.github.io/op1-workshop/">hundekraft op‑1 workshop</a>, and a usb cable</td></tr>
 <tr><td>the file</td><td><a href="https://github.com/SammiBabe666/op1-tarot-reader-for-HK/raw/main/build/tarot-oracle-test1.knl">tarot-oracle-test1.knl</a> · 335,988 bytes · sha‑256 <code style="font-size:11px">d5ee440f…cb6d256d</code></td></tr>
 </table>
@@ -60,18 +60,17 @@
 <ol class="steps">
 <li>download <span class="files">tarot-oracle-test1.knl</span>.</li>
 <li>open the <a href="https://hundekraft.github.io/op1-workshop/">hundekraft op‑1 workshop ↗</a>. under <b>your plugins</b>, drop the file (or choose it). the workshop checks it and keeps it in your browser.</li>
-<li>press <b>review changes</b>. the workshop lists what will change on the op‑1: the oracle is added, and it takes over <b>t2</b> on the help pages.</li>
+<li>press <b>review changes</b>. the workshop lists what will change on the op‑1: the oracle is added as a help view, after oblique strategies.</li>
 <li>connect the op‑1 over usb and send the update, following the workshop's steps.</li>
-<li>when the op‑1 restarts: press <b>help</b>, then <b>t2</b>.</li>
+<li>when the op‑1 restarts: press <b>shift + help</b> until the oracle shows (clock, oblique strategies, oracle).</li>
 </ol>
 <div class="callout">your own plugin files travel with usb updates. a full firmware download from the workshop only holds workshop plugins, so add the oracle through <b>your plugins</b>. files are stored for the workshop's address in that browser; clearing site data forgets them.</div>
 </section>
 
 <section id="open"><div class="secnum">04</div><h2>open and leave</h2>
-<p><b>open:</b> press <b>help</b>, then <b>t2</b>. the first time, you'll see the start screen: three face‑down cards and "the deck is waiting".</p>
-<p><b>leave:</b> press <b>t2</b> again to return to the help screen, or press any mode key. your reading stays where you left it: come back with help → t2 and the same three cards are waiting.</p>
-<div class="callout">the help key opens hundekraft's help pages (the clock view, oblique strategies, and the t1–t4 pages). hundekraft's own code calls these "clock mode", which is why you'll see <code>clock</code> in the oracle's technical claim names.</div>
-<p>the other help pages are untouched: t1 is still the resource monitor, t3 settings, t4 chord mode, and shift + help still opens oblique strategies.</p>
+<p><b>open:</b> press <b>shift + help</b> until the oracle shows. the views go round in order: the clock, oblique strategies, then the oracle. the first time, you'll see the start screen: three face‑down cards and "the deck is waiting".</p>
+<p><b>leave:</b> press any mode key, or a t key for one of the help pages. your reading stays where you left it: come back with shift + help and the same three cards are waiting.</p>
+<p>the t pages are untouched: t1 is still the resource monitor, t3 settings, t4 chord mode, and t2 stays hundekraft's own page.</p>
 </section>
 
 <section id="screen"><div class="secnum">05</div><h2>the screen</h2>
@@ -115,7 +114,7 @@
 <li>turn <b>white</b> for more: reflection explains waite's meaning; meditation leaves you with a question.</li>
 <li>push <b>orange</b> for the card's secret: one sentence written for this card, this way up, in this position. turn orange to read its meaning, symbol, light and shadow.</li>
 <li>back on the spread, turn green past future to <b>whole</b> and push: the reading in one sentence.</li>
-<li>when you're ready for another, push blue, or shift + t2.</li>
+<li>when you're ready for another, push blue.</li>
 </ol>
 </section>
 
@@ -167,13 +166,11 @@
 <figure class="vid" style="max-width:760px"><img src="screenshots/09_synthesis.png" alt="the whole reading" style="image-rendering:pixelated"><figcaption><b>the whole reading</b> · the same three cards always give the same sentence</figcaption></figure>
 </section>
 
-<section id="shortcut"><div class="secnum">13</div><h2>shift + t2</h2>
-<p>hold <b>shift</b> and press <b>t2</b> for a new reading:</p>
-<ul><li><b>with the oracle on screen:</b> it shuffles and deals at once.</li>
-<li><b>anywhere else on the help pages</b> (the clock, oblique strategies, another t page): it opens the oracle with a fresh reading.</li>
-<li><b>away from the help pages:</b> nothing changes. synth mode's own shift + t2 works as always.</li></ul>
-<p>one reading per press: holding the keys never repeats, and you need to let go of t2 before it fires again. the oracle registers the combination with hundekraft (<code>key:clock:shift+t2</code>), so the workshop can warn you if another plugin wants it.</p>
-<div class="callout">why not shift + help + 1? on hundekraft, shift + help opens oblique strategies and t1 opens the resource monitor. shift + t2 was free, so the oracle never steps on another feature.</div>
+<section id="views"><div class="secnum">13</div><h2>the help views</h2>
+<p>on hundekraft 3.4, <b>shift + help</b> steps through the help views one press at a time. each view has a place in the order, and the oracle sits after oblique strategies: clock, oblique strategies, oracle, then round again.</p>
+<p>arriving at the oracle never deals by itself. coming back from a t page or another mode shows the reading you left; only a blue push shuffles a new one.</p>
+<p>the oracle registers its view with hundekraft (<code>view:tarot</code>), so the workshop can warn you if another plugin clashes with it.</p>
+<div class="callout">why 3.4? hundekraft 3.3.2 has room for only one help view, and oblique strategies already fills it. 3.4 makes room for more.</div>
 </section>
 
 <section id="deck"><div class="secnum">14</div><h2>the deck</h2>
@@ -268,16 +265,16 @@ king of pentacles<br></div>
 <tr><td>file</td><td>336 kb: code 17.8 kb, art and text 307 kb (compressed)</td></tr>
 <tr><td>where it loads</td><td>hundekraft's "cold tier": a separate 2.5 mb area for plugins without sound, kept apart from the main plugin memory synths and effects use. if it's full, the oracle goes in the main memory instead. <a href="#faq">more in the faq</a></td></tr>
 <tr><td>ram</td><td>36 kb while loaded (three decoded cards, their text, the screen's text slots)</td></tr>
-<tr><td>while hidden</td><td>nothing runs except a quick look at each key press for shift + t2</td></tr>
+<tr><td>while hidden</td><td>nothing runs at all</td></tr>
 <tr><td>never</td><td>audio processing, background tasks, file writes, settings rows, firmware changes, changes to other plugins</td></tr>
-<tr><td>claims</td><td><code>page:t2</code>, <code>key:clock:shift+t2</code>. if another plugin claims t2, hundekraft keeps one and shows a toast</td></tr>
+<tr><td>claims</td><td><code>view:tarot</code> only. the t pages are left alone</td></tr>
 </table>
 </section>
 
 <section id="troubleshooting"><div class="secnum">16</div><h2>troubleshooting</h2>
 <dl class="faq">
 <dt>the op‑1 won't start after the update.</dt><dd>switch it off and on. hundekraft starts once without plugin files, so you can remove the plugin in the workshop and send another update. please tell us in a github issue.</dd>
-<dt>help → t2 shows the "coming soon" demo, not the oracle.</dt><dd>the plugin didn't load. check your hundekraft version (3.3.2 is needed), then add the file again under your plugins and review changes. if another plugin also claims t2, the workshop warns you and the op‑1 shows a toast at boot.</dd>
+<dt>shift + help never reaches the oracle.</dt><dd>check your hundekraft version: the oracle needs 3.4, because 3.3.2 has room for only one help view and oblique strategies takes it. if you're on 3.4, the plugin didn't load: add the file again under your plugins and review changes.</dd>
 <dt>text runs off the edge or is cut short.</dt><dd>the oracle wraps text with the op‑1's own font, but its fit was checked against a model of that font. if a line is cut, please send a photo: it's the most useful thing you can report.</dd>
 <dt>the cards look wrong (mirrored, shifted, strange colours).</dt><dd>please send a photo and say which op‑1 you have (if you know the screen revision). the oracle supports all three panels, but has only been seen in simulation so far.</dd>
 <dt>an encoder seems to do nothing.</dt><dd>some do nothing on some screens (see <a href="#controls">controls</a>). while cards are being dealt, only blue responds.</dd>
@@ -287,7 +284,7 @@ king of pentacles<br></div>
 <section id="remove"><div class="secnum">17</div><h2>removing it</h2>
 <ol class="steps"><li>in the workshop, under your plugins, press <b>remove</b> next to the oracle (undo is offered).</li>
 <li>press <b>review changes</b> and send the update.</li>
-<li>confirm on the op‑1 with <b>t1</b>. help → t2 goes back to hundekraft's own page.</li></ol>
+<li>confirm on the op‑1 with <b>t1</b>. shift + help goes back to clock and oblique strategies only.</li></ol>
 </section>
 
 <section id="faq"><div class="secnum">18</div><h2>faq</h2>

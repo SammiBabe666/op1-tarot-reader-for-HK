@@ -1,6 +1,6 @@
 /* Host tests for the Tarot Oracle (simulated: the plugin's own C code with fake firmware calls; NOT hardware).
  *   make -C test        (or: see test/Makefile)
- * Covers: data integrity, the shuffle, the Shift + T2 chord, encoder flows, text fit for every card / orientation /
+ * Covers: data integrity, the shuffle, encoder flows, text fit for every card / orientation /
  * position / depth / facet and for synthesis, plus screenshot scenarios for tools/render_host.py. */
 #include <stdio.h>
 #include <stdlib.h>
@@ -90,34 +90,7 @@ static void test_shuffle(void)
            N, chi, mn, mx, exp, revs / (3.0 * N), same);
 }
 
-static void test_chord(void)
-{
-    tarot_chord_t c = { 0, 0, 0 };
-    int d;
-    /* visible: Shift + T2 draws once, consumes press and release */
-    CHECK(tarot_chord(&c, 0x07, 1, 1, 0x0C, 1, &d) == CH_CONSUME && d == 1, "shift+t2 on the oracle");
-    CHECK(tarot_chord(&c, 0x07, 1, 1, 0x0C, 1, &d) == CH_CONSUME && d == 0, "held: a repeated press does not draw");
-    CHECK(tarot_chord(&c, 0x07, 0, 1, 0x0C, 1, &d) == CH_CONSUME && d == 0, "release consumed with its press");
-    CHECK(tarot_chord(&c, 0x07, 1, 1, 0x0C, 1, &d) == CH_CONSUME && d == 1, "release and press again: draws again");
-    tarot_chord(&c, 0x07, 0, 0, 0x0C, 1, &d);
-    /* not visible, clock mode: draw requested, press passes on (the core opens the page) */
-    CHECK(tarot_chord(&c, 0x07, 1, 1, 0x0C, 0, &d) == CH_PASS && d == 1, "shift+t2 elsewhere in clock opens + draws");
-    CHECK(tarot_chord(&c, 0x07, 0, 1, 0x0C, 1, &d) == CH_PASS && d == 0, "its release passes on too");
-    /* not the chord */
-    CHECK(tarot_chord(&c, 0x07, 1, 0, 0x0C, 1, &d) == CH_PASS && d == 0, "t2 alone: the core's toggle");
-    tarot_chord(&c, 0x07, 0, 0, 0x0C, 1, &d);
-    CHECK(tarot_chord(&c, 0x06, 1, 1, 0x0C, 1, &d) == CH_PASS && d == 0, "shift+t1: untouched");
-    CHECK(tarot_chord(&c, 0x00, 1, 1, 0x0C, 1, &d) == CH_PASS && d == 0, "shift+help: untouched (oblique)");
-    for (int m = 0; m < 0x20; m++) if (m != 0x0C) {
-        CHECK(tarot_chord(&c, 0x07, 1, 1, m, 0, &d) == CH_PASS && d == 0, "shift+t2 in mode %#x untouched", m);
-        tarot_chord(&c, 0x07, 0, 1, m, 0, &d);
-    }
-    /* T2 pressed first, then Shift: no draw (Shift + T2 means Shift held when T2 goes down) */
-    CHECK(tarot_chord(&c, 0x07, 1, 0, 0x0C, 1, &d) == CH_PASS && d == 0, "t2 before shift");
-    tarot_chord(&c, 0x07, 0, 1, 0x0C, 1, &d);
-}
-
-static void open_page(void) { host_screen_table[CLOCK_SCREEN_ID] = my_scr; host_mode = 0x0C; tarot_push(-1); }
+static void open_page(void) { tarot_push(-1); }
 
 static void test_flow(void)
 {
@@ -152,22 +125,10 @@ static void test_flow(void)
     tarot_push(1); frame(10); CHECK(view == V_SYNTH, "green push on the whole: the synthesis too");
     tarot_push(1); frame(10); CHECK(view == V_READING, "green closes it");
     CHECK(!memcmp(&keep, &rd, sizeof rd), "navigation never changes the cards");
-    /* the chord while visible */
+    /* leaving and coming back (e.g. from a T page): push(-1) again keeps the reading */
     uint16_t n = rd.number;
-    CHECK(tarot_input_key(0x07, 1, 1, 0x0C) == 1, "shift+t2 consumed on the oracle");
-    frame(10);
-    CHECK(rd.number == n + 1, "shift+t2 drew a new reading");
-    tarot_input_key(0x07, 1, 1, 0x0C); frame(10);
-    CHECK(rd.number == n + 1, "holding: no second reading");
-    tarot_input_key(0x07, 0, 1, 0x0C);
-    settle();
-    /* the chord while the page is hidden (another clock page on screen) */
-    host_screen_table[CLOCK_SCREEN_ID] = (void *)&fails;
-    CHECK(tarot_input_key(0x07, 1, 1, 0x0C) == 0, "hidden: press passes to the core");
-    tarot_input_key(0x07, 0, 1, 0x0C);
     open_page(); frame(10);
-    CHECK(rd.number == n + 2, "the page drew when it was shown");
-    settle();
+    CHECK(rd.number == n && !memcmp(&keep, &rd, sizeof rd) && view == V_READING, "coming back keeps the reading");
     /* blue from deep views returns to the reading */
     tarot_push(1); frame(10); tarot_push(3); frame(10);
     tarot_push(0); settle();
@@ -278,7 +239,6 @@ int main(int argc, char **argv)
     ta_init((void *)0x1234);
     test_data();
     test_shuffle();
-    test_chord();
     test_flow();
     test_fit();
     if (argc > 1 && !strcmp(argv[1], "--shots")) screenshots();

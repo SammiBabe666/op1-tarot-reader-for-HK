@@ -6,7 +6,6 @@
 #include "host_widths.h"
 
 typedef struct { double x; int y, size, align; uint8_t c[4]; char *s; int32_t *pos; int n; } htext;
-void *host_screen_table[0x40];
 int host_mode = 0x0C;
 static int rows = 400;
 static uint16_t fb[400 * 256];

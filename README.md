@@ -1,7 +1,7 @@
 # TAROT ORACLE: a tiny tarot oracle hidden inside the OP-1
 
 A three-card tarot reading (Past, Present, Future) for the **original OP-1 running Hundekraft**. It's a small
-kennel feature plugin (`.knl`) that lives on the **Help pages, T2** (press Help, then T2). It contains the whole 78-card Rider-Waite-Smith deck,
+kennel feature plugin (`.knl`) that lives in the **Help views**, after Oblique Strategies. It contains the whole 78-card Rider-Waite-Smith deck,
 interpreted in the spirit of A. E. Waite's *The Pictorial Key to the Tarot* (1910).
 
 The cards are the wisdom. The OP-1 is the vessel. The interpretation is the voice.
@@ -16,7 +16,7 @@ The cards are the wisdom. The OP-1 is the vessel. The interpretation is the voic
 
 ## Controls
 
-Open it: press **HELP, then T2.** Press T2 again (or another mode key) to leave.
+Open it: press **Shift + Help** until the Oracle shows (clock, Oblique Strategies, Oracle). Press another mode key to leave.
 
 | Control | What it does |
 |---|---|
@@ -26,28 +26,20 @@ Open it: press **HELP, then T2.** Press T2 again (or another mode key) to leave.
 | **White** turn | Depth: **GLANCE** (one line), **REFLECTION** (Waite's meaning, deeper), **MEDITATION** (a question). The cards never change |
 | **Orange** push | Reveal the card's secret, written for this card, this orientation and this position. Push again to close. On WHOLE: one sentence linking Past, Present and Future |
 | **Orange** turn | While a secret is open: SECRET, MEANING, SYMBOL, LIGHT, SHADOW |
-| **Shift + T2** | Shortcut for a new reading. With the Oracle on screen it deals at once. Anywhere else on the Help pages (the clock, Oblique Strategies, another T page), it opens the Oracle with a fresh reading. One reading per press; release T2 before it fires again |
 
 A small turned triangle next to a position label marks a **reversed** card, and reversed cards are drawn upside down.
-
-### Why Shift + T2
-The original request was Shift + Help + 1, but those keys are already taken: **Shift + Help** opens Oblique
-Strategies, and **T1** opens the resource monitor. No plugin claims a `key:clock:...` combination, and the Help pages do
-nothing with Shift + T2, so the Oracle takes that one. It declares it as a claim (`key:clock:shift+t2`; "clock" is
-Hundekraft's internal name for the Help pages) so the workshop can warn about any clash. Away from the Help pages,
-Shift + T2 is never touched (synth mode keeps its own Shift + T2).
 
 ## Install (original OP-1 with Hundekraft)
 
 1. Open the Hundekraft workshop: <https://hundekraft.github.io/op1-workshop/>.
 2. Under **Your plugins**, drop `build/tarot-oracle-test1.knl`.
 3. Press **Review changes** and send the update to the OP-1 over USB, as the workshop guides you.
-4. On the OP-1: press **HELP, then T2.**
+4. On the OP-1: press **Shift + Help** until the Oracle shows (clock, Oblique Strategies, Oracle).
 
-* **Requires** Hundekraft 3.3.2. Its own built-in features (Oblique Strategies, the resource monitor) load the
-  same way the Oracle does; on an older version it may not load.
-* **Help T2:** the Oracle claims `page:t2`, replacing Hundekraft's "coming soon" demo there. If another installed plugin
-  also claims T2, kennel keeps one of them and shows a toast.
+* **Requires** Hundekraft 3.4. On 3.3.2 there is room for only one Help view and Oblique Strategies takes it, so the
+  Oracle won't show there.
+* **A Help view:** the Oracle claims `view:tarot` and sits after Oblique Strategies in the Shift + Help cycle. It leaves
+  the T pages alone, so Hundekraft's own T2 page stays as it is.
 * **Recovery:** if the OP-1 ever fails to start after adding a plugin, switch it off and on again; Hundekraft starts
   once without plugin files. **Remove** the plugin in the workshop and confirm on the OP-1 with T1.
 
@@ -58,8 +50,8 @@ Shift + T2 is never touched (synth mode keeps its own Shift + T2).
   no sound code, so its 336 KB file loads into that area rather than the main plugin memory that synths and effects
   use, unless the area is already full (then Hundekraft puts it in the main memory instead). Code 17.8 KB; art and
   text 307 KB; 36 KB of working memory.
-* No audio processing, no background work, no file writes, no settings rows, no allocation. When the page isn't on
-  screen, the only thing it does is a quick check of each key press for Shift + T2.
+* No audio processing, no background work, no file writes, no settings rows, no allocation. When the view isn't on
+  screen, it does nothing at all.
 * Only three cards are ever decompressed, each about 6.6 KB of pixels.
 * It touches no firmware and no other plugin.
 
@@ -97,7 +89,7 @@ make -C test && python3 tools/render_host.py
 
 | Path | What |
 |---|---|
-| `src/` | plugin source (`tarot_feature.c` feature, `tarot_screen.c` page, `tarot_core.c` logic, `inflate.c`), `plugin.json`, generated `tarot_data.c` |
+| `src/` | plugin source (`tarot_feature.c` feature, `tarot_screen.c` view, `tarot_core.c` logic, `inflate.c`), `plugin.json`, generated `tarot_data.c` |
 | `data/` | interpretation database (`cards/`), synthesis rules, Waite source notes |
 | `assets/cards/original/` | the deck as supplied; `assets/cards/op1/` the 8-colour versions the plugin carries |
 | `build/` | `tarot-oracle-test1.knl`, the functional test build |

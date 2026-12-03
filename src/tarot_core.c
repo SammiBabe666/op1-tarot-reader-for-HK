@@ -1,4 +1,4 @@
-/* TAROT ORACLE core: the shuffle, card text access, the whole-reading synthesis and the Shift + T2 chord.
+/* TAROT ORACLE core: the shuffle, card text access, the whole-reading synthesis.
  * No firmware calls here, so the host tests (test/) run this file unchanged.
  * Copyright (C) 2026 Nola Drift. GPL-3.0-or-later with the OP-1 firmware permission (see LICENSE). */
 #pragma GCC optimize("no-tree-loop-distribute-patterns")      /* the firmware has no memcpy / memset */
@@ -118,28 +118,6 @@ int tarot_note(char *out, int size, const char *const blob[3], const tarot_readi
         len = tarot_cat(out, size, len, tarot_notes[N_ELEM + tarot_cards[r->card[i]].arcana]);
     }
     return len;
-}
-
-/* ---- Shift + T2 in clock mode ----
- * Oracle on screen: the press is consumed (the core would otherwise toggle the page away) and a reading is drawn.
- * Elsewhere in clock mode: the press goes on, the core opens the page, and the page draws when it is shown.
- * One reading per press: `fired` holds until T2 is released; a release is consumed only if its press was. */
-int tarot_chord(tarot_chord_t *c, int code, int pressed, int shift, int mode, int visible, int *draw)
-{
-    *draw = 0;
-    if (code != TAROT_KEY_T2) return CH_PASS;
-    if (!pressed) {
-        int sw = c->swallowed;
-        c->t2_down = 0; c->fired = 0; c->swallowed = 0;
-        return sw ? CH_CONSUME : CH_PASS;
-    }
-    c->t2_down = 1;
-    if (!shift || mode != TAROT_MODE_CLOCK) return CH_PASS;
-    if (c->fired) return c->swallowed ? CH_CONSUME : CH_PASS;   /* a repeated press without release: once only */
-    c->fired = 1;
-    *draw = 1;
-    if (visible) { c->swallowed = 1; return CH_CONSUME; }
-    return CH_PASS;
 }
 
 int tarot_steps(int32_t *acc, int delta)

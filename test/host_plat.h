@@ -23,9 +23,6 @@ uint16_t *host_fb(void);
 int host_rows(void);
 void host_set_rows(int rows);
 
-extern void *host_screen_table[0x40];
 extern int host_mode;
-#define SCREEN_TABLE    host_screen_table
-#define CLOCK_SCREEN_ID 0x2A
 #define CUR_MODE_ID     host_mode
 #endif

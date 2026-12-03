@@ -6,7 +6,7 @@
   "loadable": true,
   "sources": ["tarot_feature.c", "tarot_screen.c", "tarot_core.c", "inflate.c", "tarot_data.c"],
   "include_dirs": ["."],
-  "claims": ["page:t2", "key:clock:shift+t2"],
+  "claims": ["view:tarot"],
   "author": "Nola Drift",
   "version": "1.0.0-test1"
 }

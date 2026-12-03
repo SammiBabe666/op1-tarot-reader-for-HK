@@ -45,14 +45,6 @@ void tarot_draw(tarot_reading_t *r);/* three cards without replacement, each upr
 int tarot_synthesis(char *out, int size, const char *const blob[3], const tarot_reading_t *r);
 int tarot_note(char *out, int size, const char *const blob[3], const tarot_reading_t *r);
 
-/* ---- the shortcut: Shift + T2 in clock mode (one reading per press; release T2 to fire again) ---- */
-#define TAROT_KEY_T2    0x07
-#define TAROT_MODE_CLOCK 0x0C
-typedef struct { uint8_t t2_down, swallowed, fired; } tarot_chord_t;
-enum { CH_PASS = 0, CH_CONSUME = 1 };
-/* returns CH_CONSUME when the event must not reach the core's pages; *draw = 1 when a new reading is wanted */
-int tarot_chord(tarot_chord_t *c, int code, int pressed, int shift, int mode, int visible, int *draw);
-
 /* ---- encoder steps: 1024 delta per detent ---- */
 int tarot_steps(int32_t *acc, int delta);
 

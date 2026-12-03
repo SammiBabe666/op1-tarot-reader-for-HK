@@ -1,7 +1,7 @@
-/* TAROT ORACLE screen: clock mode T2 page (kennel kn_pages), drawn in code on the empty usbout.svg.
+/* TAROT ORACLE screen: a Help view (kennel view, after Oblique Strategies), drawn in code on the empty usbout.svg.
  * Card art: RGB565 pixels written straight into the raster (op1_panel_rows layout, as screens/soon.c), nearest-sampled
  * from 88 x 150 to whatever the running panel needs. Everything else: raster lines and firmware Text objects.
- * Threads: push / turn / the input filter run on the KeyHandler thread and only set state; all work (shuffle, inflate,
+ * Threads: push / turn run on the KeyHandler thread and only set state; all work (shuffle, inflate,
  * text layout, drawing) happens here on the Gfx thread in update(). No allocation; nothing runs while hidden.
  * Copyright (C) 2026 Nola Drift. GPL-3.0-or-later with the OP-1 firmware permission (see LICENSE). */
 #pragma GCC optimize("no-tree-loop-distribute-patterns")      /* the firmware has no memcpy / memset */
@@ -11,8 +11,6 @@
 #else
 #include "op1_synth.h"
 #include "op1_feature.h"
-#define SCREEN_TABLE    ((void *volatile *)0x01DF4E54)
-#define CLOCK_SCREEN_ID 0x2A
 #define CUR_MODE_ID     (*(volatile int *)0xFF907D58)
 static int32_t *text_pos(void *t, int32_t *n)               /* Text +0x84 / +0x88: per-char x (units), as oblique.c */
 {
@@ -35,7 +33,6 @@ static volatile uint8_t view = V_START, sel = 1, depth = 0, facet = 0, back_view
 static volatile uint8_t want_draw;                          /* a new reading was asked for */
 static void *my_scr;
 static int32_t acc[4];
-static tarot_chord_t chord;
 
 /* ---- the reading and its decoded cards (Gfx thread) ---- */
 static tarot_reading_t rd;
@@ -60,7 +57,7 @@ static void load_card(int slot, int card)
 
 /* ---- text objects: built once at init, re-set only when the layout changes ---- */
 enum {
-    T_TITLE, T_WAIT, T_SHORT, T_HDR_L, T_HDR_R, T_STATUS, T_TOAST,
+    T_TITLE, T_WAIT, T_HDR_L, T_HDR_R, T_STATUS, T_TOAST,
     T_LAB_G, T_LAB_D = T_LAB_G + 3, T_HINT = T_LAB_D + 3, T_FHINT = T_HINT + 4,
     T_F_POS = T_FHINT + 4, T_F_DEPTH, T_F_NAME, T_F_ORI, T_F_KW, T_F_BODY,
     T_R_FROM = T_F_BODY + 6, T_R_NAME, T_R_SUB, T_R_FACET, T_R_BODY, T_R_CLOSE = T_R_BODY + 4,
@@ -135,7 +132,6 @@ static void init_text(void)
 {
     tctor(T_TITLE, 160, 10, 14, C_LILAC, 1);
     tctor(T_WAIT, 160, 117, 9, C_GREY, 1);
-    tctor(T_SHORT, 314, 130, 8, C_GREY, 2);
     tctor(T_HDR_L, 6, 5, 9, C_LILAC, 0);
     tctor(T_HDR_R, 314, 5, 9, C_GREY, 2);
     tctor(T_STATUS, 160, 116, 9, C_BLUE, 1);
@@ -166,7 +162,6 @@ static void init_text(void)
     tctor(T_MEASURE, 0, -40, 9, C_WHITE, 0);
     tset(T_TITLE, "tarot oracle");
     tset(T_WAIT, "the deck is waiting");
-    tset(T_SHORT, "shift + t2");
     tset(T_HDR_L, "tarot oracle");
     tset(T_R_FROM, "a secret from");
     tset(T_R_CLOSE, "push orange again to close");
@@ -323,7 +318,6 @@ static void draw_start(void)
     ln(U(110), U(27), U(210), U(27), 0x400, C_DIM);
     for (int i = 0; i < 3; i++) back(160 + (i - 1) * 58 - 24, 36, 48, 78, i == 1 ? C_LILAC : C_GREY);
     tdraw(R, T_WAIT);
-    tdraw(R, T_SHORT);
     hints(T_HINT, 17, 79);
 }
 
@@ -492,7 +486,7 @@ const op1_screen_t SCREEN_tarot = { ta_init, ta_update };
 /* ---- controls (KeyHandler thread) ---- */
 void tarot_push(int knob)
 {
-    if (knob < 0) {                                           /* the core has just shown the page */
+    if (knob < 0) {          /* the view has just come on screen (also back from a T page): keep the reading */
         for (int i = 0; i < 4; i++) acc[i] = 0;
         return;
     }
@@ -534,13 +528,4 @@ void tarot_turn(int knob, int delta)
         int f = (facet + n) % 5;
         facet = (uint8_t)(f < 0 ? f + 5 : f);
     }
-}
-
-/* the input filter: Shift + T2 in clock mode */
-int tarot_input_key(int code, int pressed, int shift, int mode)
-{
-    int visible = mode == TAROT_MODE_CLOCK && my_scr && SCREEN_TABLE[CLOCK_SCREEN_ID] == my_scr, draw = 0;
-    int r = tarot_chord(&chord, code, pressed, shift, mode, visible, &draw);
-    if (draw) want_draw = 1;                                 /* drawn when the page is (next) on screen */
-    return r;
 }
