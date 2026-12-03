@@ -20,7 +20,7 @@ o = ['# Waite source reference\n',
      'Part III section 2 (the Lesser Arcana: the divinatory meanings after each plate) and section 3 (the Greater Arcana and '
      'their Divinatory Meanings). Public domain. Illustrations: Pamela Colman Smith (1909), public domain.\n',
      '**How to read this file.** "Waite (upright / reversed)" lists Waite\'s own divinatory terms, abridged, in his order. '
-     'Everything under "Oracle" is original writing based on those terms; none of it is a quotation of Waite. Where an '
+     'Everything under "Oracle" is new text based on those terms, written with Claude\'s help; none of it is a quotation of Waite. Where an '
      'Oracle text says "Waite gives ..." it is naming his terms, not quoting a sentence of his.\n',
      'Waite\'s reversals are followed card by card. They are often not the opposite of the upright meaning: for example '
      'the Four of Wands keeps its meaning reversed, the Wheel of Fortune reversed is *excess* rather than bad luck, the '
