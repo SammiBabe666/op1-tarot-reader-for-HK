@@ -12,6 +12,7 @@ a{color:inherit}code{font-family:var(--mono)}img,video{max-width:100%}img{height
 .dot{width:10px;height:10px;border-radius:50%;background:var(--o);display:inline-block}
 .top nav{display:flex;gap:18px;margin-left:auto;flex-wrap:wrap;align-items:center}.top nav a{text-decoration:none;color:var(--mute)}.top nav a:hover,.top nav a.here{color:var(--ink)}
 .dl{white-space:nowrap;background:var(--ink);color:#fff!important;padding:7px 12px;border-radius:999px;text-decoration:none}
+.top nav a.hublink{text-transform:none;color:var(--o);border:1px solid var(--o);padding:6px 11px;border-radius:999px;white-space:nowrap}.top nav a.hublink:hover{background:var(--o);color:#fff}
 .coffee{white-space:nowrap;border:1px solid var(--line);padding:6px 11px;border-radius:999px;text-decoration:none}
 .wrap{display:grid;grid-template-columns:220px minmax(0,1fr);gap:48px;max-width:1240px;margin:0 auto;padding:0 28px}
 .wrap.single{grid-template-columns:minmax(0,1fr);max-width:1180px}
@@ -75,4 +76,4 @@ table.facts td:first-child{font:12px var(--mono);color:var(--mute);white-space:n
 .brandfoot{padding:40px 0 10px}.brandfoot img{display:block;width:180px;height:auto;opacity:.92;margin:0 auto}
 footer{font:12px/1.8 var(--mono);color:var(--mute);padding:30px 0 60px;text-align:center}
 @media(max-width:980px){.wrap{grid-template-columns:minmax(0,1fr)}aside{display:none}.grid4,.shots{grid-template-columns:repeat(2,minmax(0,1fr))}.two,.hero{grid-template-columns:minmax(0,1fr)}h1{font-size:44px}.cards78{columns:2}.top nav a.plain{display:none}}
-@media(max-width:560px){.grid4,.shots{grid-template-columns:minmax(0,1fr)}.top{padding:10px 14px;gap:10px}.wrap{padding:0 14px}h1{font-size:36px}h2{font-size:28px}.phead{flex-direction:column;gap:12px}.steps li{padding:12px 12px 12px 48px}.steps li::before{left:12px}.cards78{columns:1}table.facts td:first-child{width:auto}}
+@media(max-width:560px){.top nav a.coffee{display:none}.grid4,.shots{grid-template-columns:minmax(0,1fr)}.top{padding:10px 14px;gap:10px}.wrap{padding:0 14px}h1{font-size:36px}h2{font-size:28px}.phead{flex-direction:column;gap:12px}.steps li{padding:12px 12px 12px 48px}.steps li::before{left:12px}.cards78{columns:1}table.facts td:first-child{width:auto}}
