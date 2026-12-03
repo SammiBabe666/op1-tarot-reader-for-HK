@@ -14,8 +14,7 @@ for i,(dx,ang) in enumerate([(-58,0),(0,0),(58,0)]):
     s.back(160+dx-24,36,48,78,DIM,GREY if i!=1 else LILAC)
 s.text(160,119,'THE DECK IS WAITING',6.4,GREY,'c')
 s.hints(['DRAW','','',''])
-s.text(314,130,'SHIFT+HELP+1',6.4,DIM,'r')
-frame(s.finish(),'1  Startup: three face-down cards drawn with lines only. Blue push (or Shift+Help+1) draws.',['DRAW','—','—','—'],'01_startup.png')
+frame(s.finish(),'1  Startup: three face-down cards drawn with lines only. Blue push draws.',['DRAW','—','—','—'],'01_startup.png')
 
 # 2 SHUFFLE (3 animation frames) ---------------------------------------
 frames=[]
@@ -128,7 +127,6 @@ rows=[(BLUE,'BLUE','NEW READING','PUSH: SHUFFLE + DEAL 3'),(GREEN,'GREEN','SELEC
 y=24
 for c,nm,role,how in rows:
     s.dot(12,y+3.5,3.2,c); s.text(20,y,role,7,c); s.text(20,y+11,how,6,GREY); y+=27
-s.text(160,130,'SHIFT + HELP + 1  =  NEW READING',6.4,LILAC,'c')
 frame(s.finish(),'7  On-screen control legend (also the first page a new user sees after the splash, once).',['NEW READING','SELECT','DEPTH','REVEAL'],'07_legend.png')
 
 # 8 WHOLE READING selected (4th green stop) + 9 synthesis reveal -------
