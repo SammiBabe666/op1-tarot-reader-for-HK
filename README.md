@@ -69,8 +69,8 @@ Shift + T2 is never touched (synth mode keeps its own Shift + T2).
   8-colour palette, compressed with DEFLATE, and drawn as native panel pixels, scaled to whichever OP-1 panel is
   fitted (400 x 200, 376 x 188 or 320 x 156). Everything else is lines and the OP-1's own font.
 * **Interpretations:** 78 cards x 2 orientations: keywords, three depths, and a separate sentence for each position
-  (468 position sentences), plus explanation, symbolism, light and shadow for every card. It's all original writing
-  grounded in Waite's upright and reversed meanings. See [data/cards/](data/cards/) and
+  (468 position sentences), plus explanation, symbolism, light and shadow for every card. It's all new text, written with
+  Claude's help, grounded in Waite's upright and reversed meanings. See [data/cards/](data/cards/) and
   [docs/WAITE_SOURCES.md](docs/WAITE_SOURCES.md).
 * **Synthesis:** rule-based and offline. Each card orientation carries a tone (favourable, difficult or turning). The
   three tones pick one of 54 templates, filled with the cards' themes. A pattern note adds any shared suit, Major
@@ -112,5 +112,5 @@ make -C test && python3 tools/render_host.py
 * Code: Nola Drift, GPL-3.0-or-later with the OP-1 firmware permission of Hundekraft / op1r-src (see `LICENSE`, `NOTICE`).
   It builds against Hundekraft's kennel SDK.
 * Card art: Pamela Colman Smith (1909), from the deck supplied with this project. Public domain.
-* Interpretations: original writing grounded in A. E. Waite, *The Pictorial Key to the Tarot* (1910), public domain.
+* Interpretations: written with Claude's help, grounded in A. E. Waite, *The Pictorial Key to the Tarot* (1910), public domain.
 * The OP-1 and its firmware are Teenage Engineering's; none of the firmware is in this repository.

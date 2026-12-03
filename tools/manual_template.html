@@ -161,7 +161,7 @@
 
 <section id="whole"><div class="secnum">12</div><h2>the whole reading</h2>
 <p>turn green past future to <b>whole</b>: all three cards light up, with arrows from past to present to future. push orange (or green) and the oracle speaks the reading as one sentence.</p>
-<p>it's built from rules, not ai, and it works offline. each card, each way up, carries a tone: <b>favourable</b>, <b>difficult</b> or <b>turning</b>. the three tones choose one of 54 sentence shapes, and the cards' own themes fill it in, so a past obstacle meeting a present opportunity reads differently from a slow fall into a hard future. above the sentence:</p>
+<p>it's built from fixed rules and works fully offline: nothing is generated on the op‑1. each card, each way up, carries a tone: <b>favourable</b>, <b>difficult</b> or <b>turning</b>. the three tones choose one of 54 sentence shapes, and the cards' own themes fill it in, so a past obstacle meeting a present opportunity reads differently from a slow fall into a hard future. above the sentence:</p>
 <ul><li>the three cards' words, past / present / future;</li>
 <li>a pattern note, when the cards share something: three great arcana ("a time of destiny"), all reversed, a suit repeated ("two cups: the heart leads"), or else the three elements present (spirit, fire, water, air, earth).</li></ul>
 <figure class="vid" style="max-width:760px"><img src="screenshots/09_synthesis.png" alt="the whole reading" style="image-rendering:pixelated"><figcaption><b>the whole reading</b> · the same three cards always give the same sentence</figcaption></figure>
@@ -210,11 +210,11 @@
 
 <section id="faq"><div class="secnum">18</div><h2>faq</h2>
 <dl class="faq">
-<dt>does it use ai or the internet?</dt><dd>no. every sentence was written ahead of time and lives inside the .knl. the whole reading is put together by simple rules on the op‑1 itself.</dd>
+<dt>does it use ai or the internet?</dt><dd>not on the op‑1: it never connects to anything, and nothing is generated while you use it. every sentence is fixed text inside the .knl, and the whole reading is put together by simple rules on the op‑1 itself. the oracle itself was made with ai help: claude helped write the code, the docs and the card text, grounded in waite's 1910 book. the idea, design and direction are Nola Drift's.</dd>
 <dt>is the shuffle really random?</dt><dd>yes: a fisher‑yates draw of three cards without replacement, from a random generator stirred with the op‑1 processor's cycle counter on every draw. in testing over 200,000 readings, every card appeared evenly in every position, about half reversed, and never twice in one reading.</dd>
 <dt>what is this "cold" memory?</dt><dd>it's hundekraft's own name, from its plugin documentation. hundekraft keeps a separate area of the op‑1's memory, 2.5 mb, for plugins that never run while sound is being made: its own oblique strategies and resource monitor are built to load there. that memory is a little slower to reach, which hundekraft's documentation says is fine for screen and button code. the oracle makes no sound, so it can live there too, and its 336 kb doesn't use up the main plugin memory where synths and effects load. if that area is ever full, hundekraft puts the oracle in the main memory instead.</dd>
 <dt>does it affect my sound or tape?</dt><dd>no. it has no audio code at all.</dd>
-<dt>are these waite's words?</dt><dd>no. they're original writing grounded in his meanings. where a reflection says "waite gives…", it's naming his terms, not quoting him. the source notes list his terms for every card.</dd>
+<dt>are these waite's words?</dt><dd>no. they're new text, written with claude's help and grounded in his meanings. where a reflection says "waite gives…", it's naming his terms, not quoting him. the source notes list his terms for every card.</dd>
 <dt>can i use my own deck?</dt><dd>the build tools take any 78 card images named like the originals. see the readme on github.</dd>
 <dt>will it be part of hundekraft?</dt><dd>hopefully, one day. for now it's an unofficial plugin you add yourself.</dd>
 </dl>
@@ -230,9 +230,9 @@
 
 <section id="credits"><div class="secnum">20</div><h2>credits</h2>
 <table class="facts">
-<tr><td>made by</td><td>Nola Drift</td></tr>
+<tr><td>made by</td><td>Nola Drift, with claude's help (code, docs and card text)</td></tr>
 <tr><td>artwork</td><td>pamela colman smith, rider‑waite‑smith tarot (1909), public domain</td></tr>
-<tr><td>interpretations</td><td>original writing grounded in a. e. waite, <i>the pictorial key to the tarot</i> (1910), public domain</td></tr>
+<tr><td>interpretations</td><td>written with claude's help, grounded in a. e. waite, <i>the pictorial key to the tarot</i> (1910), public domain</td></tr>
 <tr><td>platform</td><td>hundekraft's kennel sdk, based on op1r‑src by pcppcp</td></tr>
 <tr><td>licence</td><td>gpl‑3.0‑or‑later with the op‑1 firmware permission</td></tr>
 </table>

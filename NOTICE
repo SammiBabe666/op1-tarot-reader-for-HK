@@ -15,5 +15,6 @@ NOT COVERED by this license
 - Card artwork: the Rider-Waite-Smith tarot illustrations by Pamela Colman Smith (1909), public domain, from the deck
   supplied with this project (assets/cards/original).
 - A. E. Waite, The Pictorial Key to the Tarot (1910), public domain: the source of the divinatory terms listed in
-  data/waite_notes.txt and docs/WAITE_SOURCES.md. The interpretation sentences in data/cards are original writing.
+  data/waite_notes.txt and docs/WAITE_SOURCES.md. The interpretation sentences in data/cards are new text,
+  written with the help of Claude (an AI model), not quotations of Waite.
 - The Teenage Engineering OP-1 firmware. This repository contains none of it.
