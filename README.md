@@ -105,6 +105,7 @@ make -C test && python3 tools/render_host.py
 
 ## Credits and licence
 
+* Assisted by Claude.
 * Code: Nola Drift, GPL-3.0-or-later with the OP-1 firmware permission of Hundekraft / op1r-src (see `LICENSE`, `NOTICE`).
   It builds against Hundekraft's kennel SDK.
 * Card art: Pamela Colman Smith (1909), from the deck supplied with this project. Public domain.
