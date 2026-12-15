@@ -108,3 +108,9 @@ make -C test && python3 tools/render_host.py
 * Card art: Pamela Colman Smith (1909), from the deck supplied with this project. Public domain.
 * Interpretations: written with Claude's help, grounded in A. E. Waite, *The Pictorial Key to the Tarot* (1910), public domain.
 * The OP-1 and its firmware are Teenage Engineering's; none of the firmware is in this repository.
+
+## Compliance
+
+Self-audited for intellectual property, licensing and trademark issues on 14 December 2026: see [COMPLIANCE_AUDIT.md](COMPLIANCE_AUDIT.md).
+
+*Independent community-developed project. Not affiliated with, endorsed by, sponsored by, or officially connected to Teenage Engineering AB. Teenage Engineering and its product names are trademarks of their respective owners. Product names are referenced solely to identify compatibility and intended use.*
